@@ -1,0 +1,244 @@
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ'
+open_command: kitpegas
+size: 54
+items:
+  '2':
+    slot: 2
+    material: netherite_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '3':
+    slot: 3
+    material: netherite_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+    slot: 4
+    material: netherite_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '5':
+    slot: 5
+    material: netherite_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '6':
+    display_name: '&b&lГолова Пегаса'
+    slot: 6
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmU3OGM0NzYyNjc0ZGRlOGIxYTVhMWU4NzNiMzNmMjhlMTNlN2MxMDJiMTkzZjY4MzU0OWIzOGRjNzBlMCJ9fX0=
+    lore:
+    - '§b§lПри нажатии SHIFT: '
+    - '§b§lВы получаете СКОРОСТЬ III (0:10)'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '9':
+    slot: 9
+    material: netherite_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '10':
+    slot: 10
+    material: netherite_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '11':
+    slot: 11
+    material: netherite_axe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '12':
+    slot: 12
+    material: netherite_shovel
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '13':
+    slot: 13
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '14':
+    slot: 14
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+    slot: 15
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+    slot: 16
+    material: golden_carrot
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+    slot: 17
+    material: golden_apple
+    amount: 48
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+    slot: 18
+    material: diamond_block
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+    slot: 19
+    material: gold_block
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+    slot: 20
+    material: iron_block
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+    slot: 21
+    material: lapis_block
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+    slot: 22
+    material: arrow
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+    slot: 23
+    material: brown_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+    slot: 24
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+    slot: 25
+    material: obsidian
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '26':
+    slot: 26
+    material: end_crystal
+    amount: 22
+    item_flags: [HIDE_ATTRIBUTES]
+  '27':
+    slot: 27
+    material: brown_concrete
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '28':
+    slot: 28
+    material: brown_terracotta
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '29':
+    slot: 29
+    material: brown_wool
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '30':
+    slot: 30
+    material: brown_stained_glass
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '31':
+    display_name: '&b&lСтрела Бури'
+    slot: 31
+    material: tipped_arrow
+    amount: 8
+    lore:
+    - '&r&#aa0000Тошнота &r&#aaaaaa(00:12)&r'
+    - '&r&#aa0000Регенирация &r&#aaaaaa(00:10)&r'
+    - '&r&#aa0000Слепота &r&#aaaaaa(00:12)&r'
+    - '&r&#aa0000Утомление &r&#aaaaaa(00:12)&r'
+    hide_effects: true 
+    potion_effects:
+    - FIRE_RESISTANCE;1;1
+    item_flags: [HIDE_ATTRIBUTES]
+  '32':
+    slot: 32
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '33':
+    slot: 33
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '34':
+    display_name: '&b&lКрылья ПЕГАСА'
+    slot: 34
+    material: elytra
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '35':
+    slot: 35
+    material: firework_rocket
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '36':
+    slot: 36
+    material: dark_oak_log
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '37':
+    slot: 37
+    material: tipped_arrow
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '38':
+    slot: 38
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '39':
+    slot: 39
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '40':
+    slot: 40
+    material: chorus_fruit
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '41':
+    slot: 41
+    material: enchanted_golden_apple
+    amount: 5
+    item_flags: [HIDE_ATTRIBUTES]
+  '45':
+    display_name: '&6Назад'
+    slot: 45
+    model_data: 10002
+    material: arrow
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    item_flags: [HIDE_ATTRIBUTES]
+  '53':
+    display_name: '&a&lПолучить набор'
+    slot: 53
+    material: slime_block
+    lore:
+    - ''
+    - '&fНажмите, чтобы &6получить'
+    - '&fданный набор'
+    - ''
+    - '&fЗадержка: &630 дней'
+    - '&fДоступен &6&lPEGAS'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit pegas'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit pegas'
+    item_flags: [HIDE_ATTRIBUTES]

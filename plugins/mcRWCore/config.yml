@@ -1,0 +1,203 @@
+disbale-mobs:
+- 1
+start-skin:
+  enabled: true
+  value: ewogICJ0aW1lc3RhbXAiIDogMTY5NjE3MDU0NDExOSwKICAicHJvZmlsZUlkIiA6ICI0ODI1MmJmMjE0Yzk0Y2JjODZiMWRkNjgxNDA5NmYxNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWNoYW5pY2FsX2hpdmUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGY3MzhkOGNiMTgyNjQ0MGVmN2YxZDk4OTljZWM3ZDljZGQ4NzAzMjE4ZTVjZTM5MGNlYTkzMjA4NDZkZDgzZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+  signature: xr35X8DWNsL2qLtKSdtFXRJMfnVHDYi3Z7PdWmz/CQ62uZEZRa9EUNn0nEH4wurokHE/PUTsQtyDECRPelYXwLCVXgHFf/7SQ99VM/ncm9muhDptKIyMhccV8p49SU12tKl7iBvae9/h7/IRF7L73BrEiayxzRbYN+9zMWrioqEs5gBYOSKkMKYs8N/LZI6X7vQqjAoL/cZ7ToG1pGjVvRzJNwIgQSylssgAPKzNjtUMkzxycbzYRGBSIGxiMmn2UURKZjEzdB6F5JZpoccsqyeoSabhYNEBROxsXXKCrwP43yMH3UQH+VhsOZo+BLh6ycEy9cusP0kNh20O6ftPoGJcZUsdB2FVOiyinQ2x7D14ep5sCDRL0zREe61pgogR2w2fjJD1CW353ZPAblTNzLpNbvaYXKomv0YldmuCPPMe8H0o3kEYmhUP2M1FbE0JCP5ZY8WYWqdUvnUzrd8omB18/X4btFj19ws7OqhEWCmlVJ0GPVwtKkuG0niNv270dOiSPp25IsFyKHU2wra5TQ+f7Hro4YTMuvvfkZic5JGjAcEq1GICPAJzXPksQGOwVTTG9jePVy28XjYRG230p7m0CvmpPGPUA6gfW2F8UAgBqCxt2Ejr5uWdbsyD9qssx+STjwywSr9Rmxv4SF5ACh4z0mqFZlFwOCPOb/+k0sg=
+velocity: false
+world-anti-arrow: island
+damage-crystal: true
+pistons: true
+minecart: true
+tnt-and-more: false
+grief: true
+rod: true
+disable-mobs:
+- PHANTOM
+excluded-worlds:
+- world
+- spawn
+world-respawn:
+  x: 0
+  y: 70
+  z: 0
+  world: spawn
+join-command:
+  delay: 8
+  command: dm open menu <player>
+tps-visible: true
+delay-tps: 10
+messageTps: '&8(&6SC&8) &6grief-1 {rank}&7CONSOLE&8 » &a&l>%tps%'
+difficulty: hard
+difficulty-world: world
+worldborder: 15000
+worldborder-world: world
+always-day: spawn
+sound-automessage: ENTITY_EXPERIENCE_ORB_PICKUP
+automessage-delay: 20
+spam-message: '%triton_brand.prefix% &c&lНе спамь!'
+stop-small-tps: false
+messages-small-tps:
+- '%triton_brand.prefix% &cИдет высокая нагрузка на сервер.'
+- '%triton_brand.prefix% &cКоманда временно отключена.'
+messages-auto:
+  SITE:
+  - '&f'
+  - ' &x&F&B&5&B&0&8ꐁ &fХотите &x&F&B&5&B&0&8&lподдержать сервер&f и получить доступ'
+  - ' &x&F&B&5&B&0&8ꐁ &fк экслюзивным возможностям?'
+  - ' &x&F&B&5&B&0&8ꐁ &fПокупайте донатные услуги на нашем &x&F&B&5&B&0&8&lсайте'
+  - ' &x&F&B&5&B&0&8ꐀ &x&F&B&5&B&0&8lmcdev.su'
+  - '&f'
+  DS:
+  - '&f'
+  - ' &x&F&B&5&B&0&8ꐁ &fХотите быть в курсе последних новостей'
+  - ' &x&F&B&5&B&0&8ꐁ &fи обновлений сервера &x&F&B&5&B&0&8&lmcdev.su&f'
+  - ' &x&F&B&5&B&0&8ꐁ &fПрисоединяйтесь к нашему каналу в &x&F&B&5&B&0&8&lDiscord'
+  - ' &x&F&B&5&B&0&8ꐀ &x&F&B&5&B&0&8lmcdev.su'
+  - '&f'
+  SPEC:
+  - '&f'
+  - ' &x&F&B&5&B&0&8ꐁ &fЕсли вы находитесь в пвп против читера'
+  - ' &x&F&B&5&B&0&8ꐁ &fТо советуем писать команду &x&F&B&5&B&0&8/spec'
+  - ' &x&F&B&5&B&0&8ꐁ &fЭто поможет уведомить &x&F&B&5&B&0&8&lмодерацию'
+  - ' &x&F&B&5&B&0&8ꐀ &fи нарушителя &x&F&B&5&B&0&8&lзаблокируют'
+  - '&f'
+  LINK:
+  - '&f'
+  - ' &x&F&B&5&B&0&8ꐁ &fНаш Дискорд: &x&F&B&5&B&0&8lmcdev.su'
+  - ' &x&F&B&5&B&0&8ꐁ &fНаш Телеграм: &x&F&B&5&B&0&8lmcdev.su'
+  - ' &x&F&B&5&B&0&8ꐀ &fНаш Сайт: &x&F&B&5&B&0&8lmcdev.su'
+  - '&f'
+  DADMIN:
+  - '&f'
+  - ' &x&F&B&5&B&0&8ꐁ &fХочешь быть &x&F&B&5&B&0&8&lадмином &fсервера?'
+  - ' &x&F&B&5&B&0&8ꐁ &fИ иметь доступ ко всем &x&F&B&5&B&0&8&lНаборам&f?'
+  - ' &x&F&B&5&B&0&8ꐀ &fТогда донат &fꔐ за &f&l599р&f. именно для тебя!'
+  - ' &x&F&B&5&B&0&8ꐀ &x&F&B&5&B&0&8mcdev.su'
+  - '&f'
+  DOPKA:
+  - '&f'
+  - ' &x&F&B&5&B&0&8ꐁ &fХочешь иметь &x&F&B&5&B&0&8&lвласть &fнад всеми?'
+  - ' &x&F&B&5&B&0&8ꐁ &fИ иметь доступ ко всем &x&F&B&5&B&0&8&lкомандам&f?'
+  - ' &x&F&B&5&B&0&8ꐁ &fТогда донат &fꔢ за &f&l749р&f. именно для тебя!'
+  - ' &x&F&B&5&B&0&8ꐀ &x&F&B&5&B&0&8lmcdev.su'
+  - '&f'
+  DOWNER:
+  - '&f'
+  - ' &x&F&B&5&B&0&8ꐁ &fХочешь иметь &x&F&B&5&B&0&8&lАбсолютную власть &fнад всеми?'
+  - ' &x&F&B&5&B&0&8ꐁ &fИ иметь доступ ко всем &x&F&B&5&B&0&8&lкомандам без ограничений&f?'
+  - ' &x&F&B&5&B&0&8ꐁ &fТогда донат &fꔦ за &f&l1249р&f. именно для тебя!'
+  - ' &x&F&B&5&B&0&8ꐀ &x&F&B&5&B&0&8lmcdev.su'
+  - '&f'
+portals:
+  world-portals: spawn
+  block-end: BLACK_STAINED_GLASS
+  block-rtp: BLUE_STAINED_GLASS
+  block-ad: PURPLE_STAINED_GLASS
+  end-open: true
+  ad:
+    x: 73
+    y: 59
+    z: -44
+    x2: 80
+    y2: 61
+    z2: -39
+  end:
+    x: 49
+    y: 59
+    z: -45
+    x2: 58
+    y2: 61
+    z2: -38
+  rtp:
+    x: 62
+    y: 59
+    z: -44
+    x2: 69
+    y2: 61
+    z2: -39
+coord-pvp:
+  world: spawn
+  region-name: pvp
+  x: 100111
+  y: 0
+  z: 100111
+  x1: 200111
+  y2: 25511
+  z2: 2001111
+messages:
+  bossBarTitle: '&4&lВНИМАНИЕ! §fПерезагрузка сервера через &6<time> &fсекунд.'
+  restartCountdown: '&6Перезагрузка &7» &fПерезагрузка сервера через &6<time> &fсекунд.'
+  restartTitle: '&4&lВНИМАНИЕ!'
+  restartSubtitle: '&fПерезагрузка сервера через &6<time> &fсекунд.'
+  noPermission: '&cУ вас нет прав для выполнения этой команды.'
+  countdownStop: '&6Перезагрузка &7» &fПерезагрузка сервера была остановлена.'
+  noActiveRestart: '&cНет активной перезагрузки для остановки.'
+automatic-restart: 10
+health: '&c❤'
+afk: 1000
+afk-command: minecraft:kick %player% &cAFK
+min-disable-afk:
+- dragon
+always-sun: spawn
+give-item:
+  name: '&a&lПасхальный топор'
+  model_data: 101
+  material: netherite_axe
+  lore:
+  - '&7Заговор огня II'
+  - '&7Острота VI'
+  - '&7Прочность III'
+  - '&cПроклятие утраты'
+  - '&f'
+  - '&7Когда в ведущей руке:'
+  - '&a13.5 Урон'
+  - '&a1 Скорость атаки'
+dracula: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjVhNzAwNzAwN2Q1YTM5NmQ2MDQ5YzcxYWI2ZmY1ZmVkYjZjYTNlMTc1M2IzZmQ2ZjEzYmI2OTQ2YTdlMGRhZiJ9fX0=
+lucifer: ewogICJ0aW1lc3RhbXAiIDogMTY2NzAwNTExMDk4MCwKICAicHJvZmlsZUlkIiA6ICI1YjcyYmU5MGZiYjg0OGNiODFiZTNhMGVlNmNlOGUzZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb3JuZSIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yZTlhYzBjYzA1ZjUyODA1MTBmOTE2NzIxZDc4ODI5NTVjNjgzMTRjODkxNzBkZTgzNWQzZDMxNjQwNjAzZTliIgogICAgfQogIH0KfQ==
+cobra: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19
+bunny: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0=
+voice:
+- '%triton_brand.prefix% &fСкачать голосовой чат можно тут:'
+- '%triton_brand.prefix% <hover:&6Кликни><click:https://modrinth.com/plugin/simple-voice-chat/versions?l=forge&g=1.16.5>&b&nforge
+  1.16.5</click></hover> &f| <hover:&6Кликни><click:https://modrinth.com/plugin/simple-voice-chat/versions?l=fabric&g=1.16.5>&b&nfabric
+  1.16.5</click></hover>'
+- '%triton_brand.prefix% &fДругие версии можно найти <hover:&6Кликни><click:https://modrinth.com/plugin/simple-voice-chat/versions>&b&nтут</click></hover>'
+Limit-per-chunk: 10
+player-limit: 325
+fast: '%triton_brand.prefix% &fПодождите несколько секунд перед повторным подключением!'
+required-group: imperator
+server-full: "§7Сервер переполнен\n §7Зайти можно с доната &c&lIMPERATOR "
+access-restricted: §7Зайти можно с доната &c&lIMPERATOR
+pay-messages:
+  help: '&6Баланс &7» &cИспользование: /pay <игрок> <сумма> [валюта]'
+  claimed: '&6Баланс &7» &7Вы получили &a%amount%₪ &7от игрока &a%player%'
+  payed: '&6Баланс &7» &aВы перевели &e%amount%₪ &aигроку &e%player%'
+  'false': '&6Баланс &7» &cНедостаточно средств'
+  balance: '&6Баланс &7» &fВаш баланс: &a%money%₪'
+  baltop:
+  - '&6=== Топ богатых (Монеты) ==='
+  - '&e1. &f%player% &7- &a%money%₪'
+  - '&e2. &f%player% &7- &a%money%₪'
+  - '&e3. &f%player% &7- &a%money%₪'
+  - '&e4. &f%player% &7- &a%money%₪'
+  - '&e5. &f%player% &7- &a%money%₪'
+  - '&e6. &f%player% &7- &a%money%₪'
+  - '&e7. &f%player% &7- &a%money%₪'
+  - '&e8. &f%player% &7- &a%money%₪'
+  - '&e9. &f%player% &7- &a%money%₪'
+  - '&e10. &f%player% &7- &a%money%₪'
+  incorrect: '&6Баланс &7» &cУкажите корректную сумму'
+  nezya: '&6Баланс &7» &cНельзя переводить деньги себе'
+cashback-messages:
+  no_cashback: '&6Кешбек &7» &fУ вас сгорел кешбек в размере &6%count% &fрилликов'
+  buy_sub: '&6Кешбек &7» &fПриобретайте подписку &6RW+ &fчтобы получать кешбек'
+  yes_cashback: '&6Кешбек &7» &fВаш кешбек &6%count% &fрилликов'
+  no-perms: '&cУ вас нет прав на использование этой команды!'
+  reload: '&aКонфиг перезагружен!'
+permission-cashback: mcrwsub.user
+settings:
+  heads-placement-enabled: false
+restart-duration: 300
+# Плановые перезапуски задавайте в панели хостинга; локально используйте STOP/START.
+restart-timestamps: []

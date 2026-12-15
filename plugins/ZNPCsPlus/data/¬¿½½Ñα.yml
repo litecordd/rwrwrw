@@ -1,0 +1,27 @@
+id: киллер
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 771a758a-1650-4bb7-a20b-5eb0da49d32f
+world: spawn
+location:
+  x: -15.5
+  y: 71.0
+  z: -2.5
+  yaw: -55.649963
+  pitch: 0.15000696
+type: player
+properties:
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTYyMDE4Njc1MjU0MiwKICAicHJvZmlsZUlkIiA6ICJmYzUwMjkzYTVkMGI0NzViYWYwNDJhNzIwMWJhMzBkMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDE3IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NjMmQwOGY1NDkxZThlOWI5NDg2YWVlODI5NmUwNDNhNzQyZGU5ZDljMzBmZTBiODk2MTAyYTk1MjNmNDhhMjYiCiAgICB9CiAgfQp9;QyajP53eUevJJ3P2jXh7s8jKY5FzCcu48rSRl+mKF/+tq47zDx97ydpQoKgf/Gj5m/2nFyePKOn1pgY5Ml04KU1mJfztYydZK+UwMl61UcXb2ZLkdzx3wj7cJK4ykNn6iezizPte0x/5A1UOlnnbtztrMg5t0e2SpdEEHktXpzuodgTizkOjMxAprZcwG5fUj4NebE6tFF/AzqkVcd9b0DIWQnb41I4RebBp07YwPmFbayMahkWZ0qnsrgLl4dRO1vsXk5cMjfoHrJ5nmoPvFvL6NYg1NpV/Y0lwb6LuZQHFRWwmqUgCPn2GVRsjpUulGCIi4LZU22FKjGb7Y8HRCfUIpewW8vq/fY+cIjy6Nda2N5HqIHQFas0scfMlGvI9pLPFivYY22hltvyEqnyc/S+vD6ZaVaNDi36sRrqkOD4oy4CWN71uHzTqDCc/secIlie+YLNL93kLFjsQH8fd0COlWiWoX04c2SIuCujF2seRNaInBzmruttlj3gwmNrr0cxJRAbeTAZPU86BPZoC8lkcDlxSmvWL6DBJGGaDEECrOQWEgibJI7Kt8FIOJ9ex94dd3uMp4VDI+tXDSo2CJtkZWzH4bp9V+WeJyvWrTA65e64hfPm8KURwd/CseEpmn6wi9uwycexTE3Lghnbu/2NWDkzD+90BRx79ganc70E=;
+  skin_left_sleeve: 'true'
+  skin_hat: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&c&lКиллер'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;a2lsbGVy;1000;RIGHT_CLICK;0

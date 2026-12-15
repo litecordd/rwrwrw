@@ -1,0 +1,1350 @@
+reward_menu:
+  '0':
+    v: 4189
+    type: FIREWORK_STAR
+    amount: 2
+    meta:
+      ==: ItemMeta
+      meta-type: FIREWORK_EFFECT
+      display-name: '{"text":"","extra":[{"text":"Анти Полет","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятье утраты","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Запрещает полеты в радиусе 16 блоков","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:anti_fly": "ANTI_FLY"
+        }
+  '1':
+    v: 4189
+    type: SHIELD
+  '2':
+    v: 4189
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Тотем Ведьмы","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Сохраняет эффекты","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:witch_totem": "WITCH_TOTEM"
+        }
+  '3':
+    v: 4189
+    type: FLOWER_BANNER_PATTERN
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Свиток опыта","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["  ",{"text":"||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  ","italic":false,"color":"gray"}]}'
+      - '{"text":"","extra":["  ",{"text":"0 ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"ꐇ  ","italic":false,"color":"white"}]}'
+      - '""'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":["  ",{"text":"Собирает в себя весь опыт","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда в основной руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии ПКМ:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":["  ",{"text":"Дает вам 5 опыта","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      - '""'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:scroll_of_exp": "SCROLL_OF_EXPERIENCE"
+        }
+  '4':
+    v: 4189
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Тотем Драконида","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Срабатывает, когда","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"лежит в инвентаре","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:draconid_totem": "DRACONID_TOTEM"
+        }
+  '5':
+    v: 4189
+    type: ENCHANTED_GOLDEN_APPLE
+    amount: 2
+  '6':
+    v: 4189
+    type: FLOWER_BANNER_PATTERN
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Свиток опыта","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["  ",{"text":"||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  ","italic":false,"color":"gray"}]}'
+      - '{"text":"","extra":["  ",{"text":"0 ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"ꐇ  ","italic":false,"color":"white"}]}'
+      - '""'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":["  ",{"text":"Собирает в себя весь опыт","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда в основной руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии ПКМ:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":["  ",{"text":"Дает вам 5 опыта","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      - '""'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:scroll_of_exp": "SCROLL_OF_EXPERIENCE"
+        }
+  '7':
+    v: 4189
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Тотем Драконида","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Срабатывает, когда","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"лежит в инвентаре","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:draconid_totem": "DRACONID_TOTEM"
+        }
+  '8':
+    v: 4189
+    type: FIREWORK_STAR
+    meta:
+      ==: ItemMeta
+      meta-type: FIREWORK_EFFECT
+      display-name: '{"text":"","extra":[{"text":"Тёмный Пульс","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"В радиусе 16 блоков","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":"будут ослеплены все сущности.","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":"","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      ItemFlags:
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:dark_pulse": "DARK_PULSE"
+        }
+  '9':
+    v: 4189
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§d§lПА§5§lСХ§9§lАЛ§3§lЬН§b§lЫЙ ТОПОР"'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 10001.0
+        flags: []
+        strings: []
+        colors: []
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:sharpness: 6
+        minecraft:unbreaking: 3
+  '10':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"Голова БетМена","bold":true,"italic":false,"color":"dark_gray"}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      attribute-modifiers:
+        minecraft:attack_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          slot: offhand
+          operation: 0
+          key: minecraft:190cea8f-b757-402d-939a-452c9399fcec
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 1.5
+          slot: offhand
+          operation: 0
+          key: minecraft:1c8c802d-b7cb-4489-ae56-0ac8439933f7
+        minecraft:armor:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          slot: offhand
+          operation: 0
+          key: minecraft:03fde1b3-484f-4392-94ba-e0f637ee9212
+  '11':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"Голова Железного Человека","bold":true,"italic":false,"color":"yellow"}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      attribute-modifiers:
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 10.0
+          slot: offhand
+          operation: 0
+          key: minecraft:e9eaec04-9e64-4a6d-8c75-f7536683270b
+        minecraft:movement_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -0.25
+          slot: offhand
+          operation: 2
+          key: minecraft:ed80cb62-a215-4173-819c-22d2efbcdcdd
+        minecraft:armor:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          slot: offhand
+          operation: 0
+          key: minecraft:6e3f1f84-44c5-4405-a863-37d3d73134b5
+  '12':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"Сила СуперМена","bold":true,"italic":false,"color":"aqua"}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      attribute-modifiers:
+        minecraft:movement_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.15
+          slot: head
+          operation: 2
+          key: minecraft:1e16356c-880e-4616-9e3e-58b74886132a
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 15.0
+          slot: head
+          operation: 0
+          key: minecraft:da1296a1-c828-4d67-b347-ba7b0e6abfb5
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          slot: head
+          operation: 0
+          key: minecraft:35c261fe-4f68-4bd5-afa8-9083b17ec081
+  '13':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"Голова Человека-Паука","bold":true,"italic":false,"color":"red"}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      attribute-modifiers:
+        minecraft:attack_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          slot: offhand
+          operation: 0
+          key: minecraft:c1e3c763-0c90-41d1-b24b-99b05073605c
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -8.0
+          slot: offhand
+          operation: 0
+          key: minecraft:70599da5-d90f-42a6-89d9-1c34f4f01cd6
+        minecraft:movement_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.25
+          slot: offhand
+          operation: 2
+          key: minecraft:a530f815-0d27-44b7-80ac-edcad5bf09a1
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          slot: offhand
+          operation: 0
+          key: minecraft:43985cba-292b-4315-b864-6dd8e769ec67
+  '14':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"ГОЛОВА ХАЛКА","bold":true,"italic":false,"color":"green"}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      attribute-modifiers:
+        minecraft:knockback_resistance:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.5
+          slot: offhand
+          operation: 0
+          key: minecraft:f9b36fac-2860-4db2-ad2c-8ec4de6c00aa
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 15.0
+          slot: offhand
+          operation: 0
+          key: minecraft:e140c595-5756-461a-bc2b-07331b52dd39
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          slot: offhand
+          operation: 0
+          key: minecraft:5d5e6b64-7300-49ed-8c9a-9b7940b9a1ab
+  '15':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"Голова Тора","bold":true,"italic":false,"color":"aqua"}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      attribute-modifiers:
+        minecraft:luck:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 100.0
+          slot: offhand
+          operation: 0
+          key: minecraft:8848b282-fa03-4d11-a67b-3f4f5357f98f
+        minecraft:knockback_resistance:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 1.0
+          slot: offhand
+          operation: 0
+          key: minecraft:9c5d6076-06f6-4ef1-9a45-bc3aed7c482d
+        minecraft:flying_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 100.0
+          slot: offhand
+          operation: 0
+          key: minecraft:783174b0-c8a8-4cbf-9741-51fc88dcf79d
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -10.0
+          slot: offhand
+          operation: 0
+          key: minecraft:d920c9b7-c8ed-4257-9f6f-ded8e9977933
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          slot: offhand
+          operation: 0
+          key: minecraft:17fe78b6-dcd9-4f68-aeae-5a5491761839
+  '16':
+    v: 4189
+    type: HEART_OF_THE_SEA
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Ловушка","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"aqua"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятие утраты","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"При нажатии ПКМ:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Ставит ловушку вокруг игрока","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":"на %duration% секунд","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:trap": "TRAP"
+        }
+  '17':
+    v: 4189
+    type: GOLDEN_APPLE
+    amount: 32
+  '18':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '"§7§lГолова Кролика"'
+      attribute-modifiers:
+        minecraft:armor:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          slot: head
+          operation: 0
+          key: minecraft:1580eba8-2934-402c-843b-91a25cbf8eef
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 10.0
+          slot: head
+          operation: 0
+          key: minecraft:cb5ca3bb-6478-40c1-b76f-0d81d53111ba
+        minecraft:movement_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.2
+          slot: head
+          operation: 1
+          key: minecraft:72ce5c24-1e25-4946-ae51-717aee8cca12
+  '19':
+    v: 4189
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§d§lПА§5§lСХ§9§lАЛ§3§lЬН§b§lЫЙ МЕЧ"'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 10001.0
+        flags: []
+        strings: []
+        colors: []
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:sharpness: 7
+        minecraft:unbreaking: 3
+  '20':
+    v: 4189
+    type: POTION
+    amount: 2
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Броня Титанов","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"yellow"}]}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: minecraft:resistance
+        duration: 900
+        amplifier: 2
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:fire_resistance
+        duration: 10000
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:invisibility
+        duration: 1200
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:luck
+        duration: 4000
+        amplifier: 4
+        ambient: true
+        has-particles: true
+        has-icon: true
+  '21':
+    v: 4189
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Радиация ХАЛКА","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"green"}]}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: minecraft:strength
+        duration: 1000
+        amplifier: 2
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:jump_boost
+        duration: 700
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:regeneration
+        duration: 300
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+  '22':
+    v: 4189
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Криптонит","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_green"}]}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: minecraft:mining_fatigue
+        duration: 300
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:instant_damage
+        duration: 1
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:nausea
+        duration: 1800
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+  '23':
+    v: 4189
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Лечение Тора","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"light_purple"}]}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: minecraft:strength
+        duration: 1000
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:instant_health
+        duration: 1
+        amplifier: 2
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:regeneration
+        duration: 500
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:health_boost
+        duration: 1200
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+  '24':
+    v: 4189
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Паучья Сила","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"red"}]}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: minecraft:speed
+        duration: 2400
+        amplifier: 1
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:strength
+        duration: 2400
+        amplifier: 1
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:fire_resistance
+        duration: 16000
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+  '25':
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":[{"text":"Чародейская книга","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Лесоруб","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      PublicBukkitValues: |-
+        {
+            "mcrwenchants:woodcutter": "WOODCUTTER_BOOK"
+        }
+  '26':
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":[{"text":"Чародейская книга","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Бур (Копает 3x3)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      PublicBukkitValues: |-
+        {
+            "mcrwenchants:drill": "DRILL_BOOK"
+        }
+  '27':
+    v: 4189
+    type: SHEARS
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Супер Ножницы ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"gold"},{"text":"-
+        ","bold":false,"italic":false,"color":"gray"},{"text":"3 ","italic":false,"color":"gold"},{"text":"использований","italic":false,"color":"gray"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Использований: 3","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Этими ножницами можно ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"ломать
+        ","italic":false,"color":"gold"},{"text":"спавнера","italic":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Время ломания: ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"25
+        секунд","italic":false,"color":"gold"}]}'
+      - '""'
+      enchants:
+        minecraft:efficiency: 25
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:shears": "SHEARS"
+        }
+  '28':
+    v: 4189
+    type: ELYTRA
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Крылья Ангела","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_aqua"}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:thorns: 1
+        minecraft:unbreaking: 5
+      attribute-modifiers:
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 6.0
+          slot: chest
+          operation: 0
+          key: minecraft:47fa394d-8fb4-4892-96b4-c0c4ca1aff4d
+  '29':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"","extra":[{"text":"Шар Воды","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"blue"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятие утраты ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Подводное дыхание (01:00)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Грация дельфина (00:10)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"При экипировке в левой руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":" +30% Скорость передвижения","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +12 Макс. здоровье","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 5005.0
+        flags: []
+        strings: []
+        colors: []
+      attribute-modifiers:
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 12.0
+          slot: offhand
+          operation: 0
+          key: minecraft:43b54c10-b983-4dbf-941e-4d92c761d331
+        minecraft:movement_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          slot: offhand
+          operation: 2
+          key: minecraft:0c2d7a9f-cee7-4904-b46b-8a3e64aa2848
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:water_ball": "WATER_BALL"
+        }
+  '30':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"","extra":[{"text":"Шар Хаоса","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятие утраты ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"В радиусе 8 блоков","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Слабость II (00:10)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"При экипировке в левой руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":" +2.5 Броня","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" -10 Макс. здоровье","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +3 Урон атаки","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +0.4 Скорость атаки","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 10001.0
+        flags: []
+        strings: []
+        colors: []
+      attribute-modifiers:
+        minecraft:armor:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          slot: offhand
+          operation: 0
+          key: minecraft:94e7c747-0a77-4044-9e51-70e9c65bacfe
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: -10.0
+          slot: offhand
+          operation: 0
+          key: minecraft:7054667f-f4b1-4f23-9e76-ca58b7293359
+        minecraft:attack_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.4
+          slot: offhand
+          operation: 0
+          key: minecraft:3d349a13-89bc-43c4-81f7-b2d0823abe11
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          slot: offhand
+          operation: 0
+          key: minecraft:9d7ffb94-e2a5-44fc-b726-27ecad589225
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:chaos_ball": "CHAOS_BALL"
+        }
+  '31':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"","extra":[{"text":"Шар Воздуха","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"white"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятие утраты ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Левитация II (00:08)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"При экипировке в левой руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":" +2.3 Урон атаки","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +35% Скорость передвижения","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +1.5 Отбрасывание атаки","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 5001.0
+        flags: []
+        strings: []
+        colors: []
+      attribute-modifiers:
+        minecraft:attack_knockback:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 1.5
+          slot: offhand
+          operation: 0
+          key: minecraft:d347a239-d0f0-48d3-a058-d5bc196dc9bf
+        minecraft:movement_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.35
+          slot: offhand
+          operation: 2
+          key: minecraft:27908f6f-5c93-485a-8011-5c7e6e5b3656
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.3
+          slot: offhand
+          operation: 0
+          key: minecraft:f227928e-f706-4aed-b2ea-ec3a1af633d7
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:air_ball": "AIR_BALL"
+        }
+  '32':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"","extra":[{"text":"Шар Порядка","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"light_purple"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятие утраты ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Регенерация II (00:08)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"При экипировке в левой руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":" +15% Скорость передвижения","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +2 Броня","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +20 Макс. здоровье","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 5006.0
+        flags: []
+        strings: []
+        colors: []
+      attribute-modifiers:
+        minecraft:armor:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          slot: offhand
+          operation: 0
+          key: minecraft:883f94be-8434-4723-b15c-9d873e27fb40
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 20.0
+          slot: offhand
+          operation: 0
+          key: minecraft:956919b6-de6d-4f14-bc8d-2abb0bba90a6
+        minecraft:movement_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.15
+          slot: offhand
+          operation: 2
+          key: minecraft:4fcff512-76cd-40bc-a0b7-714a2a2ce23c
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:harmony_ball": "HARMONY_BALL"
+        }
+  '33':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"","extra":[{"text":"Шар Света","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"yellow"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятие утраты ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"В радиусе 16 блоков","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Светлячок (01:00)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"При экипировке в левой руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":" +2 Урон атаки","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +3.5 Удача","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +3 Броня","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 5004.0
+        flags: []
+        strings: []
+        colors: []
+      attribute-modifiers:
+        minecraft:armor:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.0
+          slot: offhand
+          operation: 0
+          key: minecraft:288ec783-bc7b-46bd-85cd-8f845a4c380f
+        minecraft:luck:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 3.5
+          slot: offhand
+          operation: 0
+          key: minecraft:cf14d082-0445-4233-b555-9816c104e0c0
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          slot: offhand
+          operation: 0
+          key: minecraft:ff000a3e-b194-4cdd-bafe-358cda3d1931
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:light_ball": "LIGHT_BALL"
+        }
+  '34':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"","extra":[{"text":"Шар Огня","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"red"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятие утраты ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда в руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Огнеупорность","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"При экипировке в левой руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":" +2.5 Урон атаки","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +0.3 Скорость атаки","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +4 Макс. здоровье","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 5003.0
+        flags: []
+        strings: []
+        colors: []
+      attribute-modifiers:
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          slot: offhand
+          operation: 0
+          key: minecraft:c8d7ab40-b857-4ba2-a54c-b59c9f9595a8
+        minecraft:attack_speed:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 0.3
+          slot: offhand
+          operation: 0
+          key: minecraft:cc75c07d-c174-4c20-9973-d11245c8c84c
+        minecraft:attack_damage:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.5
+          slot: offhand
+          operation: 0
+          key: minecraft:2929f1d2-5110-4412-ad61-40a855dbbafe
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:fire_ball": "FIRE_BALL"
+        }
+  '35':
+    v: 4189
+    type: PLAYER_HEAD
+    meta:
+      ==: ItemMeta
+      meta-type: SKULL
+      display-name: '{"text":"","extra":[{"text":"Шар Земли","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятие утраты ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Спешка II (00:08)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"При экипировке в левой руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":" +2 Сопротивление отбрасыванию","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +4 Прочность брони","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":" +4.5 Броня","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 5002.0
+        flags: []
+        strings: []
+        colors: []
+      attribute-modifiers:
+        minecraft:armor:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.5
+          slot: offhand
+          operation: 0
+          key: minecraft:52a3c192-f5c6-4736-8c16-74ad779f4b6f
+        minecraft:armor_toughness:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 4.0
+          slot: offhand
+          operation: 0
+          key: minecraft:8c84deb3-7eb4-4203-87ce-cf34a7a81b1c
+        minecraft:knockback_resistance:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 2.0
+          slot: offhand
+          operation: 0
+          key: minecraft:4b63c29f-cfe6-49c2-adaf-e8eb9a61a5fa
+      ItemFlags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:earth_ball": "EARTH_BALL"
+        }
+  '36':
+    v: 4189
+    type: CLAY_BALL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Аура Твёрдости Брони","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"aqua"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Уменьшает входящий урон от игрока","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "mcrwauras:damage": "aura"
+        }
+  '37':
+    v: 4189
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:flame: 1
+        minecraft:infinity: 1
+        minecraft:mending: 1
+        minecraft:power: 5
+        minecraft:punch: 5
+        minecraft:unbreaking: 2
+  '38':
+    v: 4189
+    type: POPPED_CHORUS_FRUIT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Аура Телепортации","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Увеличивает радиус","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"телепортации хоруса","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"до ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"16
+        блоков","italic":false,"color":"gold"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Одновременно работает только одна аура!","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"dark_gray"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "mcrwauras:teleportation": "aura"
+        }
+  '39':
+    v: 4189
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Флакон Раздора","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_red"}]}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: minecraft:strength
+        duration: 1200
+        amplifier: 2
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:slowness
+        duration: 1800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:regeneration
+        duration: 300
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+  '40':
+    v: 4189
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Фарм Меч","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      enchants:
+        minecraft:looting: 5
+        minecraft:unbreaking: 5
+  '41':
+    v: 4189
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Зелье Разлома","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      custom-color:
+        ==: Color
+        ALPHA: 255
+        RED: 238
+        BLUE: 236
+        GREEN: 237
+      custom-effects:
+      - ==: PotionEffect
+        effect: minecraft:fire_resistance
+        duration: 12000
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:invisibility
+        duration: 4800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:hunger
+        duration: 600
+        amplifier: 3
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:strength
+        duration: 1800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:speed
+        duration: 1800
+        amplifier: 0
+        ambient: false
+        has-particles: true
+        has-icon: true
+  '42':
+    v: 4189
+    type: NETHERITE_SHOVEL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Лопата ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"gold"},{"text":"Песочника","bold":false,"italic":false,"color":"dark_gray"}]}'
+      enchants:
+        minecraft:efficiency: 8
+        minecraft:fortune: 3
+        minecraft:unbreaking: 3
+  '43':
+    v: 4189
+    type: TRIDENT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Трезубец Нептуна","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"aqua"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Даёт рывок к цели, при успешном попадании трезубцем
+        на расстоянии","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:channeling: 1
+        minecraft:loyalty: 3
+        minecraft:mending: 1
+        minecraft:piercing: 5
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:neptun_trident": "NEPTUN_TRIDENT"
+        }
+  '44':
+    v: 4189
+    type: CROSSBOW
+    meta:
+      ==: ItemMeta
+      meta-type: CROSSBOW
+      display-name: '{"text":"","extra":[{"text":"Арбалет Домера","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:multishot: 1
+        minecraft:piercing: 4
+        minecraft:power: 5
+        minecraft:quick_charge: 3
+        minecraft:unbreaking: 3
+  '45':
+    v: 4189
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Топор Кратоса","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"red"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false}]}'
+      - '{"text":"","extra":[{"text":"Когда в руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Замедление II","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:sharpness: 6
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:kratos_axe": "KRATOS_AXE"
+        }
+  '46':
+    v: 4189
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Кирка Каменщика","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      enchants:
+        minecraft:efficiency: 10
+        minecraft:unbreaking: 3
+  '47':
+    v: 4189
+    type: GOLD_NUGGET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Аура Богача","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Умножает множитель добычи денег с мобов на ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"1.0","italic":false,"color":"gold"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "mcrwauras:rich": "aura"
+        }
+  '48':
+    v: 4189
+    type: GHAST_TEAR
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Аура Защиты От Кристаллов","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"aqua"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Уменьшает урон от кристаллов на ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"40%","italic":false,"color":"gold"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "mcrwauras:crystal": "aura"
+        }
+  '49':
+    v: 4189
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Фростморн","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"aqua"}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:sharpness: 6
+        minecraft:unbreaking: 3
+      Unbreakable: true
+  '50':
+    v: 4189
+    type: WHITE_DYE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Аура Защиты От Падения","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"aqua"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Уменьшает входящий урон от падения на ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"80%","italic":false,"color":"gold"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "mcrwauras:fall": "aura"
+        }
+  '51':
+    v: 4189
+    type: SUNFLOWER
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Аура Охотника","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Увеличивает количество","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"ресурсов с убитого моба","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Одновременно работает только одна аура!","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"dark_gray"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "mcrwauras:hunter": "aura"
+        }
+  '52':
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":[{"text":"Чародейская книга","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Грабитель (Крадет часть денег убитого игрока)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      PublicBukkitValues: |-
+        {
+            "mcrwenchants:stealer": "STEALER_BOOK"
+        }
+  '53':
+    v: 4189
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":[{"text":"Чародейская книга","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Светлячок (Подсвечивает игрока при ударе)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      PublicBukkitValues: |-
+        {
+            "mcrwenchants:lightner": "LIGHTNER_BOOK"
+        }

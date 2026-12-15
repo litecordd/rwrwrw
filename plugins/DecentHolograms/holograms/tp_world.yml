@@ -1,0 +1,14 @@
+location: spawn:65,562:63,761:-40,830
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&6&lТелепортация в игровой мир'
+    height: 0.3
+  - content: '<#FDBE00>&lГРИФ #1</#FB5B29>'
+    height: 0.3
+  actions: {}

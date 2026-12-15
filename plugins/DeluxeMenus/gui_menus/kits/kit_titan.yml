@@ -1,0 +1,173 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kittitan.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kittitan
+size: 54
+items:
+  '2':
+
+    slot: 2
+    material: chainmail_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '3':
+
+    slot: 3
+    material: iron_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+
+    slot: 4
+    material: iron_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '5':
+
+    slot: 5
+    material: chainmail_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '6':
+
+    slot: 6
+    material: shield
+    item_flags: [HIDE_ATTRIBUTES]
+  '9':
+
+    slot: 9
+    material: iron_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '10':
+
+    slot: 10
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '11':
+
+    slot: 11
+    material: iron_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '12':
+
+    slot: 12
+    material: iron_shovel
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '13':
+
+    slot: 13
+    material: golden_apple
+    amount: 3
+    item_flags: [HIDE_ATTRIBUTES]
+  '14':
+
+    slot: 14
+    material: cooked_porkchop
+    amount: 28
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+
+    slot: 15
+    material: birch_log
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+
+    slot: 16
+    material: iron_ingot
+    amount: 20
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+
+    slot: 17
+    material: torch
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: yellow_stained_glass
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+
+    slot: 19
+    material: oak_sign
+    amount: 2
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+
+    slot: 20
+    material: oak_log
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+
+    slot: 21
+    material: wheat_seeds
+    amount: 12
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: chest
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: yellow_wool
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: coal
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+
+    slot: 25
+    material: arrow
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa001 день&r'
+    - '&r&#ffffffДоступен &#ffde00&lT&#f4e600&lI&#eaef00&lT&#dff700&lA&#d4ff00&lN'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit titan'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit titan'
+    item_flags: [HIDE_ATTRIBUTES]

@@ -1,0 +1,13 @@
+prefix: '&6Ромашки &7» '
+
+messages:
+  noperm: '%prefix%&cУ вас нет прав.'
+  invalid_number: '%prefix%&cНеверный формат числа.'
+  reload: '%prefix%&aКонфиг и соединение перезагружены.'
+  
+  give: '%prefix%&fВы выдали &6%amount% &fигроку &6%player%'
+  take: '%prefix%&fВы забрали &6%amount% &fу игрока &6%player%'
+  set: '%prefix%&fБаланс &6%player% &fустановлен на &6%amount%'
+  balance_check: '%prefix%&fБаланс игрока &6%player%&f: &6%amount%'
+  
+  giveplayer: '%prefix%&fВы получили &6%amount% &fРомашек!'

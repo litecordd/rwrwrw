@@ -1,0 +1,33 @@
+id: '25'
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: c9b93ee0-40fe-4dfb-b4bf-7893d2757a10
+world: spawn
+location:
+  x: -29.5
+  y: 71.0
+  z: 5.5
+  yaw: -179.54889
+  pitch: -1.200017
+type: player
+properties:
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTY5MjQ0ODk4NTQxMSwKICAicHJvZmlsZUlkIiA6ICJkNzJlNGJjZDIyZGI0NjQ4OTUxNTc0M2UyYTRmMWFjMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJLbXluYXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzg0NTgxY2NhMjJiYjQ0M2IzYWM5ODlkODVmM2M1OWEyZTFhNjU1NDAyNjI3ZDY1Y2IyOGZkYzBlNTIxZDNiOCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9;SPGgFUVu0/OPbKFaBihaOeTPcLpmNk50lnSVOVvQr0o8FoZ5psqz8y3oR78h25nfskCud5phQuj8Tjp1sYSxJgzZ52gUwLRuyGnoFeyA6671rAWcrbsGPbdTku0CmUqUxCDQ0kB+vyBdnmbAv48TxPBC73EQMn5XVhKZB7rLhjJL7dPg4j9lYTV8eRs4PCexMIQtTnsW8/7706uAkvnukkU9duTGZru8ODNTjsIzFq6DTByVL6ObZCsh4pLzXoiQjiUSLePVAILoRDem903i1eeCGwKplTdhzuY4bstJWaFx5sCOLRrOWbIFFu6cx5Y/nwUzYtYSFPXKsmI+QEBxXocIWz7ieBdZsSlG6t0rnF5xnu7UCyb6zTjdIS4RXm09Vatlkxz4LN73Wa3NIhKk2J8yWIfng9luQsJXvPbgnAsJYRoKAqdeN5LO5ujlehQ2NUWjfvlsxkcjhk+95Oy0SuXrxaKaMS9ApVBXqx/6ddYRUj+UaXi8IezWhzOHsjhl2piGbDs2HJTHOe6LLhr+MOKU+RiYkiHrNcRbQqc9Eh9SD76kOoUayB4Ay/ngTrJBQQfeV+YIKhiko2Q8FaLCA8djiUxf64GRJjgkAfgFJhnc971EQocSdcgT9kcYGiW25Qv2vo879Giximxg1YnxhRdQrDiE7cGquoJXrenb1RI=;
+  skin_right_leg: 'true'
+  skin_hat: 'true'
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  offhand: rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAAA3QAAj09dAABdnQABHR5cGV1cQB+AAYAAAADdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEF10AAZTSElFTEQ=
+  skin_cape: 'true'
+hologram:
+  lines:
+  - '&5&lЗащита особняка'
+  - '&6Каждую субботу &bв &617:30'
+  - ''
+  - '&dОдолейте &bРигурда &dи его &bбанду гоблинов&d!'
+  - '&dДля входа на арену используйте &6/siege join'
+  - '&dИли &bкликните &dна NPC'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;c2llZ2Ugam9pbg==;0;RIGHT_CLICK;0

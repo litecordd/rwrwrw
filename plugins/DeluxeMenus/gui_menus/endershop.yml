@@ -1,0 +1,308 @@
+menu_title: §fꈁꀀꈂꍓꈂꀁ§0ꈃꄅ
+open_command: endershop
+size: 54
+items:
+  информация:
+    display_name: '&r&#ffaa00Информация&r'
+    slot: 4
+    material: bubble_coral
+    model_data: 1001
+    lore:
+    - '&r'
+    - '&r&#ffffffСобирайте &r&#aa00aaОсколки Энда&r'
+    - '&r&#ffffffв новых строениях ЭндерМира — Корабле и Башне.&r'
+    - '&r'
+    - '&r&#ffffffА затем обменивайте их на нужные&r'
+    - '&r&#ffffffВам &r&#aa00aaпредметы &r&#ffffffили &r&#aa00aaзелья.&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  эндер-топор:
+    display_name: '&r&l&#ff55ff&lЭндер-Топор&r'
+    slot: 21
+    material: netherite_axe
+    model_data: 1001
+    lore:
+    - '&r&#aaaaaaЗаговор огня II&r'
+    - '&r&#aaaaaaОстрота VI&r'
+    - '&r&#aaaaaaПрочность III&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0025 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 25
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e25'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 25'
+    - '[console] minecraft:give %player_name% netherite_axe{CustomModelData:1001,display:{Name:''{"text":"Эндер-Топор","color":"#ff55ff","bold":true,"italic":false}''},Enchantments:[{id:"minecraft:fire_aspect",lvl:2s},{id:"minecraft:sharpness",lvl:6s},{id:"minecraft:unbreaking",lvl:3s}]}
+      1'
+    - '[refresh]'
+  ловушка:
+    display_name: '&r&l&#aa00aa&lЭндер Ловушка&r'
+    slot: 22
+    material: heart_of_the_sea
+    model_data: 1001
+    lore:
+    - '&r&#ff5555Проклятие утраты &r'
+    - '&r&#aaaaaa&r'
+    - '&r&#aaaaaaПри нажатии ПКМ:&r'
+    - '&r&#5555ffСтавит ловушку вокруг игрока&r'
+    - '&r&#5555ffЗапрещает телепортацию хорусом и перлами&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0010 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 10
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e10'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 10'
+    - '[console] mcrwitems ENDER_TRAP %player_name%'
+    - '[refresh]'
+  шлем:
+    display_name: '&r&l&#ffff55&lНерушимый Шлем&r'
+    slot: 23
+    material: golden_helmet
+    lore:
+    - '&r&#aaaaaaЗащита V&r'
+    - '&r&#aaaaaaПодводное дыхание III&r'
+    - '&r&#ff5555Проклятие утраты &r'
+    - '&r&#5555ffНеразрушаемый&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0035 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 35
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e35'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 35'
+    - '[console] minecraft:give %player_name% golden_helmet{display:{Name:''{"text":"Нерушимый
+      Шлем","color":"#ffff55","bold":true,"italic":false}''},Enchantments:[{id:"minecraft:protection",lvl:5s},{id:"minecraft:respiration",lvl:3s},{id:"minecraft:vanishing_curse",lvl:1s}],Unbreakable:1b}
+      1'
+    - '[refresh]'
+  скорость:
+    display_name: '&r&#55ffffСкорость II&r'
+    slot: 37
+    material: potion
+    lore:
+    - '&r&#ffffffПолучить &r&#55ffffСкорость II &r&#ffffffна &r&#55ffff1 час&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0015 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 15
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e15'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 15'
+    - '[console] minecraft:give %player_name% potion{display:{Name:''{"text":"Скорость
+      II","color":"#55ffff","italic":false}'',Lore:[''{"text":"Скорость II на 1 час","color":"white","italic":false}'']},Potion:"minecraft:empty",CustomPotionEffects:[{Id:1b,Amplifier:1b,Duration:72000}],CustomPotionColor:8171462}
+      1'
+    - '[refresh]'
+  инвиз:
+    display_name: '&r&#55ffffНевидимость&r'
+    slot: 38
+    material: potion
+    lore:
+    - '&r&#ffffffПолучить &r&#55ffffНевидимость &r&#ffffffна &r&#55ffff1 час&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0015 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 15
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e15'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 15'
+    - '[console] minecraft:give %player_name% potion{display:{Name:''{"text":"Невидимость","color":"#55ffff","italic":false}'',Lore:[''{"text":"Невидимость
+      на 1 час","color":"white","italic":false}'']},Potion:"minecraft:empty",CustomPotionEffects:[{Id:14b,Amplifier:0b,Duration:72000}],CustomPotionColor:8356754}
+      1'
+    - '[refresh]'
+  огнестойкость:
+    display_name: '&r&#55ffffОгнестойкость&r'
+    slot: 39
+    material: potion
+    lore:
+    - '&r&#ffffffПолучить &r&#55ffffОгнестойкость &r&#ffffffна &r&#55ffff1 час&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0015 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 15
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e15'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 15'
+    - '[console] minecraft:give %player_name% potion{display:{Name:''{"text":"Огнестойкость","color":"#55ffff","italic":false}'',Lore:[''{"text":"Огнестойкость
+      на 1 час","color":"white","italic":false}'']},Potion:"minecraft:empty",CustomPotionEffects:[{Id:12b,Amplifier:0b,Duration:72000}],CustomPotionColor:14981690}
+      1'
+    - '[refresh]'
+  удача:
+    display_name: '&r&#55ffffУдача&r'
+    slot: 40
+    material: potion
+    lore:
+    - '&r&#ffffffПолучить &r&#55ffffУдача &r&#ffffffна &r&#55ffff1 час&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0010 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 10
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e10'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 10'
+    - '[console] minecraft:give %player_name% potion{display:{Name:''{"text":"Удача","color":"#55ffff","italic":false}'',Lore:[''{"text":"Удача
+      на 1 час","color":"white","italic":false}'']},Potion:"minecraft:empty",CustomPotionEffects:[{Id:26b,Amplifier:0b,Duration:72000}],CustomPotionColor:3381504}
+      1'
+    - '[refresh]'
+  '41':
+    display_name: '&r&#55ffffПрыгучесть&r'
+    slot: 41
+    material: potion
+    lore:
+    - '&r&#ffffffПолучить &r&#55ffffПрыгучесть &r&#ffffffна &r&#55ffff1 час&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0015 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 15
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e15'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 15'
+    - '[console] minecraft:give %player_name% potion{display:{Name:''{"text":"Прыгучесть","color":"#55ffff","italic":false}'',Lore:[''{"text":"Прыгучесть
+      на 1 час","color":"white","italic":false}'']},Potion:"minecraft:empty",CustomPotionEffects:[{Id:8b,Amplifier:0b,Duration:72000}],CustomPotionColor:2293580}
+      1'
+    - '[refresh]'
+  регенка:
+    display_name: '&r&#55ffffРегенерация II&r'
+    slot: 42
+    material: potion
+    lore:
+    - '&r&#ffffffПолучить &r&#55ffffРегенерация II &r&#ffffffна &r&#55ffff30 минут&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0025 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 25
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e25'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 25'
+    - '[console] minecraft:give %player_name% potion{display:{Name:''{"text":"Регенерация
+      II","color":"#55ffff","italic":false}'',Lore:[''{"text":"Регенерация II на 30
+      минут","color":"white","italic":false}'']},Potion:"minecraft:empty",CustomPotionEffects:[{Id:10b,Amplifier:1b,Duration:36000}],CustomPotionColor:13458603}
+      1'
+    - '[refresh]'
+  силка:
+    display_name: '&r&#55ffffСила II&r'
+    slot: 43
+    material: potion
+    lore:
+    - '&r&#ffffffПолучить &r&#55ffffСила II &r&#ffffffна &r&#55ffff1 час&r'
+    - '&r'
+    - '&r&#aaaaaa=====================&r'
+    - '&r'
+    - '&r&#ffffffЦена: &r&#ffaa0015 &r&#aa00aaОсколков Энда&r'
+    - '&r'
+    item_flags:
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_coral:
+          type: has item
+          material: BUBBLE_CORAL
+          amount: 15
+      deny_commands:
+      - '[message] &5Странник &7» &cНедостаточно осколков! &7У вас &e%checkitem_amount_mat:BUBBLE_CORAL%&7,
+        нужно &e15'
+    click_commands:
+    - '[console] minecraft:clear %player_name% bubble_coral 15'
+    - '[console] minecraft:give %player_name% potion{display:{Name:''{"text":"Сила
+      II","color":"#55ffff","italic":false}'',Lore:[''{"text":"Сила II на 1 час","color":"white","italic":false}'']},Potion:"minecraft:empty",CustomPotionEffects:[{Id:5b,Amplifier:1b,Duration:72000}],CustomPotionColor:9643043}
+      1'
+    - '[refresh]'

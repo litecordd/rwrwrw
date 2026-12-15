@@ -1,0 +1,56 @@
+menu_title: '&fꈁꀀꈂꌔꈂꀁ&0ꈃꄈ'
+open_command: codes
+register_command: true
+size: 54
+items:
+  'lapsha':
+    material: tnt_minecart
+    amount: 1
+    slot: 21
+    display_name: '§x§F§B§A§F§0§8§lL§x§F§C§A§2§0§7§lA§x§F§C§9§5§0§6§lP§x§F§D§8§8§0§5§lS§x§F§E§7§B§0§3§lH§x§F§F§5§3§0§0§lA'
+    lore:
+    - ''
+    - ' &7Нажмите, чтобы активировать'
+    - ' &7Код LAPSHA'
+    - ''
+    left_click_commands:
+    - '[player] code lapsha'
+    right_click_commands:
+    - '[player] code lapsha'
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - KNOCKBACK;1
+  'lapshik':
+    material: tnt_minecart
+    amount: 1
+    slot: 22
+    display_name: '§x§F§B§A§F§0§8§lL§x§F§C§A§0§0§7§lA§x§F§C§9§0§0§5§lP§x§F§D§8§1§0§4§lS§x§F§E§7§2§0§3§lH§x§F§E§6§2§0§1§lI§x§F§F§5§3§0§0§lK'
+    lore:
+    - ''
+    - ' &7Нажмите, чтобы активировать'
+    - ' &7Код LAPSHIK'
+    - ''
+    left_click_commands:
+    - '[player] code lapshik'
+    right_click_commands:
+    - '[player] code lapshik'
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - KNOCKBACK;1
+  'lapshabonus':
+    material: tnt_minecart
+    amount: 1
+    slot: 23
+    display_name: '§x§F§B§A§F§0§8§lB§x§F§C§9§8§0§6§lO§x§F§D§8§1§0§4§lN§x§F§E§6§A§0§2§lU§x§F§F§5§3§0§0§lS'
+    lore:
+    - ''
+    - ' &7Нажмите, чтобы активировать'
+    - ' &7Код LAPSHABONUS'
+    - ''
+    left_click_commands:
+    - '[player] code lapshabonus'
+    right_click_commands:
+    - '[player] code lapshabonus'
+    item_flags: [HIDE_ENCHANTS, HIDE_ATTRIBUTES]
+    enchantments:
+    - KNOCKBACK;1

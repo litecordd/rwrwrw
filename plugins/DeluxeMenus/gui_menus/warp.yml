@@ -1,0 +1,31 @@
+menu_title: '&fꈁꀀꈂꌄꈂꀁ&0ꈃꄂ'
+open_command:
+- warp
+- warps
+size: 54
+items:
+  server_warp:
+    material: command_block
+    slot: 21
+    display_name: '&6Серверные варпы'
+    left_click_commands:
+    - '[openguimenu] warp_server'
+    right_click_commands:
+    - '[openguimenu] warp_server'
+  donater_warp:
+    material: diamond
+    slot: 23
+    display_name: '&6Донатерские варпы'
+    left_click_commands:
+    - '[player] mcrwwarps:warp'
+    right_click_commands:
+    - '[player] mcrwwarps:warp'
+  back:
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[openguimenu] menu'
+    right_click_commands:
+    - '[openguimenu] menu'

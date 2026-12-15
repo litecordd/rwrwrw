@@ -1,0 +1,13 @@
+global:
+  auto updater:
+    notify: false
+    download: false
+    delay: 43200
+  metrics: false
+  chat warnings: true
+  background compiler: true
+  ignore version check: null
+  debug: false
+  detailed error: false
+  script engine: JavaScript
+  suppressed reports: null

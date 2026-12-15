@@ -1,0 +1,12 @@
+location: spawn:53,746:62,905:-41,309
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&d&lПортал в Эндер-мир'
+    height: 0.3
+  actions: {}

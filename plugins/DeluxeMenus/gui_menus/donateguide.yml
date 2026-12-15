@@ -1,0 +1,59 @@
+# Настройки меню ReallyWorld — mcdev.su
+menu_title: '§fꈁꀀꈂꌆꈂꀁ§0ꈃꄁ'
+open_command: donateguide
+size: 54
+items:
+  '21':
+    display_name: '&r&#ffaa00Донат магазин&r'
+    slot: 21
+    material: end_crystal
+    item_flags: [HIDE_ATTRIBUTES]
+    left_click_commands:
+    - '[player] shop'
+    right_click_commands:
+    - '[player] shop'
+  '23':
+    display_name: '&r&#ffaa00RW+&r'
+    slot: 23
+    material: sunflower
+    item_flags: [HIDE_ATTRIBUTES]
+    left_click_commands:
+    - '[player] plus'
+    right_click_commands:
+    - '[player] plus'
+  '30':
+    display_name: '&r&#ffaa00Прокачка эндер-честа&r'
+    slot: 30
+    material: ender_chest
+    item_flags: [HIDE_ATTRIBUTES]
+    left_click_commands: 
+    - '[player] ec'
+    right_click_commands:
+    - '[player] ec'
+  '31':
+    display_name: '&r&#ffaa00Привилегии&r'
+    slot: 31
+    material: chest
+    item_flags: [HIDE_ATTRIBUTES]
+    left_click_commands:
+    - '[player] donate'
+    right_click_commands:
+    - '[player] donate'
+  '32':
+    display_name: '&r&#ffaa00Кейсы&r'
+    slot: 32
+    material: orange_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+    left_click_commands:
+    - '[player] warp case'
+    right_click_commands:
+    - '[player] warp case'
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[player] guide'
+    right_click_commands:
+    - '[player] guide'

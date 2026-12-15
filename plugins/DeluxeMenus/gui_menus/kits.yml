@@ -1,0 +1,450 @@
+menu_title: §fꈁꀀꈂꌹꈂꀁ§fꈃꄑ
+open_command:
+- kits
+- kit
+- extract_779
+size: 54
+items:
+  light_gray_shulker_box:
+    material: light_gray_shulker_box
+    slot: 12
+    display_name: '&#AAAAAAНачальный набор'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#55FF55Всем'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit start'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_start'
+  blue_shulker_box:
+    material: blue_shulker_box
+    slot: 13
+    display_name: '&#AAAAAAНабор &#0122FC&lH&#1537FD&lE&#284CFE&lR&#3C61FF&lO'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#0122FC&lH&#1537FD&lE&#284CFE&lR&#3C61FF&lO'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit hero'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_hero'
+  yellow_shulker_box:
+    material: yellow_shulker_box
+    slot: 14
+    display_name: '&#AAAAAAНабор &#FFDE00&lT&#F4E600&lI&#EAEF00&lT&#DFF700&lA&#D4FF00&lN'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FFDE00&lT&#F4E600&lI&#EAEF00&lT&#DFF700&lA&#D4FF00&lN'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit titan'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_titan'
+  lime_shulker_box:
+    material: lime_shulker_box
+    slot: 20
+    display_name: '&#AAAAAAНабор &#2CFF01&lA&#39FF1B&lV&#46FF34&lE&#53FF4E&lN&#5FFF67&lG&#6CFF81&lE&#79FF9A&lR'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#2CFF01&lA&#39FF1B&lV&#46FF34&lE&#53FF4E&lN&#5FFF67&lG&#6CFF81&lE&#79FF9A&lR'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit avenger'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_avenger'
+  cyan_shulker_box:
+    material: cyan_shulker_box
+    slot: 21
+    display_name: '&#AAAAAAНабор &#41B2DD&lO&#38BCE2&lV&#2EC6E7&lE&#25D0EC&lR&#1CD9F0&lL&#13E3F5&lO&#09EDFA&lR&#00F7FF&lD'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#41B2DD&lO&#38BCE2&lV&#2EC6E7&lE&#25D0EC&lR&#1CD9F0&lL&#13E3F5&lO&#09EDFA&lR&#00F7FF&lD'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit overlord'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_overlord'
+  orange_shulker_box:
+    material: orange_shulker_box
+    slot: 22
+    display_name: '&#AAAAAAНабор &#FF9100&lM&#FF9809&lA&#FFA013&lG&#FFA71C&lI&#FFAE25&lS&#FFB52E&lT&#FFBD38&lE&#FFC441&lR'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FF9100&lM&#FF9809&lA&#FFA013&lG&#FFA71C&lI&#FFAE25&lS&#FFB52E&lT&#FFBD38&lE&#FFC441&lR'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit magister'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_magister'
+  red_shulker_box:
+    material: red_shulker_box
+    slot: 23
+    display_name: '&#AAAAAAНабор &#DD2F2F&lI&#E13434&lM&#E63838&lP&#EA3D3D&lE&#EE4141&lR&#F24646&lA&#F74A4A&lT&#FB4F4F&lO&#FF5353&lR'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#DD2F2F&lI&#E13434&lM&#E63838&lP&#EA3D3D&lE&#EE4141&lR&#F24646&lA&#F74A4A&lT&#FB4F4F&lO&#FF5353&lR'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit imperator'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_imperator'
+  purple_shulker_box:
+    material: purple_shulker_box
+    slot: 24
+    display_name: '&#AAAAAAНабор &#FD00E4&lD&#F107E9&lR&#E60EED&lA&#DA16F2&lG&#CF1DF6&lO&#C324FB&lN'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FD00E4&lD&#F107E9&lR&#E60EED&lA&#DA16F2&lG&#CF1DF6&lO&#C324FB&lN'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit dragon'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_dragon'
+  orange_shulker_box_1:
+    material: orange_shulker_box
+    slot: 29
+    display_name: '&#AAAAAAНабор &#FFAA00&lPLUS'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FFAA00&lPLUS'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit plus'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_plus'
+  red_shulker_box_1:
+    material: red_shulker_box
+    slot: 30
+    display_name: '&#AAAAAAНабор &#AA0000&lPLUSPRO'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#AA0000&lPLUSPRO'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit pluspro'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_pluspro'
+  brown_shulker_box:
+    material: brown_shulker_box
+    slot: 31
+    display_name: '&#AAAAAAНабор &#900098&lB&#B210BA&lU&#D31FDD&lL&#F52FFF&lL'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#900098&lB&#B210BA&lU&#D31FDD&lL&#F52FFF&lL'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit bull'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_bull'
+  white_shulker_box:
+    material: white_shulker_box
+    slot: 32
+    display_name: '&#AAAAAAНабор &#D3D3D3&lR&#DCDCDC&lA&#E5E5E5&lB&#EDEDED&lB&#F6F6F6&lI&#FFFFFF&lT'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#D3D3D3&lR&#DCDCDC&lA&#E5E5E5&lB&#EDEDED&lB&#F6F6F6&lI&#FFFFFF&lT'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit rabbit'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_rabbit'
+  orange_shulker_box_2:
+    material: orange_shulker_box
+    slot: 33
+    display_name: '&#AAAAAAНабор &#FF5D0E&lT&#FD650B&lI&#FB6D07&lG&#F87504&lE&#F67D00&lR'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FF5D0E&lT&#FD650B&lI&#FB6D07&lG&#F87504&lE&#F67D00&lR'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit tiger'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_tiger'
+  orange_shulker_box_3:
+    material: orange_shulker_box
+    slot: 37
+    display_name: '&#AAAAAAНабор &#FFAA00&lDHELPER'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FFAA00&lDHELPER'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit dhelper'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_dhelper'
+  black_shulker_box:
+    material: black_shulker_box
+    slot: 38
+    display_name: '&#AAAAAAНабор &#282828&lB&#383838&lU&#484848&lN&#585858&lN&#686868&lY'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#282828&lB&#383838&lU&#484848&lN&#585858&lN&#686868&lY'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit bunny'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_bunny'
+  green_shulker_box:
+    material: green_shulker_box
+    slot: 39
+    display_name: '&#AAAAAAНабор &#0A6C0B&lH&#0B790C&lY&#0D850E&lD&#0E920F&lR&#0F9E10&lA'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#0A6C0B&lH&#0B790C&lY&#0D850E&lD&#0E920F&lR&#0F9E10&lA'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit hydra'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_hydra'
+  lime_shulker_box_1:
+    material: lime_shulker_box
+    slot: 40
+    display_name: '&#AAAAAAНабор &#00FF00&lC&#1DFF1D&lO&#39FF39&lB&#56FF56&lR&#72FF72&lA'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#00FF00&lC&#1DFF1D&lO&#39FF39&lB&#56FF56&lR&#72FF72&lA'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit cobra'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_cobra'
+  orange_shulker_box_4:
+    material: orange_shulker_box
+    slot: 41
+    display_name: '&#AAAAAAНабор &#FFAA00&lGOD'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FFAA00&lGOD'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit god'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_god'
+  red_shulker_box_2:
+    material: red_shulker_box
+    slot: 42
+    display_name: '&#AAAAAAНабор &#FF5555&lVAMPIRE'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FF5555&lVAMPIRE'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit vampire'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_vampire'
+  orange_shulker_box_5:
+    material: orange_shulker_box
+    slot: 43
+    display_name: '&#AAAAAAНабор &#FFAA00&lPEGAS'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FFAA00&lPEGAS'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#FFAA00Левая &#AAAAAAкнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit pegas'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_pegas'
+  green_shulker_box_1:
+    material: green_shulker_box
+    slot: 48
+    display_name: '&#AAAAAAНабор &#C6FF4D&lF&#93DF33&lA&#61BE1A&lR&#2E9E00&lM'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FFAA00за рилики в &#FFFF55/shop'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#AAAAAAКупить можно только в &#FFAA00/shop'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit farm'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_farm'
+  brown_shulker_box_1:
+    material: brown_shulker_box
+    slot: 49
+    display_name: '&#AAAAAAНабор &#E0B080&lP&#AD7D4F&lV&#7A4A1E&lE'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FFAA00за рилики в &#FFFF55/shop'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#AAAAAAКупить можно только в &#FFAA00/shop'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit pve'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_pve'
+  red_shulker_box_3:
+    material: red_shulker_box
+    slot: 50
+    display_name: '&#AAAAAAНабор &#FF4D4D&lP&#C52626&lV&#8B0000&lP'
+    lore:
+    - ''
+    - '&#AAAAAA Доступен: &#FFAA00за рилики в &#FFFF55/shop'
+    - ''
+    - '&#FFAA00Правая &#AAAAAAкнопка для предпросмотра'
+    - '&#AAAAAAКупить можно только в &#FFAA00/shop'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit pvp'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_pvp'
+  dmoder:
+    material: light_gray_shulker_box
+    slot: 44
+    display_name: '&7Набор &#4B69FE&lD&#4672FE&l.&#417BFE&lM&#3D84FE&lO&#388DFD&lD&#3396FD&lE&#2E9FFD&lR'
+    lore:
+    - ''
+    - '&7  Доступен: &#4B69FE&lD&#4672FE&l.&#417BFE&lM&#3D84FE&lO&#388DFD&lD&#3396FD&lE&#2E9FFD&lR'
+    - ''
+    - '&6Правая &7кнопка для предпросмотра'
+    - '&6Левая &7кнопка для получения'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[player] kit dmoder'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] kit_dmoder'
+  arrow:
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]'
+    - '[player] menu'
+    right_click_commands:
+    - '[close]'
+    - '[player] menu'

@@ -1,0 +1,88 @@
+settings:
+  world-name: "world"
+  teleport-range:
+    min-x: -5000
+    max-x: 5000
+    min-z: -5000
+    max-z: 5000
+    min-y: 60
+  require-full-armor: true
+  combat-seconds: -1
+  location-cache:
+    target-size: 5
+    max-search-attempts: 40
+    check-interval-ticks: 60
+  unsafe-blocks:
+    - WATER
+    - LAVA
+    - MAGMA_BLOCK
+    - CACTUS
+    - FIRE
+    - SOUL_FIRE
+    - SWEET_BERRY_BUSH
+  forbidden-biomes:
+    - OCEAN
+    - DEEP_OCEAN
+    - WARM_OCEAN
+    - LUKEWARM_OCEAN
+    - COLD_OCEAN
+    - DEEP_COLD_OCEAN
+    - DEEP_FROZEN_OCEAN
+    - FROZEN_OCEAN
+    - RIVER
+    - FROZEN_RIVER
+    - JUNGLE
+    - BAMBOO_JUNGLE
+    - SPARSE_JUNGLE
+    - THE_VOID
+
+gui:
+  warning-menu:
+    title: "&4&lВНИМАНИЕ!"
+    size: 45
+    confirm-item:
+      material: DIAMOND_SWORD
+      slot: 22
+      name: "&4&l  Внимание!"
+      lore:
+        - ""
+        - "  &6Нажав сюда, вы попадаете в список"
+        - "  &6игроков, которые хотят начать PVP!"
+        - ""
+        - "  &6Вы сможете выбрать любого игрока."
+        - "  &6И любой игрок сможет выбрать вас!"
+        - ""
+        - "  &6После выбора ВЫ и ваш соперник"
+        - "  &6будет перенесен в случайное место"
+        - "  &6где и начнется ваше PVP!"
+        - ""
+        - "  &7(Нажмите, чтобы войти)"
+
+  queue-menu:
+    title: "&0&lPVP &6>> &7Ожидание..."
+    size: 54
+    player-head:
+      name: "&6%player%"
+      lore:
+        - ""
+        - "&cНажмите, чтобы начать PVP"
+        - ""
+
+messages:
+  prefix: "&6&lPVP &7» "
+  no-armor: "%prefix%&cНаденьте броню!"
+  cannot-select-self: "%prefix%&cВы не можете выбрать себя!"
+  player-left-queue: "%prefix%&cИгрок уже покинул очередь!"
+  player-offline: "%prefix%&cИгрок оффлайн."
+  click-on-head: "%prefix%&cНажми на голову игрока!"
+  broadcast-wait: "%prefix%&fИгрок &6%player% &fждет соперника! &6/pvp"
+  enable-broadcast: true
+  reload-success: "%prefix%&aКонфигурация успешно перезагружена!"
+  no-permission: "%prefix%&cУ вас нет прав!"
+  only-players: "%prefix%&cЭта команда доступна только игрокам!"
+  start-title:
+    main: "&4&lPVP Началось!"
+    sub: "&6Удачи"
+    fade-in: 10
+    stay: 70
+    fade-out: 20

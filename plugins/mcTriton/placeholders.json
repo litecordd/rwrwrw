@@ -1,0 +1,148 @@
+{
+  "metadata": {
+    "blacklist": true,
+    "servers": []
+  },
+  "items": [
+    {
+      "key": "link.vk",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://mcdev.su"
+      }
+    },
+    {
+      "key": "link.website",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://mcdev.su"
+      }
+    },
+    {
+      "key": "link.discord",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://mcdev.su"
+      }
+    },
+    {
+      "key": "link.telegram",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://mcdev.su"
+      }
+    },
+    {
+      "key": "brand.name",
+      "type": "text",
+      "languages": {
+        "ru_RU": "mcDev"
+      }
+    },
+    {
+      "key": "brand.name.colored",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&6mcDev"
+      }
+    },
+    {
+      "key": "brand.name.upper",
+      "type": "text",
+      "languages": {
+        "ru_RU": "MCDEV"
+      }
+    },
+    {
+      "key": "brand.name.bold",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&6&lmcDev"
+      }
+    },
+    {
+      "key": "brand.prefix",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&6mcDev &7»"
+      }
+    },
+    {
+      "key": "brand.prefix.bold",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&6&lmcDev &7»"
+      }
+    },
+    {
+      "key": "site.domain",
+      "type": "text",
+      "languages": {
+        "ru_RU": "mcdev.su"
+      }
+    },
+    {
+      "key": "site.domain.lower",
+      "type": "text",
+      "languages": {
+        "ru_RU": "mcdev.su"
+      }
+    },
+    {
+      "key": "site.domain.upper",
+      "type": "text",
+      "languages": {
+        "ru_RU": "MCDEV.SU"
+      }
+    },
+    {
+      "key": "site.www",
+      "type": "text",
+      "languages": {
+        "ru_RU": "mcdev.su"
+      }
+    },
+    {
+      "key": "site.url",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://mcdev.su"
+      }
+    },
+    {
+      "key": "server.address",
+      "type": "text",
+      "languages": {
+        "ru_RU": "localhost:25565"
+      }
+    },
+    {
+      "key": "link.telegram.mc",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://mcdev.su"
+      }
+    },
+    {
+      "key": "link.telegram.reward",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://mcdev.su"
+      }
+    },
+    {
+      "key": "message.buy",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&f"
+      }
+    },
+    {
+      "key": "message.fix",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&f"
+      }
+    }
+  ]
+}

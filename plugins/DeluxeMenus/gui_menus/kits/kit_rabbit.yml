@@ -1,0 +1,236 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kitrabbit.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kitrabbit
+size: 54
+items:
+  '2':
+
+    slot: 2
+    material: netherite_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '3':
+
+    slot: 3
+    material: netherite_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+
+    slot: 4
+    material: netherite_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '5':
+
+    slot: 5
+    material: netherite_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '6':
+    display_name: '&e&lПасхальное яйцо&r'
+    slot: 6
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYyYTUxNzM4NzkwNDMyOTAxNmE4ZTI1NmM0YjU1MTkyYTZjOWIxNzIwZTQ5YjVhNDQwMTkyNzZjOWMyZmJiMyJ9fX0=
+    lore:
+    - '&r&#ff5555Когда во второй руке:&r'
+    - '&r&#ffff55+2.5 к урону&r'
+    - '&r&#ffff55+6.5 к стойкости&r'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '9':
+
+    slot: 9
+    material: netherite_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '10':
+
+    slot: 10
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '11':
+
+    slot: 11
+    material: netherite_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '12':
+
+    slot: 12
+    material: netherite_axe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '13':
+
+    slot: 13
+    material: netherite_shovel
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '14':
+
+    slot: 14
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+
+    slot: 15
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+
+    slot: 16
+    material: enchanted_golden_apple
+    amount: 3
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+
+    slot: 17
+    material: end_crystal
+    amount: 14
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+
+    slot: 19
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+
+    slot: 20
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+
+    slot: 21
+    material: golden_carrot
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: golden_apple
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: obsidian
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: lapis_block
+    amount: 15
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+
+    slot: 25
+    material: shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '26':
+
+    slot: 26
+    material: arrow
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '27':
+
+    slot: 27
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '28':
+
+    slot: 28
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '29':
+
+    slot: 29
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '30':
+
+    slot: 30
+    material: gold_block
+    amount: 15
+    item_flags: [HIDE_ATTRIBUTES]
+  '31':
+
+    slot: 31
+    material: iron_block
+    amount: 15
+    item_flags: [HIDE_ATTRIBUTES]
+  '32':
+
+    slot: 32
+    material: diamond_block
+    amount: 15
+    item_flags: [HIDE_ATTRIBUTES]
+  '33':
+
+    slot: 33
+    material: chorus_fruit
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '34':
+
+    slot: 34
+    material: tipped_arrow
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '35':
+
+    slot: 35
+    material: tipped_arrow
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa0030 дней&r'
+    - '&r&#ffffffДоступен &#d3d3d3&lR&r&l&#dcdcdc&lA&r&l&#e5e5e5&lB&r&l&#ededed&lB&r&l&#f6f6f6&lI&r&l&#ffffff&lT&r'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit rabbit'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit rabbit'
+    item_flags: [HIDE_ATTRIBUTES]

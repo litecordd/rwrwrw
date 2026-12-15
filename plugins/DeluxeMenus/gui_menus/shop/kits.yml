@@ -1,0 +1,284 @@
+menu_title: '&fꈁꀀꈂꌶꈂꀁ&0ꈃꄅ'
+open_command:
+- shop_kits
+- kitshop
+size: 54
+items:
+  information:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - ' &fВаш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  kit_tiger:
+    material: ORANGE_SHULKER_BOX
+    slot: 20
+    display_name: '&7Набор &#FF5D0E&lT&#FD650B&lI&#FB6D07&lG&#F87504&lE&#F67D00&lR'
+    lore:
+    - ''
+    - '  &fЦена: &62697 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2697
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2697'
+    - '[console] cashback %player_name% 2697'
+    - '[close]'
+    - '[console] kit tiger %player_name%'
+  kit_bunny:
+    material: BLACK_SHULKER_BOX
+    slot: 21
+    display_name: '&7Набор &#282828&lB&#383838&lU&#484848&lN&#585858&lN&#686868&lY'
+    lore:
+    - ''
+    - '  &fЦена: &62997 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2997
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2997'
+    - '[console] cashback %player_name% 2997'
+    - '[close]'
+    - '[console] kit bunny %player_name%'
+  kit_dhelper:
+    material: YELLOW_SHULKER_BOX
+    slot: 22
+    display_name: '&7Набор &6&lDHELPER'
+    lore:
+    - ''
+    - '  &fЦена: &63447 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 3447
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 3447'
+    - '[console] cashback %player_name% 3447'
+    - '[close]'
+    - '[console] kit dhelper %player_name%'
+  kit_rabbit:
+    material: WHITE_SHULKER_BOX
+    slot: 23
+    display_name: '&7Набор &#D3D3D3&lR&#DCDCDC&lA&#E5E5E5&lB&#EDEDED&lB&#F6F6F6&lI&#FFFFFF&lT'
+    lore:
+    - ''
+    - '  &fЦена: &64047 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 4047
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 4047'
+    - '[console] cashback %player_name% 4047'
+    - '[close]'
+    - '[console] kit rabbit %player_name%'
+  kit_cobra:
+    material: LIME_SHULKER_BOX
+    slot: 24
+    display_name: '&7Набор &#00FF00&lC&#1DFF1D&lO&#39FF39&lB&#56FF56&lR&#72FF72&lA'
+    lore:
+    - ''
+    - '  &fЦена: &64497 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 4497
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 4497'
+    - '[console] cashback %player_name% 4497'
+    - '[close]'
+    - '[console] kit cobra %player_name%'
+  kit_vampire:
+    material: RED_SHULKER_BOX
+    slot: 29
+    display_name: '&7Набор &#FF5555&lVAMPIRE'
+    lore:
+    - ''
+    - '  &fЦена: &65097 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 5097
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 5097'
+    - '[console] cashback %player_name% 5097'
+    - '[close]'
+    - '[console] kit vampire %player_name%'
+  kit_hydra:
+    material: GREEN_SHULKER_BOX
+    slot: 30
+    display_name: '&7Набор &#0A6C0B&lH&#0B790C&lY&#0D850E&lD&#0E920F&lR&#0F9E10&lA'
+    lore:
+    - ''
+    - '  &fЦена: &65397 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 5397
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 5397'
+    - '[console] cashback %player_name% 5397'
+    - '[close]'
+    - '[console] kit hydra %player_name%'
+  kit_pegas:
+    material: ORANGE_SHULKER_BOX
+    slot: 31
+    display_name: '&7Набор &6&lPEGAS'
+    lore:
+    - ''
+    - '  &fЦена: &65697 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 5697
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 5697'
+    - '[console] cashback %player_name% 5697'
+    - '[close]'
+    - '[console] kit pegas %player_name%'
+  kit_dstmoder:
+    material: MAGENTA_SHULKER_BOX
+    slot: 32
+    display_name: '&7Набор &9&lD.ST.MODER'
+    lore:
+    - ''
+    - '  &fЦена: &65997 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 5997
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 5997'
+    - '[console] cashback %player_name% 5997'
+    - '[close]'
+    - '[console] kit dstmoder %player_name%'
+  kit_pluspro:
+    material: RED_SHULKER_BOX
+    slot: 33
+    display_name: '&7Набор &#AA0000&lPLUSPRO'
+    lore:
+    - ''
+    - '  &fЦена: &62997 %mcrwrp_menu_really1%'
+    - ''
+    left_click_requirement:
+      requirements:
+        money_requirement:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2997
+          deny_commands:
+          - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+          - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    left_click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2997'
+    - '[console] cashback %player_name% 2997'
+    - '[close]'
+    - '[console] kit pluspro %player_name%'
+  arrow:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'

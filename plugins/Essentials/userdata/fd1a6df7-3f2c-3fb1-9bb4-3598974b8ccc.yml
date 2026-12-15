@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1797268311451
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1797349856364
+  login: 1797348974774
+money: '423468756.6906847064104754'
+last-account-name: Itz_Solv1x
+lastlocation:
+  world: 8de9d192-7ad6-4276-9724-c68fbf7275d2
+  world-name: world
+  x: 43.43814682676078
+  y: -15.0625
+  z: -1726.5907014600004
+  yaw: 74.28329467773438
+  pitch: 12.540935516357422
+logoutlocation:
+  world: 8de9d192-7ad6-4276-9724-c68fbf7275d2
+  world-name: world
+  x: 51.94864025470255
+  y: -15.0
+  z: -1730.56144559508
+  yaw: 49.478363037109375
+  pitch: 19.159486770629883

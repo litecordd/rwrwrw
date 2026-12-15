@@ -1,0 +1,205 @@
+menu_title: §fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r
+open_command: kitsatana
+size: 54
+items:
+  item_0:
+    slot: 0
+    material: NETHERITE_HELMET
+    display_name: '&#DA0000&l\&#DF0E00&l\&#E31C00&l &#E82900&lШ&#ED3700&lл&#F14500&lе&#F55300&lм&#FA6100&l
+      &#FC6600&lС&#FA6100&lа&#F55300&lт&#F14500&lа&#ED3700&lн&#E82900&lы&#E31C00&l
+      &#DF0E00&l/&#DA0000&l/'
+    lore:
+    - '&#DA0000[&#DD0A00★&#E11300]&#E31D00 &#E72600О&#EA3000р&#ED3A00и&#F14300г&#F44D00и&#F75600н&#FA6000а&#FC6600ль&#FA6000н&#F75600ы&#F44D00й&#F14300
+      &#ED3A00п&#EA3000р&#E72600е&#E31D00д&#E11300м&#DD0A00е&#DA0000т'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_1:
+    slot: 1
+    material: NETHERITE_CHESTPLATE
+    display_name: '&#DA0000&l\&#DD0A00&l\&#E11500&l &#E41F00&lН&#E82A00&lа&#EB3400&lг&#F03F00&lр&#F34900&lу&#F65400&lд&#FA5F00&lн&#FD6900&lик&#FA5F00&l
+      &#F65400&lС&#F34900&lа&#F03F00&lт&#EB3400&lа&#E82A00&lн&#E41F00&lы&#E11500&l
+      &#DD0A00&l/&#DA0000&l/'
+    lore:
+    - '&#DA0000[&#DD0A00★&#E11300]&#E31D00 &#E72600О&#EA3000р&#ED3A00и&#F14300г&#F44D00и&#F75600н&#FA6000а&#FC6600ль&#FA6000н&#F75600ы&#F44D00й&#F14300
+      &#ED3A00п&#EA3000р&#E72600е&#E31D00д&#E11300м&#DD0A00е&#DA0000т'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_2:
+    slot: 2
+    material: NETHERITE_LEGGINGS
+    display_name: '&#DA0000&l\&#DE0D00&l\&#E21800&l &#E72500&lП&#EB3100&lо&#EF3D00&lн&#F34900&lо&#F75600&lж&#FB6200&lи&#FD6700&l
+      &#FB6200&lС&#F75500&lа&#F34900&lт&#EF3D00&lа&#EB3100&lн&#E72500&lы&#E21800&l
+      &#DE0C00&l/&#DA0000&l/'
+    lore:
+    - '&#DA0000[&#DD0A00★&#E11300]&#E31D00 &#E72600О&#EA3000р&#ED3A00и&#F14300г&#F44D00и&#F75600н&#FA6000а&#FC6600ль&#FA6000н&#F75600ы&#F44D00й&#F14300
+      &#ED3A00п&#EA3000р&#E72600е&#E31D00д&#E11300м&#DD0A00е&#DA0000т'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_3:
+    slot: 3
+    material: NETHERITE_BOOTS
+    display_name: '&#DA0000&l\&#DE0C00&l\&#E21800&l &#E62300&lБ&#EA2E00&lо&#EE3A00&lт&#F14600&lи&#F55200&lн&#F95D00&lк&#FD6800&lи
+      &#F95D00&lС&#F55200&lа&#F14600&lт&#EE3A00&lа&#EA2E00&lн&#E62300&lы&#E21800&l
+      &#DE0C00&l/&#DA0000&l/'
+    lore:
+    - '&#DA0000[&#DD0A00★&#E11300]&#E31D00 &#E72600О&#EA3000р&#ED3A00и&#F14300г&#F44D00и&#F75600н&#FA6000а&#FC6600ль&#FA6000н&#F75600ы&#F44D00й&#F14300
+      &#ED3A00п&#EA3000р&#E72600е&#E31D00д&#E11300м&#DD0A00е&#DA0000т'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_4:
+    slot: 4
+    material: NETHERITE_SWORD
+    display_name: '&#DA0000&l\&#DF0E00&l\&#E41D00&l &#E92C00&lМ&#EE3B00&lе&#F34900&lч&#F85800&l
+      &#FD6700&lСа&#F85800&lт&#F34900&lа&#EE3B00&lн&#E92C00&lы&#E41D00&l &#DF0E00&l/&#DA0000&l/'
+    lore:
+    - '&#DA0000[&#DD0A00★&#E11300]&#E31D00 &#E72600О&#EA3000р&#ED3A00и&#F14300г&#F44D00и&#F75600н&#FA6000а&#FC6600ль&#FA6000н&#F75600ы&#F44D00й&#F14300
+      &#ED3A00п&#EA3000р&#E72600е&#E31D00д&#E11300м&#DD0A00е&#DA0000т'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_5:
+    slot: 5
+    material: BOW
+    display_name: '&#DA0000&l\&#DF0E00&l\&#E41D00&l &#E92C00&lЛ&#EE3B00&lу&#F34900&lк&#F85800&l
+      &#FD6700&lСа&#F85800&lт&#F34900&lа&#EE3B00&lн&#E92C00&lы&#E41D00&l &#DF0E00&l/&#DA0000&l/'
+    lore:
+    - '&#DA0000[&#DD0A00★&#E11300]&#E31D00 &#E72600О&#EA3000р&#ED3A00и&#F14300г&#F44D00и&#F75600н&#FA6000а&#FC6600ль&#FA6000н&#F75600ы&#F44D00й&#F14300
+      &#ED3A00п&#EA3000р&#E72600е&#E31D00д&#E11300м&#DD0A00е&#DA0000т'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_6:
+    slot: 6
+    material: ENCHANTED_GOLDEN_APPLE
+    display_name: '&#FF6600● &#FF6D36З&#FF6F35а&#FF7234ч&#FF7432а&#FF7631р&#FF7930о&#FF7B2Fв&#FF7D2Eа&#FF802Cн&#FF822Bн&#FF842Aо&#FF8729е&#FF8928
+      &#FF8C27з&#FF8E25о&#FF9024л&#FF9323о&#FF9522т&#FF9721о&#FF9A1Fе&#FF9C1E &#FF9E1Dя&#FFA11Cб&#FFA31Bл&#FFA519о&#FFA818к&#FFAA17о&#FF6600
+      &#FFFF00x16'
+    lore: []
+    amount: 16
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_7:
+    slot: 7
+    material: GOLDEN_APPLE
+    display_name: '&#FF6600● &#FF6D36З&#FF7234о&#FF7631л&#FF7B2Fо&#FF802Cт&#FF842Aо&#FF8928е&#FF8E25
+      &#FF9323я&#FF9721б&#FF9C1Eл&#FFA11Cо&#FFA519к&#FFAA17о&#FF6600 &#FFFF00x64'
+    lore: []
+    amount: 64
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_8:
+    slot: 8
+    material: ENDER_PEARL
+    display_name: '&#FF6600● &#FF6D36Э&#FF7333н&#FF7830д&#FF7E2Eе&#FF832Bр&#FF8928-&#FF8E25ж&#FF9422е&#FF991Fм&#FF9F1Dч&#FFA41Aу&#FFAA17г&#FF6600
+      &#FFFF00x16'
+    lore: []
+    amount: 16
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_9:
+    slot: 9
+    material: CHORUS_FRUIT
+    display_name: '&#FF6600● &#FF6D36П&#FF7333л&#FF7930о&#FF7F2Dд&#FF852A &#FF8C27х&#FF9223о&#FF9820р&#FF9E1Dу&#FFA41Aс&#FFAA17а&#FF6600
+      &#FFFF00x64'
+    lore: []
+    amount: 64
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_10:
+    slot: 10
+    material: END_CRYSTAL
+    display_name: '&#FF6600● &#FF6D36К&#FF7233р&#FF7731и&#FF7C2Eс&#FF812Cт&#FF8629а&#FF8C27л&#FF9124л&#FF9621
+      &#FF9B1FЭ&#FFA01Cн&#FFA51Aд&#FFAA17а&#FF6600 &#FFFF00x8'
+    lore: []
+    amount: 8
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_11:
+    slot: 11
+    material: TOTEM_OF_UNDYING
+    display_name: '&#FF6600● &#FF6D36Т&#FF7134о&#FF7532т&#FF7930е&#FF7D2Eм&#FF812C
+      &#FF852Aб&#FF8928е&#FF8E25с&#FF9223с&#FF9621м&#FF9A1Fе&#FF9E1Dр&#FFA21Bт&#FFA619и&#FFAA17я'
+    lore: []
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_12:
+    slot: 12
+    material: EXPERIENCE_BOTTLE
+    display_name: '&#FF6600● &#FF6D36П&#FF7233у&#FF7731з&#FF7C2Eы&#FF812Cр&#FF8629ё&#FF8C27к&#FF9124
+      &#FF9621о&#FF9B1Fп&#FFA01Cы&#FFA51Aт&#FFAA17а&#FF6600 &#FFFF00x64'
+    lore: []
+    amount: 64
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_13:
+    slot: 13
+    material: POTION
+    display_name: '&#FF6600● &#FF6D36З&#FF7C2Eе&#FF8C27л&#FF9B1Fь&#FFAA17е&#FF6600
+      &#FFFF00x8'
+    lore: []
+    amount: 8
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_14:
+    slot: 14
+    material: POTION
+    display_name: '&#FF6600● &#FF6D36З&#FF7C2Eе&#FF8C27л&#FF9B1Fь&#FFAA17е&#FF6600
+      &#FFFF00x8'
+    lore: []
+    amount: 8
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  arrow:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]'
+    - '[player] kits'
+    right_click_commands:
+    - '[close]'
+    - '[player] kits'

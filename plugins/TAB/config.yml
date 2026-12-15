@@ -1,0 +1,197 @@
+header-footer:
+  enabled: true
+  designs:
+    world-test:
+      display-condition: '%world%=test'
+      header:
+      - Test header in world 'test'
+      footer:
+      - Test footer in world 'test'
+    default:
+      header:
+      - ''
+      - <#fabc00>&lГРИФЕРСКОЕ ВЫЖИВАНИЕ</#f85a28>
+      - ''
+      - '&fОнлайн сервера: &6%server_online%'
+      - '&fОбщий онлайн сервера: &6%server_online%'
+      - ''
+      footer:
+      - ''
+      - ' &fНаш сайт: <#FABC00>&lmcdev.su</#F85A28> '
+      - ' &fПоддержка: <#FABC00>&lmcdev.su</#F85A28> '
+      - ''
+tablist-name-formatting:
+  enabled: true
+  disable-condition: '%world%=disabledworld'
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  sorting-types:
+  - GROUPS:owner,admin,downer,offdowner,sponsor,opka,offopka,dadmin,mladmin,custom,glmoder,dglmoder,offdglmoder,stmoder,dstmoder,offdstmoder,moderplus,moder,dmoder,offdmoder,mlmoder,helper,dhelper,mediaplus,mediaadmin,media,yt,santa,moon,grok,rabbit,vampire,dracula,pegas,god,cobra,hydra,bunny,tiger,bull,dragon,imperator,magister,overlord,avenger,titan,hero,default
+  - PLACEHOLDER_A_TO_Z:%player%
+  case-sensitive-sorting: true
+  can-see-friendly-invisibles: false
+  disable-condition: '%world%=disabledworld'
+playerlist-objective:
+  enabled: false
+  value: '%ping%'
+  fancy-value: '&7Ping: %ping%'
+  title: TAB
+  render-type: INTEGER
+  disable-condition: '%world%=disabledworld'
+belowname-objective:
+  enabled: true
+  value: '%health%'
+  title: '&c❤'
+  fancy-value: '&c%health%'
+  fancy-value-default: NPC
+  disable-condition: '%world%=disabledworld'
+  view-distance: 10
+prevent-spectator-effect:
+  enabled: false
+bossbar:
+  enabled: false
+  toggle-command: /bossbar
+  remember-toggle-choice: false
+  hidden-by-default: false
+  bars:
+    ServerInfo:
+      style: PROGRESS
+      color: GREEN
+      progress: '100'
+      text: '&fБесплатный %mcrwrp_hrp% &fв нашем ТГК: &a%triton_link.telegram.mc%'
+scoreboard:
+  enabled: true
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: false
+  delay-on-join-milliseconds: 0
+  scoreboards:
+    scoreboard:
+      title: '<#fabc00>&lГРИФ #1</#f85a28>'
+      lines:
+      - ''
+      - ' %mcrwrp_scoreboard_1% &fНик: &#F86126%player%'
+      - ' %mcrwrp_scoreboard_2% &fРанг: %luckperms_prefix%%mcrwcore_rank_expiry%'
+      - ' %mcrwrp_scoreboard_3% &fКлан: %nClans_clan_name_board%'
+      - ' %mcrwrp_scoreboard_3% &fУ/С: &#F9761D%statistic_player_kills%&7/&#F9761D%statistic_deaths%'
+      - ' %mcrwrp_scoreboard_4% &fELO: &#F9761D%mcrwelo_elo%'
+      - ''
+      - ' %mcrwrp_scoreboard_5% &fБаланс&l: &#F97D1A%mcrwcore_balance% %mcrwrp_scoreboard_1_money%'
+      - ' %mcrwrp_scoreboard_6% &fРилликов&l: &#F98317%playerpoints_points_formatted%
+        %mcrwrp_scoreboard_2_money%'
+      - ' %mcrwrp_scoreboard_7% &fРомашки&l: &#F98B15%mcrwchamomile_fix% %mcrwrp_scoreboard_3_money%'
+      - ''
+      - ' %mcrwrp_scoreboard_8% &fПинг&l: &#F9990F%ping% %mcrwrp_scoreboard_4_money%'
+      - ''
+      - '    <#fabc00>&lmcdev.su</#f85a28>'
+      - ''
+layout:
+  enabled: false
+  direction: COLUMNS
+  default-skin: mineskin:37e93c8e12cd426cb28fce31969e0674
+  enable-remaining-players-text: true
+  remaining-players-text: '... and %s more'
+  empty-slot-ping-value: 40
+  layouts:
+    default:
+      fixed-slots:
+      - ''
+      groups:
+        players:
+          slots:
+          - 0-200
+ping-spoof:
+  enabled: true
+  value: 10
+global-playerlist:
+  enabled: false
+  display-others-as-spectators: false
+  display-vanished-players-as-spectators: true
+  isolate-unlisted-servers: false
+  update-latency: false
+  spy-servers:
+  - spyserver1
+  - spyserver2
+  server-groups:
+    lobbies:
+    - lobby1
+    - lobby2
+    group2:
+    - server1
+    - server2
+placeholders:
+  date-format: dd.MM.yyyy
+  time-format: '[HH:mm:ss / h:mm a]'
+  time-offset: 0
+  register-tab-expansion: false
+  locale: en-US
+placeholder-output-replacements:
+  '%essentials_vanished%':
+    'yes': '&7| Vanished'
+    'no': ''
+conditions:
+  nick:
+    conditions:
+    - '%player%=%essentials_nickname%'
+    true: '%player%'
+    false: ~%essentials_nickname%
+placeholder-refresh-intervals:
+  default-refresh-interval: 500
+  '%ping%': 50
+  '%server_uptime%': 1000
+  '%server_tps_1_colored%': 1000
+  '%server_unique_joins%': 5000
+  '%player_health%': 200
+  '%player_ping%': 1000
+  '%vault_prefix%': 1000
+  '%rel_factionsuuid_relation_color%': 1000
+assign-groups-by-permissions: false
+primary-group-finding-list:
+- Owner
+- Admin
+- Mod
+- Helper
+- default
+permission-refresh-interval: 1000
+debug: false
+mysql:
+  enabled: false
+  host: 127.0.0.1
+  port: 3306
+  database: tab
+  username: user
+  password: password
+  useSSL: true
+proxy-support:
+  enabled: false
+  type: PLUGIN
+  plugin:
+    name: RedisBungee
+  redis:
+    url: redis://:password@localhost:6379/0
+  rabbitmq:
+    exchange: plugin
+    url: amqp://guest:guest@localhost:5672/%2F
+  channel-name-suffix: TAB
+components:
+  minimessage-support: true
+  disable-shadow-for-heads: true
+config-version: 7
+per-world-playerlist:
+  enabled: false
+  allow-bypass-permission: false
+  ignore-effect-in-worlds:
+  - ignoredworld
+  - build
+  shared-playerlist-world-groups:
+    lobby:
+    - lobby1
+    - lobby2
+    minigames:
+    - paintball
+    - bedwars
+compensate-for-packetevents-bug: false
+use-bukkit-permissions-manager: false
+use-online-uuid-in-tablist: false

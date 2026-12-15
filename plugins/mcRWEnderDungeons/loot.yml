@@ -1,0 +1,635 @@
+items:
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: NETHER_WART
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: RABBIT_HIDE
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: GOLD_NUGGET
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: GOLD_NUGGET
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: GOLD_NUGGET
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: NETHER_STAR
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: FIREWORK_ROCKET
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: ENDER_EYE
+  amount: 3
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: ENDER_PEARL
+  amount: 16
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: ENDER_PEARL
+  amount: 16
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: FIREWORK_ROCKET
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: BLAZE_ROD
+  amount: 2
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: BUBBLE_CORAL
+  amount: 64
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"§5Осколок Энда"}'
+    custom-model-data: 1001
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: CHORUS_FLOWER
+  amount: 32
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: CRIMSON_FUNGUS
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: RED_MUSHROOM
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: WITHER_ROSE
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: RED_MUSHROOM
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: POTION
+  meta:
+    ==: ItemMeta
+    meta-type: POTION
+    display-name: '{"text":"§c§lЗелье АндрейПЛа"}'
+    custom-effects:
+    - ==: PotionEffect
+      effect: 1
+      duration: 1200
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 14
+      duration: 1800
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 5
+      duration: 1200
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 21
+      duration: 1200
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: SPLASH_POTION
+  meta:
+    ==: ItemMeta
+    meta-type: POTION
+    display-name: '{"text":"§2§lЗелье НезерПлея"}'
+    custom-effects:
+    - ==: PotionEffect
+      effect: 15
+      duration: 600
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 19
+      duration: 600
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 9
+      duration: 600
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: POTION
+  meta:
+    ==: ItemMeta
+    meta-type: POTION
+    display-name: '{"text":"§f§lЗелье Донера"}'
+    custom-effects:
+    - ==: PotionEffect
+      effect: 5
+      duration: 1200
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 24
+      duration: 6000
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 1
+      duration: 1200
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 20
+      duration: 800
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: SPLASH_POTION
+  meta:
+    ==: ItemMeta
+    meta-type: POTION
+    display-name: '{"text":"§d§lЗелье Беффа"}'
+    lore:
+    - '{"text":"Зелье разработано Беффом","color":"gray"}'
+    custom-effects:
+    - ==: PotionEffect
+      effect: 21
+      duration: 600
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 6
+      duration: 0
+      amplifier: 3
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 10
+      duration: 600
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 18
+      duration: 1200
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: POTION
+  meta:
+    ==: ItemMeta
+    meta-type: POTION
+    display-name: '{"text":"§6§lЗелье Зени"}'
+    custom-effects:
+    - ==: PotionEffect
+      effect: 11
+      duration: 900
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 21
+      duration: 600
+      amplifier: 3
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 15
+      duration: 600
+      amplifier: 2
+      ambient: false
+      has-particles: true
+      has-icon: true
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: POTION
+  meta:
+    ==: ItemMeta
+    meta-type: POTION
+    display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"#EC0909","text":"Летнее
+      Зелье"}],"text":""}'
+    custom-effects:
+    - ==: PotionEffect
+      effect: 1
+      duration: 2400
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 5
+      duration: 2400
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+    - ==: PotionEffect
+      effect: 12
+      duration: 2400
+      amplifier: 0
+      ambient: false
+      has-particles: true
+      has-icon: true
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: NETHERITE_SWORD
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"§4§4§lАлый Лотос"}'
+    custom-model-data: 10001
+    enchants:
+      FIRE_ASPECT: 2
+      LOOT_BONUS_MOBS: 3
+      DAMAGE_ALL: 7
+      DURABILITY: 3
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"text":"§c§lШар КокаКолы"}'
+    enchants:
+      VANISHING_CURSE: 1
+    attribute-modifiers:
+      GENERIC_ATTACK_DAMAGE:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 1.5
+        name: generic.attack_damage
+        slot: OFF_HAND
+        uuid: 85353d6b-576e-4f9a-a9bc-f8dc22e2ea6a
+        operation: 0
+      GENERIC_ATTACK_SPEED:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 0.3
+        name: generic.attack_speed
+        slot: OFF_HAND
+        uuid: d24d2c98-d000-4f12-b7d2-1a3389e35e1f
+        operation: 0
+      GENERIC_ARMOR:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: -1.5
+        name: generic.armor
+        slot: OFF_HAND
+        uuid: f2d95cb4-fcc6-4733-b544-91fe2b5612d8
+        operation: 0
+      GENERIC_MOVEMENT_SPEED:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 0.3
+        name: generic.movement_speed
+        slot: OFF_HAND
+        uuid: 4d02a162-5c7c-4cc4-bc63-82f77a160ab5
+        operation: 1
+    internal: H4sIAAAAAAAA/02PS27CMBiE/74kmnbbeyRAUrFggQoqtrDTgBuwdzxMsWOnKCSQpNfqIXqkLutlFyPN6JvN5wF48LjIKmPeis+9MtIDz7WjLEolT/fQKWVdVoU8eQBw1YG7dG0qCd+ywb5YHfzdCpttgyK32cI3MdLHZ5SnzeYFRcg6Ph1Fs2bw7xuW62VoeA8fRJ5UG5v6s97cyOk82Nr3M9fGckZqqknAmVC8izOqRxeqJy1lvKYsCR2/8HbSj8cffbFMusQKRcapEhpnnKGWMBLGr9xxbDijGcqDwT4ZDgEe4BrtnMity5fz+QG4eXL5BfgDgCCVVQoBAAA=
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"text":"§a§lШар Спрайта"}'
+    enchants:
+      VANISHING_CURSE: 1
+    attribute-modifiers:
+      GENERIC_MAX_HEALTH:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 6.0
+        name: generic.max_health
+        slot: OFF_HAND
+        uuid: 4cddd517-9170-48e2-b662-03444f81e343
+        operation: 0
+      GENERIC_ATTACK_DAMAGE:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 2.0
+        name: generic.attack_damage
+        slot: OFF_HAND
+        uuid: 86848454-6a9d-4b66-a95c-7323bd449386
+        operation: 0
+      GENERIC_MOVEMENT_SPEED:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 0.3
+        name: generic.movement_speed
+        slot: OFF_HAND
+        uuid: fa49e03b-e9c9-48d6-b8dd-ca069164608d
+        operation: 1
+    internal: H4sIAAAAAAAA/02Pu26DMBiF/96klHbtezhEUGXI0JYhRrEphEvwlosjg20aEWiC+1p9iLxQ9nrs8Enn6JzlcwAceF7KXqnP9mtfKe6AY9OBt13Fj48w6vi561t+dADgZgQP+Vr1HH75ECK2Emi3CtV2wL7t6RKpCNeHV9zkw+YD+1jbff7mL4bpv6/XrQtPlZNQsCbuNzpHi0mi+DwZb3X2XdZCEJPIKGCCumFFUippkAumk5qm75K4Sc3SXLEi9miRnaMgRkyHkhXZqXSpoCYzpWGSGIKozgwxSuFmPN3HsxnAE9zinRW5t/xYnwvA3YvlCvAH8CnY/woBAAA=
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"text":"§6§lШар Фанты"}'
+    enchants:
+      VANISHING_CURSE: 1
+    attribute-modifiers:
+      GENERIC_MAX_HEALTH:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 10.0
+        name: generic.max_health
+        slot: OFF_HAND
+        uuid: 2c857e01-4c9c-4d4c-90aa-d19af7f28e5d
+        operation: 0
+      GENERIC_ARMOR:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 4.0
+        name: generic.armor
+        slot: OFF_HAND
+        uuid: 910ce783-8f53-42de-be0f-93e44068b95b
+        operation: 0
+    internal: H4sIAAAAAAAA/01P3U7CMBj9/Etweut7FOdmuOCC6IQutHNQBt0djBLWtZOMDdb5Wj6ED+QDWO+8OMn5y0mOA+DA/bxolHqvPna5Eg44lh1EVefieAu9WrR1U4mjAwAXPbhJ1qoR8CVMiNLVHm1XocoM9q1mc6QiLA/PuEzM5gX7WNt8MvKnZvCv69Xrpae4G+7TMm42OkFTd6bEZNbP9OJEdKgitjjTZdBF46Cl47ilLDC8y54iFmrexSh9pQV9pIpKYju45ZqfU1m0RBKXyLecMOuxAHE58v52cNkf7OLhEOAOLvHWHrm2+LR/vgGuHix+AH4Bi34BqgoBAAA=
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"text":"§9§lШар Пепси"}'
+    enchants:
+      VANISHING_CURSE: 1
+    attribute-modifiers:
+      GENERIC_ATTACK_DAMAGE:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 2.0
+        name: generic.attack_damage
+        slot: OFF_HAND
+        uuid: 2f5255ac-fc18-4b6b-b492-462d983b3df2
+        operation: 0
+      GENERIC_ATTACK_SPEED:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 0.3
+        name: generic.attack_speed
+        slot: OFF_HAND
+        uuid: 737ae88b-cf3c-496d-b7dc-8f6dbc6f1b95
+        operation: 0
+      GENERIC_MOVEMENT_SPEED:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: -0.25
+        name: generic.movement_speed
+        slot: OFF_HAND
+        uuid: c403e28c-6956-4a96-996f-cf9532b08878
+        operation: 1
+    internal: H4sIAAAAAAAA/01Py3KCMBS9fc0o7bb/EUqh48JFp7SYjEkUgRh2PuIIJtRBcIT+Vj+if9Rts+zizHlujgPgwMPi0Go9qz93hVYOOFYdVd0U6jSEQaMuTVurkwMAVwO4y1a6VfCtOoLy5R5tl0RvOhxYnyyQ5rg8vuAq69ZvOMDG9pPXYNqN/m39ZiV8LT2yz6t5uzYZmnqxVpPY3Zj0TA0ppEif8kj6XMQlD0mRiw/DQn2goUQ291j0fpGGlDTJNI/SnvXSpT3tLPs0ISWP6HNuUpcLVrBIIly5o918PAa4h2u8tUduLb7snx+Am0eLX4A/Kz3J2woBAAA=
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"text":"§2§lЧашка Зелёного Чая"}'
+    enchants:
+      VANISHING_CURSE: 1
+    attribute-modifiers:
+      GENERIC_MAX_HEALTH:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 20.0
+        name: generic.max_health
+        slot: OFF_HAND
+        uuid: 1dd6f006-15b3-471c-a3b7-fbd8fdc05fde
+        operation: 0
+      GENERIC_LUCK:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 10.0
+        name: generic.luck
+        slot: OFF_HAND
+        uuid: 4662a5bd-9074-428e-ac29-f6a01110ec3d
+        operation: 0
+      GENERIC_MOVEMENT_SPEED:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 0.2
+        name: generic.movement_speed
+        slot: OFF_HAND
+        uuid: a98dd411-da52-4952-a9bf-dfce4cc48aef
+        operation: 1
+    internal: H4sIAAAAAAAA/02Py06DQBiFf29Ji259j2kImC5cmCLtkA6jdLjNrpepXH5qQ6ECvpYP4RN17SxdnOScfGfzGQAGPKzKFvGt/tznqAwwdDuqusnVaQyjRnVNW6uTAQBXI7iL1tgq+FG9R2SSkV3i4bantt5iRZDT4vhED1G/mVGbVpovXuxlP/33tZp1bGFqepk8vLebKiJLM0C1CCbbKjxLh3Z+kZWyYhMm/IINbs7isEsHr+ROOEjxoXn5xUQ4cMctuMNMPo9QCtr7cxf9KsjTwkUmKOFOhDx+tfjMm+4T8gxwD9d0p0Vudb61zy/AzaPOBeAPE3K4BgoBAAA=
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"text":"§b§lШар Ред§4§lБулла"}'
+    enchants:
+      VANISHING_CURSE: 1
+    attribute-modifiers:
+      GENERIC_MAX_HEALTH:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: -8.0
+        name: generic.max_health
+        slot: OFF_HAND
+        uuid: 60c42d52-37c6-46c6-8908-b9ee7e17e0b8
+        operation: 0
+      GENERIC_ATTACK_DAMAGE:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 3.0
+        name: generic.attack_damage
+        slot: OFF_HAND
+        uuid: a53da8c1-713d-4e56-89cd-f1781869fae2
+        operation: 0
+      GENERIC_ARMOR:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 2.0
+        name: generic.armor
+        slot: OFF_HAND
+        uuid: 786a48c8-0705-4383-af00-79c3208cb08d
+        operation: 0
+    internal: H4sIAAAAAAAA/02PzXKCMBzE//2asWmvfQ8+Kh0PHtqCGMbEoggmN5U4GAJ1EDpAX6qP4fv0BUxvPfxmdmd3D4sAEDwu80apj+pzf1ACAdLqKKr6IE73MKhFWzeVOCEAuBrAXbxRjYAf0QUGX2dGug7UrsOO9tHSUHMsjy+4jLvtO3ZwofPpqzPrRv+6w3qTDBWzg4yXYbMtYmNmL5SYLsxdsfri0Zuibiypi03aryxiTXIWsZ76xGZRKrn0LCrDlrj5M5FKUumZ3OcZdScZ94lFes/mCZXzhLV/W1yao304HgM8wDVO9Ylbzbf+cga4edL8AlwAASME6gYBAAA=
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"extra":[{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"Пасхальное
+      яйцо"}],"text":""}'
+    lore:
+    - '{"text":""}'
+    - '{"extra":[{"italic":false,"color":"yellow","text":"Когда во второй руке:"}],"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"
+      +2.5 к урону"}],"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"yellow","text":"
+      +6.5 к броне"}],"text":""}'
+    enchants:
+      VANISHING_CURSE: 1
+    attribute-modifiers:
+      GENERIC_ATTACK_DAMAGE:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 3.0
+        name: ResourceKey[minecraft:attribute / minecraft:generic.attack_damage]
+        slot: OFF_HAND
+        uuid: ed95716e-58f4-4938-ab3f-8b20eacf8b26
+        operation: 0
+      GENERIC_ARMOR:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 5.5
+        name: ResourceKey[minecraft:attribute / minecraft:generic.armor]
+        slot: OFF_HAND
+        uuid: 43d731ae-82df-4876-8fd0-2e5eb224d5b8
+        operation: 0
+      GENERIC_MAX_HEALTH:
+      - ==: org.bukkit.attribute.AttributeModifier
+        amount: 6.0
+        name: ResourceKey[minecraft:attribute / minecraft:generic.max_health]
+        slot: OFF_HAND
+        uuid: 39f02be9-a44f-4ad9-9ad4-3dacdc67120a
+        operation: 0
+    ItemFlags:
+    - HIDE_ATTRIBUTES
+    internal: H4sIAAAAAAAA/02Pu07DMBhGfwpIJTDwKI7aBnVgqCiijmqHtE6aeOvFVS5OqdKkiTPyJgjxBl1ZECviFXgKZtyN7Ts6Z/kMAAOupmkp5WP+tI6lMMDQayvyIha7C2gXoi7KXOwMADhpw7k/l6WAg1A24kGEVoEtlwpbmtkUSQcn2xu88dXiDls40340sMaq/6/tFfNZT4YdO+Ibt1xkPhp3JlKMJuYy8/bOQ6hC5tW0IV3apBUdEuWwQU2z+y5n2KQZQWHimYSluuOJM8O6xRVnbi9M/IgO3eroaHN0RPHMjomy++sA3QJcQguv9JGzt9efz8M1eX/5+v3+OG09A/wBZBAgZAoBAAA=
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: ENCHANTED_GOLDEN_APPLE
+  amount: 5
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: END_CRYSTAL
+  amount: 32
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: OBSIDIAN
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: LAPIS_BLOCK
+  amount: 32
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: CHORUS_FRUIT
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: DIAMOND_BLOCK
+  amount: 32
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: IRON_BLOCK
+  amount: 32
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: GOLD_BLOCK
+  amount: 32
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: NETHERITE_AXE
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"text":"§d§lПА§5§lСХ§9§lАЛ§3§lЬН§b§lЫЙ ТОПОР"}'
+    custom-model-data: 101
+    enchants:
+      FIRE_ASPECT: 2
+      DAMAGE_ALL: 6
+      DURABILITY: 3
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: BOW
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    enchants:
+      ARROW_FIRE: 1
+      ARROW_INFINITE: 1
+      MENDING: 1
+      ARROW_DAMAGE: 5
+      DURABILITY: 2
+    repair-cost: 7
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: NETHERITE_PICKAXE
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Кирка
+      Каменщика"}],"text":""}'
+    enchants:
+      DIG_SPEED: 10
+      DURABILITY: 3
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: NETHERITE_SHOVEL
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    enchants:
+      DIG_SPEED: 4
+      DURABILITY: 3
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: TOTEM_OF_UNDYING
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: GOLDEN_APPLE
+  amount: 64
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: TIPPED_ARROW
+  amount: 32
+  meta:
+    ==: ItemMeta
+    meta-type: POTION
+    potion-type: minecraft:long_slow_falling
+- ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: SUNFLOWER
+  meta:
+    ==: ItemMeta
+    meta-type: UNSPECIFIC
+    display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Аура
+      Охотника"}],"text":""}'
+    lore:
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Увеличивает
+      количество"}],"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"ресурсов
+      с убитого моба"}],"text":""}'
+    - '{"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_gray","text":"Одновременно
+      работает только одна аура!"}],"text":""}'
+    enchants:
+      VANISHING_CURSE: 1
+    PublicBukkitValues:
+      mcrwauras:hunter: aura

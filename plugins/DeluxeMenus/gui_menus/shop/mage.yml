@@ -1,0 +1,159 @@
+menu_title: §fꈁꀀꈂꌕꈂꀁ§0ꈃꄅ
+size: 54
+items:
+  назад:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  информация:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  мудрец:
+    material: ENCHANTED_BOOK
+    slot: 21
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Мудрец'
+    - ''
+    - '&fЦена:&6 1249 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1249'
+    - '[console] cashback %player_name% 1249'
+    - '[console] mcrwenchants WISDOM_BOOK %player_name%'
+    - '[refresh]'
+  бур:
+    material: ENCHANTED_BOOK
+    slot: 22
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Бур (Копает 3х3)'
+    - ''
+    - '&fЦена:&6 1249 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1249'
+    - '[console] cashback %player_name% 1249'
+    - '[console] mcrwenchants DRILL_BOOK %player_name%'
+    - '[refresh]'
+  лесник:
+    material: ENCHANTED_BOOK
+    slot: 23
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Лесник'
+    - ''
+    - '&fЦена:&6 1219 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1219
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1219'
+    - '[console] cashback %player_name% 1219'
+    - '[console] mcrwenchants WOODCUTTER_BOOK %player_name%'
+    - '[refresh]'
+  светлячок:
+    material: ENCHANTED_BOOK
+    slot: 30
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Светлячок (Подсвечивает игрока)'
+    - ''
+    - '&fЦена:&6 249 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 249'
+    - '[console] cashback %player_name% 249'
+    - '[console] mcrwenchants LIGHTNER_BOOK %player_name%'
+    - '[refresh]'
+  телепатия:
+    material: ENCHANTED_BOOK
+    slot: 31
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Телепатия'
+    - ''
+    - '&fЦена:&6 699 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 699'
+    - '[console] cashback %player_name% 699'
+    - '[console] mcrwenchants TELEPATION_BOOK %player_name%'
+    - '[refresh]'
+  грабитель:
+    material: ENCHANTED_BOOK
+    slot: 32
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Грабитель'
+    - ''
+    - '&fЦена:&6 189 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 189
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 189'
+    - '[console] cashback %player_name% 189'
+    - '[console] mcrwenchants STEALER_BOOK %player_name%'
+    - '[refresh]'

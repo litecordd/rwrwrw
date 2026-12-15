@@ -1,0 +1,34 @@
+kill-mobs: '&6Охота &7» &fВы заработали &6&l%money%'
+sound: 'ENTITY_EXPERIENCE_ORB_PICKUP'
+
+money-range:
+  # Награда за мирных животных (коровы, овцы, свиньи и т.д.)
+  peaceful:
+    min: 1.00
+    max: 5.00
+  # Награда за враждебных мобов (зомби, скелеты, пауки и т.д.)
+  hostile:
+    min: 10.00
+    max: 25.00
+  # Здесь можно указать конкретных мобов, если им нужна своя цена
+  specific:
+    ENDER_DRAGON:
+      min: 500.00
+      max: 1000.00
+    WITHER:
+      min: 200.00
+      max: 500.00
+
+# Множители для донатеров из LuckPerms
+boosters:
+  default: 1.0
+  magister: 1.5
+  imperator: 2.0
+  dragon: 3.0
+  hydra: 5.0
+  cobra: 5.0
+  rabbit: 5.0
+  dhelper: 4.0
+  dracula: 5.0
+  lucifer: 5.0
+  bunny: 5.0

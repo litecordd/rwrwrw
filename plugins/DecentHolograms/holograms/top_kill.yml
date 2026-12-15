@@ -1,0 +1,32 @@
+location: spawn:-13,500:75,000:6,500
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fТоп убийц на сервере <#FDBE00>&lГРИФ #1</#FB5B29>'
+    height: 0.5
+  - content: '%mcrwtops_kills_1%'
+    height: 0.3
+  - content: '%mcrwtops_kills_2%'
+    height: 0.3
+  - content: '%mcrwtops_kills_3%'
+    height: 0.3
+  - content: '%mcrwtops_kills_4%'
+    height: 0.3
+  - content: '%mcrwtops_kills_5%'
+    height: 0.3
+  - content: '%mcrwtops_kills_6%'
+    height: 0.3
+  - content: '%mcrwtops_kills_7%'
+    height: 0.3
+  - content: '%mcrwtops_kills_8%'
+    height: 0.3
+  - content: '%mcrwtops_kills_9%'
+    height: 0.3
+  - content: '%mcrwtops_kills_10%'
+    height: 0.3
+  actions: {}

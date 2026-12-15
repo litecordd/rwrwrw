@@ -1,0 +1,276 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kitbunny.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kitbunny
+size: 54
+items:
+  '2':
+
+    slot: 2
+    material: netherite_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '3':
+
+    slot: 3
+    material: diamond_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+
+    slot: 4
+    material: diamond_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '5':
+
+    slot: 5
+    material: netherite_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '6':
+    display_name: '&8&lШар BUNNY'
+    slot: 6
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0=
+    lore:
+    - '&cCurse of Vanishing'
+    - '&r'
+    - '&7Огнестойкость'
+    - '&r'
+    - '&7When in Off Hand:'
+    - '&9+21% Speed'
+    - '&9+3.9 Armour'
+    item_flags: [HIDE_ATTRIBUTES]
+  '9':
+
+    slot: 9
+    material: netherite_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '10':
+
+    slot: 10
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '11':
+
+    slot: 11
+    material: netherite_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '12':
+
+    slot: 12
+    material: netherite_axe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '13':
+
+    slot: 13
+    material: netherite_shovel
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '14':
+
+    slot: 14
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+
+    slot: 15
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+
+    slot: 16
+    material: arrow
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+    display_name: '&rБыстрее ветра&r'
+    slot: 17
+    material: potion
+    hide_effects: true 
+    potion_effects:
+    - FIRE_RESISTANCE;1;1
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: enchanted_book
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '19':
+
+    slot: 19
+    material: golden_apple
+    amount: 24
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+
+    slot: 20
+    material: golden_carrot
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+    display_name: '&rБыстрее ветра&r'
+    slot: 21
+    material: potion
+    hide_effects: true 
+    potion_effects:
+    - FIRE_RESISTANCE;1;1
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: netherite_ingot
+    amount: 3
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: birch_log
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: enchanted_book
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '25':
+
+    slot: 25
+    material: enchanted_book
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '26':
+
+    slot: 26
+    material: gold_block
+    amount: 21
+    item_flags: [HIDE_ATTRIBUTES]
+  '27':
+
+    slot: 27
+    material: tipped_arrow
+    amount: 8
+    item_flags: [HIDE_ATTRIBUTES]
+  '28':
+
+    slot: 28
+    material: chorus_fruit
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '29':
+
+    slot: 29
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '30':
+
+    slot: 30
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '31':
+
+    slot: 31
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '32':
+
+    slot: 32
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '33':
+
+    slot: 33
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '34':
+
+    slot: 34
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '35':
+
+    slot: 35
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '36':
+
+    slot: 36
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '37':
+
+    slot: 37
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '38':
+
+    slot: 38
+    material: lapis_block
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '39':
+
+    slot: 39
+    material: diamond_block
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '40':
+
+    slot: 40
+    material: iron_block
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa0030 дней&r'
+    - '&r&#ffffffДоступен &0&lBUNNY&r'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit bunny'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit bunny'
+    item_flags: [HIDE_ATTRIBUTES]

@@ -1,0 +1,470 @@
+hour: 17
+minute: 30
+messages:
+  notFound: "&cИвент не найден! Выключать нечего!"
+  noPerm: "&5Осада Корабля &7» &cНедостаточно прав"
+  lootSaved: "&5Осада Корабля &7» &aЛут успешно сохранен!"
+  admUsage: "&5Осада Корабля &7» &fnsiege reload&7/&fstart&7/&fstop&7/&fadd"
+  usage: "&5Осада Корабля &7» &f/siege join&7/&fleave"
+  edit: "&cРедактирование лута"
+  start: "&5Осада Корабля &7» &cОсада запущена"
+  stop: "&5Осада Корабля &7» &cОсада завершена"
+  reload: "&5Осада Корабля &7» &aКонфиг перезагружен"
+  needArmor: "&5Осада Корабля &7» &cВам необходима &bАлмазная броня"
+  notEvent: "&5Осада Корабля &7» &cДождитесь начала ивента!"
+  randomCfgUsage: "&5Осада Корабля &7» &f/nSiege <Количество Урона>"
+  notDigit: "&5Осада Корабля &7» &cВведи число далбаеб!"
+
+# Настройка осады
+siege:
+  playersForStart: 140
+  timeForJoin: 180
+  endTime: 600
+  choose_items: 5
+  siegeInventoryName: "&5Осада Корабля"
+  world: "world_siege"
+
+# Настройка матросов
+sailorsCount: 8
+sailorStrength: 2
+sailorResistance: 2
+sailor1:
+  health: 500
+  name: "&5&lМатрос"
+  type: "VINDICATOR"
+  location:
+    world: "world_siege"
+    x: -6
+    y: 65
+    z: 1984
+sailor2:
+  health: 500
+  name: "&5&lМатрос"
+  type: "VINDICATOR"
+  location:
+    world: "world_siege"
+    x: 8
+    y: 66
+    z: 2009
+sailor3:
+  health: 500
+  name: "&5&lМатрос"
+  type: "VINDICATOR"
+  location:
+    world: "world_siege"
+    x: 0
+    y: 64
+    z: 2010
+sailor4:
+  health: 500
+  name: "&5&lМатрос"
+  type: "VINDICATOR"
+  location:
+    world: "world_siege"
+    x: -6
+    y: 63
+    z: 1981
+sailor5:
+  health: 500
+  name: "&5&lМатрос"
+  type: "VINDICATOR"
+  location:
+    world: "world_siege"
+    x: 6
+    y: 62
+    z: 1981
+sailor6:
+  health: 500
+  name: "&5&lМатрос"
+  type: "VINDICATOR"
+  location:
+    world: "world_siege"
+    x: 8
+    y: 64
+    z: 1996
+sailor7:
+  health: 500
+  name: "&5&lМатрос"
+  type: "VINDICATOR"
+  location:
+    world: "world_siege"
+    x: -8
+    y: 64
+    z: 1996
+sailor8:
+  health: 500
+  name: "&5&lМатрос"
+  type: "VINDICATOR"
+  location:
+    world: "world_siege"
+    x: 0
+    y: 64
+    z: 2011
+
+# Настройка босса
+bossStrength: 3
+bossResistance: 3
+boss:
+  health: 2048
+  name: "&0&lТемный Капитан"
+  type: "WITHER_SKELETON"
+  location:
+    world: "world_siege"
+    x: 0.5
+    y: 64
+    z: 2006.5
+  abilityDamage: 10
+  abilityChance: 0.4
+
+# Локация спавна куда тепает после ивента
+spawnLoc:
+  world: "world"
+  x: 0
+  y: 62
+  z: 0
+
+# Локация для телепортации игроков
+tpLocCount: 2
+playerTpLoc1:
+  world: "world_siege"
+  x: 18.5
+  y: 63
+  z: 1971.5
+playerTpLoc2:
+  world: "world_siege"
+  x: 18.5
+  y: 63
+  z: 1971.5
+
+# Настройка боссбаров
+bossbar:
+  waiting:
+    name: "&5&lОсада Корабля &8| &7Набор игроков &8(&6%players%&7/&6140&8) &8| &5/siege join"
+    style: SOLID
+    color: PURPLE
+  sailor_fighting:
+    name: "&5&lОсада Корабля &8| &7Одолейте матросов Капитана"
+    style: SOLID
+    color: PURPLE
+  boss_fighting:
+    name: "&5&lОсада Корабля &8| &7Одолейте Капитана"
+    style: SOLID
+    color: PURPLE
+  opened:
+    name: "&5&lОсада Корабля &8| &7Получите свою награду &8| &5/siege"
+    style: SOLID
+    color: PURPLE
+
+# Настройка барьеров
+barriers:
+  barrierCount: 62
+  barrier1:
+    world: "world_siege"
+    x: -17.5
+    y: 64
+    z: 1999.5
+  barrier2:
+    world: "world_siege"
+    x: -17.5
+    y: 65
+    z: 1999.5
+  barrier3:
+    world: "world_siege"
+    x: -17.5
+    y: 66
+    z: 1999.5
+  barrier4:
+    world: "world_siege"
+    x: -17.5
+    y: 67
+    z: 1999.5
+  barrier5:
+    world: "world_siege"
+    x: -17.5
+    y: 68
+    z: 1999.5
+  barrier6:
+    world: "world_siege"
+    x: -17.5
+    y: 69
+    z: 1999.5
+  barrier7:
+    world: "world_siege"
+    x: -17.5
+    y: 64
+    z: 1998.5
+  barrier8:
+    world: "world_siege"
+    x: -17.5
+    y: 65
+    z: 1998.5
+  barrier9:
+    world: "world_siege"
+    x: -17.5
+    y: 66
+    z: 1998.5
+  barrier10:
+    world: "world_siege"
+    x: -17.5
+    y: 67
+    z: 1998.5
+  barrier11:
+    world: "world_siege"
+    x: -17.5
+    y: 68
+    z: 1998.5
+  barrier12:
+    world: "world_siege"
+    x: -17.5
+    y: 69
+    z: 1998.5
+  barrier13:
+    world: "world_siege"
+    x: -17.5
+    y: 64
+    z: 1997.5
+  barrier14:
+    world: "world_siege"
+    x: -17.5
+    y: 65
+    z: 1997.5
+  barrier15:
+    world: "world_siege"
+    x: -17.5
+    y: 66
+    z: 1997.5
+  barrier16:
+    world: "world_siege"
+    x: -17.5
+    y: 67
+    z: 1997.5
+  barrier17:
+    world: "world_siege"
+    x: -17.5
+    y: 68
+    z: 1997.5
+  barrier18:
+    world: "world_siege"
+    x: -17.5
+    y: 69
+    z: 1997.5
+  barrier19:
+    world: "world_siege"
+    x: -17.5
+    y: 64
+    z: 1996.5
+  barrier20:
+    world: "world_siege"
+    x: -17.5
+    y: 65
+    z: 1996.5
+  barrier21:
+    world: "world_siege"
+    x: -17.5
+    y: 66
+    z: 1996.5
+  barrier22:
+    world: "world_siege"
+    x: -17.5
+    y: 67
+    z: 1996.5
+  barrier23:
+    world: "world_siege"
+    x: -17.5
+    y: 68
+    z: 1996.5
+  barrier24:
+    world: "world_siege"
+    x: -17.5
+    y: 69
+    z: 1996.5
+  barrier25:
+    world: "world_siege"
+    x: -17.5
+    y: 69
+    z: 1997.5
+  barrier26:
+    world: "world_siege"
+    x: -17.5
+    y: 64
+    z: 1995.5
+  barrier27:
+    world: "world_siege"
+    x: -17.5
+    y: 65
+    z: 1995.5
+  barrier28:
+    world: "world_siege"
+    x: -17.5
+    y: 66
+    z: 1995.5
+  barrier29:
+    world: "world_siege"
+    x: -17.5
+    y: 67
+    z: 1995.5
+  barrier30:
+    world: "world_siege"
+    x: -17.5
+    y: 68
+    z: 1995.5
+  barrier31:
+    world: "world_siege"
+    x: -17.5
+    y: 69
+    z: 1995.5
+  barrier32:
+    world: "world_siege"
+    x: 17.5
+    y: 64
+    z: 1999.5
+  barrier33:
+    world: "world_siege"
+    x: 17.5
+    y: 65
+    z: 1999.5
+  barrier34:
+    world: "world_siege"
+    x: 17.5
+    y: 66
+    z: 1999.5
+  barrier35:
+    world: "world_siege"
+    x: 17.5
+    y: 67
+    z: 1999.5
+  barrier36:
+    world: "world_siege"
+    x: 17.5
+    y: 68
+    z: 1999.5
+  barrier37:
+    world: "world_siege"
+    x: 17.5
+    y: 69
+    z: 1999.5
+  barrier38:
+    world: "world_siege"
+    x: 17.5
+    y: 64
+    z: 1998.5
+  barrier39:
+    world: "world_siege"
+    x: 17.5
+    y: 65
+    z: 1998.5
+  barrier40:
+    world: "world_siege"
+    x: 17.5
+    y: 66
+    z: 1998.5
+  barrier41:
+    world: "world_siege"
+    x: 17.5
+    y: 67
+    z: 1998.5
+  barrier42:
+    world: "world_siege"
+    x: 17.5
+    y: 68
+    z: 1998.5
+  barrier43:
+    world: "world_siege"
+    x: 17.5
+    y: 69
+    z: 1998.5
+  barrier44:
+    world: "world_siege"
+    x: 17.5
+    y: 64
+    z: 1997.5
+  barrier45:
+    world: "world_siege"
+    x: 17.5
+    y: 65
+    z: 1997.5
+  barrier46:
+    world: "world_siege"
+    x: 17.5
+    y: 66
+    z: 1997.5
+  barrier47:
+    world: "world_siege"
+    x: 17.5
+    y: 67
+    z: 1997.5
+  barrier48:
+    world: "world_siege"
+    x: 17.5
+    y: 68
+    z: 1997.5
+  barrier49:
+    world: "world_siege"
+    x: 17.5
+    y: 69
+    z: 1997.5
+  barrier50:
+    world: "world_siege"
+    x: 17.5
+    y: 64
+    z: 1996.5
+  barrier51:
+    world: "world_siege"
+    x: 17.5
+    y: 65
+    z: 1996.5
+  barrier52:
+    world: "world_siege"
+    x: 17.5
+    y: 66
+    z: 1996.5
+  barrier53:
+    world: "world_siege"
+    x: 17.5
+    y: 67
+    z: 1996.5
+  barrier54:
+    world: "world_siege"
+    x: 17.5
+    y: 68
+    z: 1996.5
+  barrier55:
+    world: "world_siege"
+    x: 17.5
+    y: 69
+    z: 1996.5
+  barrier56:
+    world: "world_siege"
+    x: 17.5
+    y: 69
+    z: 1997.5
+  barrier57:
+    world: "world_siege"
+    x: 17.5
+    y: 64
+    z: 1995.5
+  barrier58:
+    world: "world_siege"
+    x: 17.5
+    y: 65
+    z: 1995.5
+  barrier59:
+    world: "world_siege"
+    x: 17.5
+    y: 66
+    z: 1995.5
+  barrier60:
+    world: "world_siege"
+    x: 17.5
+    y: 67
+    z: 1995.5
+  barrier61:
+    world: "world_siege"
+    x: 17.5
+    y: 68
+    z: 1995.5
+  barrier62:
+    world: "world_siege"
+    x: 17.5
+    y: 69
+    z: 1995.5

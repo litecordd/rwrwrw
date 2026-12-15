@@ -1,0 +1,27 @@
+id: темныймаг
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 312f7fea-cdae-4edc-9335-91a7bd247701
+world: spawn
+location:
+  x: 52.5
+  y: 63.0
+  z: 46.5
+  yaw: -90.44803
+  pitch: 2.7567148E-5
+type: player
+properties:
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTYyMzM1NDk1MzIwMSwKICAicHJvZmlsZUlkIiA6ICI0NWY3YTJlNjE3ODE0YjJjODAwODM5MmRmN2IzNWY0ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfSnVzdERvSXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmFlMjk2M2NjNWJhYWI1ZWRjZjQxYTYxYWE0YWJiZjU0NWJmN2VhYTJjMTE0MDUzYmY3OWNjNGUwY2I0NjE2OCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9;nmHF8Myuj14Kmf64PuUGzkpnZxpd9XUisdKfNQvZlNbqdWbmVxNyfBgaULp9nz5HRB5wDKh9GBmni3EyTW3uoIcpMSaDGL9OLRgY1Q9511jjCWC9JQcoIdaMmiVmv0k4SXkpd79yxLpNiH3e1TsxX/S35VTmYvhhy1fpQm/IAmHaogpbPlv03klyK1WkhQtzPR71kz3LQze82hUsq+iWwK5V6bnY522/Fzbk+lUezAEIYcx2YOfmbz0FBzy7OpwCqPIz5NH/54j3Puw2in6L86BnO754h9G08+wpUPgDsZP5TlTpQcWP20/j0HImj9kBYucMlOuyj7N7q5Gl+nlNktSbz3fek2dc+hnwoHOV/mQK3KmwX/I2plw6sZcRCYhDTcLrHUhxxcAw9JcQ9J6bMXikPGkPLDQA3X0ThoowSkJQIroKJ3UZXGmf5ihZ8lg2jOM4FDHUeUu3CA70PYEe7vGG+GMeX+B0SD03xseFKFCP3gnXYipuTlgVdzs14L/SlGMWEeLetVVgzZXtpinKw2lcLiNsPZmOxPNt+3RzTmQcglWgd2ITKTG8YygA2DzWmDO7HGJ3ClrsiXZpMijUoiAKWs5mY25PO5xpqIlyvMEL8xtjr7gqabY81j9Qd6dffrVzVXBZNOksfgSoUZMc0aGnQlw6sKrGxQ5bRjxFHFk=;
+  skin_right_leg: 'true'
+  skin_hat: 'true'
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&5&lТемный маг'
+  - '&f0 &c❤'
+actions:
+- lol.pyr.znpcsplus.interaction.consolecommand.ConsoleCommandAction;ZG0gb3BlbiBzaG9wX21hZ2Uge3BsYXllcn0=;1000;RIGHT_CLICK;0

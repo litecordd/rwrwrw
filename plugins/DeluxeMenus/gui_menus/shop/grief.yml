@@ -1,0 +1,395 @@
+menu_title: §fꈁꀀꈂꍆꈂꀁ§fꈃꄅ
+open_command:
+- shop_grief
+- extract_990
+size: 54
+items:
+  arrow:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  clock:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  shield:
+    material: SHIELD
+    slot: 12
+    display_name: '&#FFAA00Цыганский щит'
+    lore:
+    - '&#AAAAAAШипы X'
+    - '&#5555FFНеразрушаемый'
+    - ''
+    - '&#AAAAAA========================================'
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00149 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] cashback %player_name% 149'
+    - '[console] mcrwitems GYPSY_SHIELD %player_name%'
+    - '[refresh]'
+  elytra:
+    material: ELYTRA
+    slot: 13
+    display_name: '&#00AAAA&lКрылья Ангела'
+    lore:
+    - '&#AAAAAAПочинка'
+    - '&#AAAAAAШипы'
+    - '&#AAAAAAПрочность V'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00409 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 409
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 409'
+    - '[console] cashback %player_name% 409'
+    - '[console] mcrwitems ANGEL_WINGS %player_name%'
+    - '[refresh]'
+  firework_star:
+    material: FIREWORK_STAR
+    slot: 14
+    display_name: '&#AA00AAАнти Полет'
+    lore:
+    - ''
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#5555FFЗапрещает полеты в радиусе 16 блоков'
+    - ''
+    - '&#AAAAAA===================================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00400 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 400
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 400'
+    - '[console] cashback %player_name% 400'
+    - '[console] mcrwitems ANTI_FLY %player_name%'
+    - '[refresh]'
+  shears:
+    material: SHEARS
+    slot: 21
+    display_name: '&#FFAA00&lСупер Ножницы &#AAAAAA- &#FFAA003 &#AAAAAAиспользований'
+    lore:
+    - '&#AAAAAAЭффективность 25'
+    - '&#AAAAAAЭтими ножницами можно &#FFAA00ломать &#AAAAAAспавнера'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] mcrwitems SHEARS %player_name%'
+    - '[refresh]'
+  flower_banner_pattern:
+    material: FLOWER_BANNER_PATTERN
+    slot: 22
+    display_name: '&#FFFF55Свиток опыта'
+    lore:
+    - ''
+    - '&#AAAAAA  &#AAAAAA||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  '
+    - '&#AAAAAA  &#AAAAAA0 &#FFFFFFꐇ  '
+    - ''
+    - ''
+    - '&#5555FFКогда во второй руке:'
+    - '&#AAAAAA  &#FFFF55Собирает в себя весь опыт'
+    - ''
+    - '&#5555FFКогда в основной руке'
+    - '&#5555FFПри нажатии ПКМ:'
+    - '&#AAAAAA  &#FFFF55Дает вам 5 опыта'
+    - ''
+    - ''
+    - '&#AAAAAA====================================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] mcrwitems SCROLL_OF_EXPERIENCE %player_name%'
+    - '[refresh]'
+  heart_of_the_sea:
+    material: HEART_OF_THE_SEA
+    slot: 23
+    display_name: '&#55FFFF&lЛовушка'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAПри нажатии ПКМ:'
+    - '&#5555FFСтавит ловушку вокруг игрока'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA0049 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 49'
+    - '[console] cashback %player_name% 49'
+    - '[console] mcrwitems TRAP %player_name%'
+    - '[refresh]'
+  totem_of_undying:
+    material: TOTEM_OF_UNDYING
+    slot: 30
+    display_name: '&#AA00AAТотем Ведьмы'
+    lore:
+    - ''
+    - '&#AAAAAAСохраняет эффекты'
+    - ''
+    - '&#AAAAAA============================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA0099 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 99'
+    - '[console] cashback %player_name% 99'
+    - '[console] mcrwitems WITCH_TOTEM %player_name%'
+    - '[refresh]'
+  firework_star_1:
+    material: FIREWORK_STAR
+    slot: 31
+    display_name: '&#AA00AA&lТёмный Пульс'
+    lore:
+    - ''
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#5555FFВ радиусе 16 блоков'
+    - '&#5555FFбудут ослеплены все сущности.'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] mcrwitems DARK_PULSE %player_name%'
+    - '[refresh]'
+  totem_of_undying_1:
+    material: TOTEM_OF_UNDYING
+    slot: 32
+    display_name: '&#FFAA00Тотем Драконида'
+    lore:
+    - ''
+    - '&#AAAAAAСрабатывает, когда'
+    - '&#AAAAAAлежит в инвентаре'
+    - ''
+    - '&#AAAAAA============================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00129 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 129'
+    - '[console] cashback %player_name% 129'
+    - '[console] mcrwitems DRACONID_TOTEM %player_name%'
+    - '[refresh]'
+  golden_apple:
+    material: GOLDEN_APPLE
+    slot: 39
+    display_name: '&#55FFFFЗолотое яблоко'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00129 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 129'
+    - '[console] cashback %player_name% 129'
+    - '[console] minecraft:give %player_name% minecraft:golden_apple 16'
+    - '[refresh]'
+  enchanted_golden_apple:
+    material: ENCHANTED_GOLDEN_APPLE
+    slot: 40
+    display_name: '&#FFAA00Зачарованное золотое яблоко'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00129 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 129'
+    - '[console] cashback %player_name% 129'
+    - '[console] minecraft:give %player_name% minecraft:enchanted_golden_apple 1'
+    - '[refresh]'
+  bubble_coral:
+    material: BUBBLE_CORAL
+    slot: 41
+    display_name: '&#AA00AAОсколок Энда'
+    lore:
+    - ''
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA007 &#FFFFFFꐃ'
+    - ''
+    model_data: 103
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 7
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 7'
+    - '[console] cashback %player_name% 7'
+    - '[console] mcrwitems OSKOLOK %player_name%'
+    - '[refresh]'

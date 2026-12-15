@@ -1,0 +1,49 @@
+{
+  "name": "mcdev-reallyworld-${MCDEV_PROJECT_KEY:?Use the provided launch script}",
+  "services": {
+    "server": {
+      "platform": "linux/amd64",
+      "build": {
+        "context": "./tools/docker"
+      },
+      "image": "mcdev/sborka-reallyworld:20261011",
+      "init": true,
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "user": "${MCDEV_UID:-1000}:${MCDEV_GID:-1000}",
+      "working_dir": "/server",
+      "stdin_open": true,
+      "volumes": [
+        {
+          "type": "bind",
+          "source": ".",
+          "target": "/server"
+        }
+      ],
+      "tmpfs": [
+        "/tmp:rw,exec,nosuid,nodev,size=256m,mode=1777"
+      ],
+      "environment": {
+        "MCDEV_CONTAINER": "1",
+        "HOME": "/tmp",
+        "JAVA_TOOL_OPTIONS": "-Djava.io.tmpdir=/tmp"
+      },
+      "ports": [
+        "${MCDEV_LISTEN_IP:-127.0.0.1}:${MC_PORT:-25565}:${MC_PORT:-25565}",
+        "${MCDEV_LISTEN_IP:-127.0.0.1}:${PACK_PORT:?Set PACK_PORT}:${PACK_PORT:?Set PACK_PORT}"
+      ],
+      "mem_limit": "${MCDEV_DOCKER_MEMORY:-6g}",
+      "pids_limit": 512,
+      "stop_grace_period": "180s",
+      "command": [
+        "sh",
+        "/server/START.sh"
+      ]
+    }
+  }
+}

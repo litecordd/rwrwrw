@@ -1,0 +1,220 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kitmagister.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kitmagister
+size: 54
+items:
+  '2':
+
+    slot: 2
+    material: diamond_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '3':
+
+    slot: 3
+    material: diamond_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+
+    slot: 4
+    material: diamond_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '5':
+
+    slot: 5
+    material: diamond_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '6':
+
+    slot: 6
+    material: shield
+    item_flags: [HIDE_ATTRIBUTES]
+  '9':
+
+    slot: 9
+    material: diamond_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '10':
+
+    slot: 10
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '11':
+
+    slot: 11
+    material: diamond_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '12':
+
+    slot: 12
+    material: diamond_axe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '13':
+
+    slot: 13
+    material: golden_apple
+    amount: 8
+    item_flags: [HIDE_ATTRIBUTES]
+  '14':
+
+    slot: 14
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+
+    slot: 15
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+
+    slot: 16
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+
+    slot: 17
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: arrow
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+
+    slot: 19
+    material: enchanted_book
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '20':
+
+    slot: 20
+    material: yellow_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+
+    slot: 21
+    material: iron_ingot
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: gold_ingot
+    amount: 24
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: lapis_lazuli
+    amount: 48
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: golden_carrot
+    amount: 12
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+
+    slot: 25
+    material: phantom_membrane
+    amount: 6
+    item_flags: [HIDE_ATTRIBUTES]
+  '26':
+
+    slot: 26
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '27':
+
+    slot: 27
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '28':
+
+    slot: 28
+    material: orange_stained_glass
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '29':
+
+    slot: 29
+    material: orange_wool
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '30':
+
+    slot: 30
+    material: barrel
+    amount: 5
+    item_flags: [HIDE_ATTRIBUTES]
+  '31':
+
+    slot: 31
+    material: oak_log
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '32':
+
+    slot: 32
+    material: diamond
+    amount: 12
+    item_flags: [HIDE_ATTRIBUTES]
+  '33':
+
+    slot: 33
+    material: chorus_fruit
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa001 день, 12 часов&r'
+    - '&r&#ffffffДоступен &r&l&#ff9100&lM&r&l&#ff9809&lA&r&l&#ffa013&lG&r&l&#ffa71c&lI&r&l&#ffae25&lS&r&l&#ffb52e&lT&r&l&#ffbd38&lE&r&l&#ffc441&lR&r'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit magister'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit magister'
+    item_flags: [HIDE_ATTRIBUTES]

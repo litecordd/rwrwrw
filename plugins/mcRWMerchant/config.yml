@@ -1,0 +1,30 @@
+name: "&c&lТАЙНЫЙ ТОРГОВЕЦ"
+skin: "http://textures.minecraft.net/texture/f5cf9e8fffd4c51733455bded132f6073c1e63fe35f1fb5f450461df6ca0e974"
+spawn-delay: 7200
+live-time: 900
+min-players: 40
+menu-size: 54
+menu-name: "&fꈁꀀꈂꌅꈂꀁ&0ꈃꄇ"
+world: "world"
+spawn-message: "&c&lТАЙНЫЙ ТОРГОВЕЦ &r&8» &rПоявился тайный торговец: &r&6%cord%" #пример 100 100 вот так корды ишет
+despawn-message: ""
+limitMessage: "&6Продавец &7» &cЛимит по покупкам данного предмета исчерпан"
+notEnoughMoney: "&6Продавец &7» &cНедостаточно средств"
+
+back: # Кнопка "Назад"
+  slot: 45
+  name: "&6Предыдущая страница"
+  material: structure_void
+  modeldata: 10002
+  lore:
+    - "&7Нажмите, чтобы перейти на"
+    - "&6предыдущую&7 страницу"
+
+go: # Кнопка "Вперед"
+  slot: 53
+  name: "&6Следующая страница"
+  material: structure_void
+  modeldata: 10003
+  lore:
+    - "&7Нажмите, чтобы перейти на"
+    - "&6следющую&7 страницу"

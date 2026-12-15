@@ -1,0 +1,73 @@
+default-has-pack: true
+
+# Настройка плейсхолдеров
+# Если вы создали секцию "hrp", то плейсхолдер будет %mcrwrp_menu_battlepass_title%
+# Если создали "menu_really", то плейсхолдер будет %mcrwrp_menu_really%
+
+
+#- " &#FB6226ꐁ &fНик: &#F86126%player%"
+#- " &#FB6923ꐁ &fРанг: %luckperms_prefix%%mcrwcore_rank_expiry%"
+#- " &#FB7020ꐁ &fКлан: %nClans_clan_name_board%"
+#- " &#FC771Dꐀ &fУ/С: &#F9761D%statistic_player_kills%&7/&#F9761D%statistic_deaths%"
+#- " &#FC7E1Aꐁ &fБаланс&l: &#F97D1A%vault_eco_balance_commas% &fꐂ"
+#- " &#FC8517ꐁ &fРилликов&l: &#F98317%playerpoints_points_formatted% &fꐃ"
+#- " &#FC8D15ꐀ &fРомашки&l: &#F98B15%mcrwchamomile_fix% &fꐄ"
+#- " &#FC9412ꐀ &fПинг&l: &#F9990F%ping% &Fꐅ"
+# has_pack — игрок загрузил серверный ресурспак
+# no_pack — отказался, ошибка загрузки или пак ещё не пришёл
+
+placeholders:
+  hrp:
+    has_pack: "&fꕀ"
+    no_pack: "&x&0&A&6&D&0&0&lH&x&0&C&8&0&0&0&lY&x&0&E&9&3&0&0&lD&x&0&F&A&5&0&0&lR&x&1&1&B&8&0&0&lA"
+  ownertab:
+    has_pack: "&fꔇ &7"
+    no_pack: "&x&D&0&0&B&D&3&lO&x&D&8&0&B&C&4&lW&x&E&0&0&B&B&5&lN&x&E&9&0&B&A&6&lE&x&F&1&0&B&9&7&lR &7"
+  scoreboard_1_money:
+    has_pack: "&fꐂ"
+    no_pack: ""
+  scoreboard_2_money:
+    has_pack: "&fꐃ"
+    no_pack: ""
+  scoreboard_3_money:
+    has_pack: "&fꐄ"
+    no_pack: ""
+  scoreboard_4_money:
+    has_pack: "&fꐅ"
+    no_pack: ""
+  scoreboard_nocolor:
+    has_pack: "ꐁ"
+    no_pack: "»"
+  scoreboard_nocolor1:
+    has_pack: "ꐀ"
+    no_pack: "»"
+  scoreboard_1:
+    has_pack: "&#f86126ꐁ"
+    no_pack: "&#f86126»"
+  scoreboard_2:
+    has_pack: "&#f86823ꐁ"
+    no_pack: "&#f86823»"
+  scoreboard_3:
+    has_pack: "&#f86f20ꐁ"
+    no_pack: "&#f86f20»"
+  scoreboard_4:
+    has_pack: "&#f9761dꐀ"
+    no_pack: "&#f9761d»"
+  scoreboard_5:
+    has_pack: "&#f97d1aꐁ"
+    no_pack: "&#f97d1a»"
+  scoreboard_6:
+    has_pack: "&#f98317ꐁ"
+    no_pack: "&#f98317»"
+  scoreboard_7:
+    has_pack: "&#f98b15ꐀ"
+    no_pack: "&#f98b15»"
+  scoreboard_8:
+    has_pack: "&#f99212ꐀ"
+    no_pack: "&#f99212»"
+  menu_really:
+    has_pack: "&fꐃ"
+    no_pack: "&fриллики"
+  menu_really1:
+    has_pack: "&fꐃ"
+    no_pack: "&fрилликов"

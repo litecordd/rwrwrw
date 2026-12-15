@@ -1,0 +1,199 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kitbull.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kitbull
+size: 54
+items:
+  '2':
+    slot: 2
+    material: diamond_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '3':
+    slot: 3
+    material: diamond_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+    slot: 4
+    material: diamond_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '5':
+    slot: 5
+    material: diamond_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '9':
+    slot: 9
+    material: diamond_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '10':
+    slot: 10
+    material: diamond_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '11':
+    slot: 11
+    material: diamond_axe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '12':
+    slot: 12
+    material: diamond_shovel
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '13':
+    slot: 13
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '14':
+    slot: 14
+    material: obsidian
+    amount: 10
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+    slot: 15
+    material: end_crystal
+    amount: 10
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+    slot: 16
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+    slot: 17
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+    slot: 18
+    material: cooked_beef
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+    slot: 19
+    material: shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+    slot: 20
+    material: purple_concrete
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+    slot: 21
+    material: purple_stained_glass
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+    slot: 22
+    material: birch_log
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+    slot: 23
+    material: oak_log
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+    slot: 24
+    material: spectral_arrow
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+    slot: 25
+    material: diamond_block
+    amount: 8
+    item_flags: [HIDE_ATTRIBUTES]
+  '26':
+    slot: 26
+    material: iron_block
+    amount: 15
+    item_flags: [HIDE_ATTRIBUTES]
+  '27':
+    slot: 27
+    material: gold_block
+    amount: 15
+    item_flags: [HIDE_ATTRIBUTES]
+  '28':
+    slot: 28
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '29':
+    slot: 29
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '30':
+    slot: 30
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '31':
+    slot: 31
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '32':
+    slot: 32
+    material: chorus_fruit
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '33':
+    slot: 33
+    material: golden_apple
+    amount: 10
+    item_flags: [HIDE_ATTRIBUTES]
+  '34':
+    slot: 34
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '35':
+    slot: 35
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '36':
+    slot: 36
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa0030 дней&r'
+    - '&r&#ffffffДоступен &r&l&#900098&lB&r&l&#b210ba&lU&r&l&#d31fdd&lL&r&l&#f52fff&lL&r'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit bull'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit bull'
+    item_flags: [HIDE_ATTRIBUTES]

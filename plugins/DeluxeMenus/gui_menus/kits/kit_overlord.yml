@@ -1,0 +1,188 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kitoverlord.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kitoverlord
+size: 54
+items:
+  '2':
+
+    slot: 2
+    material: diamond_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '3':
+
+    slot: 3
+    material: diamond_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+
+    slot: 4
+    material: diamond_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '5':
+
+    slot: 5
+    material: iron_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '9':
+
+    slot: 9
+    material: diamond_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '10':
+
+    slot: 10
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '11':
+
+    slot: 11
+    material: diamond_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '12':
+
+    slot: 12
+    material: iron_axe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '13':
+
+    slot: 13
+    material: chorus_fruit
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '14':
+
+    slot: 14
+    material: golden_carrot
+    amount: 8
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+
+    slot: 15
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+
+    slot: 16
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+
+    slot: 17
+    material: iron_ingot
+    amount: 21
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: gold_ingot
+    amount: 12
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+
+    slot: 19
+    material: lapis_lazuli
+    amount: 21
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+
+    slot: 20
+    material: bricks
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+
+    slot: 21
+    material: birch_log
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: grindstone
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: ender_chest
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: oak_log
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+
+    slot: 25
+    material: anvil
+    item_flags: [HIDE_ATTRIBUTES]
+  '26':
+
+    slot: 26
+    material: enchanting_table
+    amount: 3
+    item_flags: [HIDE_ATTRIBUTES]
+  '27':
+
+    slot: 27
+    material: smithing_table
+    item_flags: [HIDE_ATTRIBUTES]
+  '28':
+
+    slot: 28
+    material: diamond
+    amount: 8
+    item_flags: [HIDE_ATTRIBUTES]
+  '29':
+
+    slot: 29
+    material: stonecutter
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa001 день&r'
+    - '&r&#ffffffДоступен &#41b2dd&lO&r&l&#38bce2&lV&r&l&#2ec6e7&lE&#25d0ec&lR&#1cd9f0&lL&#13e3f5&lORD'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit overlord'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit overlord'
+    item_flags: [HIDE_ATTRIBUTES]

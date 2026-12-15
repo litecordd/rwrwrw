@@ -1,0 +1,204 @@
+settings:
+  prefix: '&6Подписка &7» '
+  plus-symbol: '&6&l+'
+database:
+  type: SQLite
+  file: database.db
+prices:
+  1_month: 1599
+  3_months: 2599
+  6_months: 4999
+commands:
+  on-buy:
+  - cases give %player% kits 2
+  - lp user %player% permission set mcrwquests.rwplus
+  - lp user %player% permission set mcrwwarps.setwarp
+  - lp user %player% permission set mcrwsub.user
+  - lp user %player% permission set clan.discount
+  on-expire:
+  - lp user %player% permission unset mcrwquests.rwplus
+  - lp user %player% permission unset mcrwwarps.setwarp
+  - lp user %player% permission unset mcrwsub.user
+  - lp user %player% permission unset clan.discount
+messages:
+  no-money:
+  - '&cНедостаточно риликов для покупки.'
+  - '&fПополнить баланс можно на сайте: &6%triton_site.domain.lower%'
+  buy-success:
+  - '&aСпасибо за оформление подписки RwPlus!'
+  already-active:
+  - '&aСпасибо за оформление подписки RwPlus!'
+  error:
+  - '&cПроизошла ошибка при обработке транзакции.'
+gui:
+  main:
+    title: '&fꈁꀀꈂꌦꈂꀁ&0ꈃꄢ'
+    size: 54
+    items:
+      info:
+        slot: 4
+        material: CLOCK
+        name: '&6&lИнформация'
+        model_data: 10001
+        lore:
+        - ''
+        - ' &fПодписка &6RwPlus &f- уникальная возможность'
+        - ' &fматериально помочь проекту и получить много'
+        - ' &fкрутых плюшек в обмен.'
+        - ''
+        - ' &fВсем подписчикам представляется &65 уникальных'
+        - ' &fбонусов, каждый из которых можно докупать по'
+        - ' &fцене &6ниже&f, чем в магазине.'
+        - ' &6Ознакомиться &fсо списком плюшек и докупить их'
+        - ' &fможно по предметам ниже.'
+        - ''
+        - ' &fОплата за подписку &6ежемесячная&f, возможности'
+        - ' &fплюшек сбрасываются до исходных каждый вайп.'
+        - ' &fПриобрести подписку можно в меню за рилики'
+        - ' &fнажав по предмету справа (Оформить подписку)'
+        - ''
+      status:
+        slot: 11
+        material: NAME_TAG
+        name: '&6&lСтатус подписки'
+        lore-inactive:
+        - ''
+        - ' &fСтатус подписки: &cНеактивна'
+        - ''
+        - ' &fОформить подписку можно за &6рилики,'
+        - ' &fиспользуя иконку справа'
+        lore-active:
+        - ''
+        - ' &fСтатус подписки: &aАктивная'
+        - ' &fДо истечения: &6%time_left%'
+        - ''
+        - '&fНе забывайте &6продлевать &fподписку!'
+      buy_button:
+        slot: 15
+        material: BOOK
+        name: '&6&lОформить подписку'
+        lore:
+        - ''
+        - ' &fДействует несколько периодов'
+        - ' &fподписки &6RwPlus'
+        - ''
+        - ' &6Нажмите &fдля просмотра подробной'
+        - ' &6информации &fи оформления подписки'
+      bonus_cases:
+        slot: 29
+        material: NOTE_BLOCK
+        name: '&6&l2 кейса с вещами'
+        lore:
+        - ''
+        - ' &fВсе подписчики &6RwPlus &fполучают'
+        - ' &62 бесплатных &fкейса с рилликами каждый'
+        - ' &fвайп (±каждый месяц)'
+        - ''
+        - ' &fТак же, подписчики &6RwPlus &fмогут'
+        - ' &fдокупать кейсы с рилликами по более'
+        - ' &fнизкой цене: &615 &m99&r &6рилликов'
+        - ''
+        - ' &cВы не являетесь подписчиком RwPlus'
+        - ' &cи не можете получить бесплатные кейсы.'
+        - ''
+      bonus_clan:
+        slot: 30
+        material: BLAZE_POWDER
+        name: '&6&lСкидка 50% на создание клана'
+        lore:
+        - ''
+        - ' &fВсем подписчикам &6RwPlus &fдаётся'
+        - ' &fскидка &650% &fна создание одного'
+        - ' &6собственного &fклана'
+        - ''
+        - ' &fКоманда для создания: &e/clan create'
+        - ''
+      bonus_warp:
+        slot: 32
+        material: COMPASS
+        name: '&6&lСоздание варпов'
+        lore:
+        - ''
+        - ' &fВсем подписчикам &6RwPlus &fдаётся'
+        - ' &fправо на создание'
+        - ' &6собственного варпа'
+        - ''
+        - ' &fКоманда для создания: &e/setwarp'
+        - ''
+      bonus_rewards:
+        slot: 33
+        material: WRITABLE_BOOK
+        name: '&6&lДополнительные награды'
+        lore:
+        - ''
+        - ' &fВсем подписчикам &6RwPlus &fдоступны'
+        - ' &fдополнительные награды боевого пропуска'
+        - ''
+  choice:
+    title: '&fꈁꀀꈂꌧꈂꀁ&0ꈃꄢ'
+    size: 54
+    items:
+      option_1:
+        slot: 20
+        material: GOLD_INGOT
+        name: '&6&l1 месяц'
+        lore:
+        - ''
+        - ' &fЦена: &61599 рилликов'
+        - ''
+        - ' &6Нажмите&f, чтобы оформить подписку'
+        - ' &fсроком на &61 месяц'
+        - ''
+        - ' &fПри наличии уже &6активной &fподписки,'
+        - ' &fсрок добавится к уже &6существующему.'
+      option_3:
+        slot: 22
+        material: GOLD_INGOT
+        name: '&6&l3 месяца'
+        lore:
+        - ''
+        - ' &fЦена: &62599 рилликов'
+        - ''
+        - ' &6Нажмите&f, чтобы оформить подписку'
+        - ' &fсроком на &63 месяца'
+        - ''
+        - ' &fПри наличии уже &6активной &fподписки,'
+        - ' &fсрок добавится к уже &6существующему.'
+      option_6:
+        slot: 24
+        material: GOLD_INGOT
+        name: '&6&l6 месяцев'
+        lore:
+        - ''
+        - ' &fЦена: &64999 рилликов'
+        - ''
+        - ' &6Нажмите&f, чтобы оформить подписку'
+        - ' &fсроком на &66 месяцев'
+        - ''
+        - ' &fПри наличии уже &6активной &fподписки,'
+        - ' &fсрок добавится к уже &6существующему.'
+  confirm:
+    title: '&fꈁꀀꈂꌨꈂꀁ&0ꈃꄢ'
+    size: 54
+    accept:
+      material: LIME_CONCRETE
+      name: '&a&lПодтвердить'
+      lore:
+      - ''
+      - ' &fНажмите, чтобы &aподтвердить &fпокупку'
+      slots:
+      - 20
+      - 21
+      - 29
+      - 30
+    deny:
+      material: RED_CONCRETE
+      name: '&c&lОтказаться'
+      lore:
+      - ''
+      - ' &fНажмите, чтобы &cотказаться &fот покупки'
+      slots:
+      - 23
+      - 24
+      - 32
+      - 33

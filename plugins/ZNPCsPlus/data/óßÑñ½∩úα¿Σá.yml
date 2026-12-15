@@ -1,0 +1,27 @@
+id: вседлягрифа
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 2b3e1c7a-802e-4fd8-843d-270b39463115
+world: spawn
+location:
+  x: 79.5
+  y: 63.0
+  z: 61.5
+  yaw: 178.80182
+  pitch: -3.3000224
+type: player
+properties:
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTY1MTE2OTA1MzAyOCwKICAicHJvZmlsZUlkIiA6ICI1YjY2YzNkZWZhYTI0NWMzYTcwNjM3OTA3NTQ0Yjg3MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJSZWFuX1JhaWNvMDgxNiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS81OTFiOTBhMGQ5ODUxZjNkOWVkMzc5OWM4YmJkOGYzY2FkNTJiNWQ0YzVjNmMyNDRiY2I3NDU1YWMzMzJlY2EyIgogICAgfQogIH0KfQ==;SmZExTUY+OPpiBXcb/6wfVS1uCuUmxiL6yXoIx3al1/kCQ53q+nCEBS+mFOhXkEVcX0xjJqMTn9O8mKqNPIYYz861JhnR44OwR0d6KKTrAncjgGuVKO0i3v6nsiOcxjXHusFLVhl+DXLkiaUEhii08NqBfSiWztIzue3YS00hH1/OChpu67D0HdYYlNnezpIsl8ydDfWoeB6VG580slStBuh40NC5c/jt6nDDUjbfDc5WWQWr6O0WrR8wScDC6eOU1lFIVmRiekj2A0I2V9+BaM4ivJqlXJqw8PvWQKpk6V8Us+MKHpwfnsgpv7NYCo+7GNmQJYaaSV1MFYNqEaFPfzRlIkgbtAkT09A4d27nlxt8AekbEXVv7sPwSkSszpm5+ObmfMto8okAUCbYcRFZBGzUnEgh2R2svoIKh1Dj2HHzuDW1j9vtMTdy+/jgdvWwe6aS3ORcA+h+37V0l5+S/13W7/zvpZrBWnHKngh5LA8Y7nB2HI1XuX4GKG74esxMfng36RIEodby980mWmxbrl2iXebgXru2/pZqT6rh6hXKs/W+NelAPvDIS9xqR51xlvonJwU3CWBJ2OyoBezazlzz/9pKF1sso9a7wykoihHfiwm/fTEwuHbmJDpw/3ZVFWuT9FvUiYOQPWyeEu4/0FsXpS/YaUWtNrHcwlSlsk=;
+  skin_left_sleeve: 'true'
+  skin_hat: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&6&lВСЕ ДЛЯ ГРИФА'
+actions:
+- lol.pyr.znpcsplus.interaction.consolecommand.ConsoleCommandAction;ZG0gb3BlbiBncmllZiB7cGxheWVyfQ==;1000;RIGHT_CLICK;0
+- lol.pyr.znpcsplus.interaction.consolecommand.ConsoleCommandAction;ZG0gb3BlbiBzaG9wX2dyaWVmIHtwbGF5ZXJ9;1000;RIGHT_CLICK;0

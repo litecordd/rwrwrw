@@ -1,0 +1,243 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kithydra.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kithydra
+size: 54
+items:
+  '2':
+
+    slot: 2
+    material: netherite_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '3':
+
+    slot: 3
+    material: netherite_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+
+    slot: 4
+    material: netherite_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '5':
+
+    slot: 5
+    material: netherite_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '6':
+    display_name: '&2&lГолова Гидры&r'
+    slot: 6
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg5ZTgwNWJkNmYxNmVjYzI0NTJhZGQxOGU4Zjg2YTIxN2RlNjZmYjRiY2U0MTkwNDZmMWI5NjExYWJkOGYifX19
+    lore:
+    - '&cCurse of Vanishing'
+    - '&r'
+    - '&7When in off Hand:'
+    - '&9+20% Speed'
+    - '&9+10 Max Health'
+    - '&9+5 Armour'
+    item_flags: [HIDE_ATTRIBUTES]
+  '9':
+
+    slot: 9
+    material: netherite_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '10':
+
+    slot: 10
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '11':
+
+    slot: 11
+    material: golden_apple
+    amount: 48
+    item_flags: [HIDE_ATTRIBUTES]
+  '12':
+
+    slot: 12
+    material: golden_carrot
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '13':
+
+    slot: 13
+    material: netherite_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '14':
+
+    slot: 14
+    material: netherite_axe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '15':
+
+    slot: 15
+    material: netherite_shovel
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '16':
+
+    slot: 16
+    material: enchanted_golden_apple
+    amount: 5
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+
+    slot: 17
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: tipped_arrow
+    amount: 48
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+
+    slot: 19
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+
+    slot: 20
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+
+    slot: 21
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: lapis_block
+    amount: 15
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: tipped_arrow
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: tipped_arrow
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+
+    slot: 25
+    material: arrow
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '26':
+
+    slot: 26
+    material: lime_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '27':
+
+    slot: 27
+    material: obsidian
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '28':
+
+    slot: 28
+    material: chorus_fruit
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '29':
+
+    slot: 29
+    material: gold_block
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '30':
+
+    slot: 30
+    material: iron_block
+    amount: 21
+    item_flags: [HIDE_ATTRIBUTES]
+  '31':
+
+    slot: 31
+    material: diamond_block
+    amount: 15
+    item_flags: [HIDE_ATTRIBUTES]
+  '32':
+
+    slot: 32
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '33':
+
+    slot: 33
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '34':
+
+    slot: 34
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '35':
+
+    slot: 35
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '36':
+
+    slot: 36
+    material: end_crystal
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa0030 дней&r'
+    - '&r&#ffffffДоступен &2&lHYDRA&r'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit hydra'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit hydra'
+    item_flags: [HIDE_ATTRIBUTES]

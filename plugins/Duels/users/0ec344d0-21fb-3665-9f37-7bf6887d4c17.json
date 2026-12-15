@@ -1,0 +1,29 @@
+{
+  "uuid": "0ec344d0-21fb-3665-9f37-7bf6887d4c17",
+  "name": "KpytoTip121",
+  "wins": 1,
+  "losses": 1,
+  "requests": true,
+  "rating": {
+    "classic": 1384,
+    "shari": 1416
+  },
+  "matches": [
+    {
+      "winner": "KpytoTip121",
+      "loser": "Koboi1i",
+      "kit": "shari",
+      "time": 1797241328528,
+      "duration": 515716,
+      "health": 10.5
+    },
+    {
+      "winner": "Itz_Solv1x",
+      "loser": "KpytoTip121",
+      "kit": "classic",
+      "time": 1797267820337,
+      "duration": 149741,
+      "health": 2.0
+    }
+  ]
+}

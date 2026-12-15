@@ -1,0 +1,32 @@
+location: spawn:93,637:67,011:28,651
+enabled: true
+display-range: 24
+update-range: 24
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fТоп дуэлянтов на сервере <#FDBE00>&lГРИФ #1</#FB5B29>'
+    height: 0.5
+  - content: '%mcrwtops_duels_1%'
+    height: 0.3
+  - content: '%mcrwtops_duels_2%'
+    height: 0.3
+  - content: '%mcrwtops_duels_3%'
+    height: 0.3
+  - content: '%mcrwtops_duels_4%'
+    height: 0.3
+  - content: '%mcrwtops_duels_5%'
+    height: 0.3
+  - content: '%mcrwtops_duels_6%'
+    height: 0.3
+  - content: '%mcrwtops_duels_7%'
+    height: 0.3
+  - content: '%mcrwtops_duels_8%'
+    height: 0.3
+  - content: '%mcrwtops_duels_9%'
+    height: 0.3
+  - content: '%mcrwtops_duels_10%'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,129 @@
+# DeluxeMenus 1.14.1-Release main configuration file
+#
+# A full wiki on how to use this plugin can be found at:
+# https://wiki.helpch.at/helpchat-plugins/deluxemenus
+
+check_updates: false
+debug: LOW
+use_admin_commands_in_menus_list: false
+menus_list_page_size: 10
+metas_list_page_size: 15
+gui_menus:
+  kits:
+    file: kits.yml
+  menu:
+    file: menu.yml
+  events:
+    file: events.yml
+  enderchest:
+    file: enderchest.yml
+  endershop:
+    file: endershop.yml
+  uslugi:
+    file: uslugi.yml
+  rtp:
+    file: rtp.yml
+  guide:
+    file: guide.yml
+  jobs:
+    file: jobs.yml
+  donate:
+    file: donate.yml
+  shop:
+    file: shop.yml
+  warp_server:
+    file: warp_server.yml
+  warp:
+    file: warp.yml
+  contracts:
+    file: contracts.yml
+  shop_grief:
+    file: shop/grief.yml
+  shop_balls:
+    file: shop/balls.yml
+  shop_spawners:
+    file: shop/spawners.yml
+  shop_pve:
+    file: shop/pve.yml
+  shop_weapon:
+    file: shop/weapon.yml
+  shop_trident:
+    file: shop/trident.yml
+  shop_mage:
+    file: shop/mage.yml
+  shop_auras:
+    file: shop/auras.yml
+  shop_potions:
+    file: shop/potions.yml
+  shop_boosters:
+    file: shop/boosters.yml
+  shop_kits:
+    file: shop/kits.yml
+  shop_season:
+    file: shop/season.yml
+  kit_start:
+    file: kits/kit_start.yml
+  kit_hero:
+    file: kits/kit_hero.yml
+  kit_titan:
+    file: kits/kit_titan.yml
+  kit_avenger:
+    file: kits/kit_avenger.yml
+  kit_overlord:
+    file: kits/kit_overlord.yml
+  kit_magister:
+    file: kits/kit_magister.yml
+  kit_imperator:
+    file: kits/kit_imperator.yml
+  kit_dragon:
+    file: kits/kit_dragon.yml
+  kit_plus:
+    file: kits/kit_plus.yml
+  kit_pluspro:
+    file: kits/kit_pluspro.yml
+  kit_bull:
+    file: kits/kit_bull.yml
+  kit_rabbit:
+    file: kits/kit_rabbit.yml
+  kit_tiger:
+    file: kits/kit_tiger.yml
+  kit_dracula:
+    file: kits/kit_dracula.yml
+  kit_dhelper:
+    file: kits/kit_dhelper.yml
+  kit_bunny:
+    file: kits/kit_bunny.yml
+  kit_hydra:
+    file: kits/kit_hydra.yml
+  kit_cobra:
+    file: kits/kit_cobra.yml
+  kit_vampire:
+    file: kits/kit_vampire.yml
+  kit_god:
+    file: kits/kit_god.yml
+  kit_pegas:
+    file: kits/kit_pegas.yml
+  donateguide:
+    file: donateguide.yml
+  codes:
+    file: codes.yml
+  kit_dmoder:
+    file: kits/kit_dmoder.yml
+  kit_farm:
+    file: kits/kit_farm.yml
+  kit_pve:
+    file: kits/kit_pve.yml
+  kit_pvp:
+    file: kits/kit_pvp.yml
+  kit_smertelniy:
+    file: kits/kit_smertelniy.yml
+  kit_krushitel:
+    file: kits/kit_krushitel.yml
+  kit_proklyatiy:
+    file: kits/kit_proklyatiy.yml
+  kit_zloveshiy:
+    file: kits/kit_zloveshiy.yml
+  kit_lutatel:
+    file: kits/kit_lutatel.yml
+  kit_satana:
+    file: kits/kit_satana.yml

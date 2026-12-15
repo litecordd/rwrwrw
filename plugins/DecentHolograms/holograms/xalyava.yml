@@ -1,0 +1,26 @@
+location: spawn:3,500:73,000:0,500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: <#FABC00>&lReallyWorld</#F85A28>
+    height: 0.6
+  - content: '&6☄ &fПривет, &6{player}'
+    height: 0.3
+  - content: '&6☄ &fты попал на <#FABC00>Гриферский-1</#F85A28>'
+    height: 0.6
+  - content: '#f9601a🔥 &fСайт сервера &8» <#FABC00>mcdev.su</#F85A28>'
+    height: 0.3
+  - content: '#f9601a🔥 &fДонат привилегии &8» <#FABC00>/donate</#F85A28>'
+    height: 0.3
+  - content: '#f9601a🔥 &fБесплатный донат &8» <#FABC00>/codes</#F85A28>'
+    height: 0.3
+  - content: '#f9601a🔥 &fМеню Сервера &8» <#FABC00>/menu</#F85A28>'
+    height: 0.6
+  - content: '#f9601a🔥 &fПоддержка &8» <#FABC00>mcdev.su</#F85A28>'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,607 @@
+default:
+- item:
+    v: 2586
+    type: SHIELD
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"text":"","extra":[{"text":"Цыганский щит","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      enchants:
+        minecraft:thorns: 10
+      Unbreakable: true
+      blockMaterial: SHIELD
+  cost: 199
+  slot: 10
+- item:
+    v: 2586
+    type: NETHERITE_SHOVEL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Лопата ","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"gold"},{"text":"Песочника","bold":false,"italic":false,"color":"dark_gray"}]}'
+      enchants:
+        minecraft:efficiency: 8
+        minecraft:fortune: 3
+        minecraft:unbreaking: 3
+  cost: 119
+  slot: 11
+- item:
+    v: 2586
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Везунчик","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      enchants:
+        minecraft:fortune: 5
+        minecraft:mending: 1
+        minecraft:unbreaking: 3
+  cost: 299
+  slot: 12
+- item:
+    v: 2586
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":[{"text":"Чародейская книга","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Светлячок (Подсвечивает игрока при ударе)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      PublicBukkitValues: |-
+        {
+            "minecraft:lightner": "LIGHTNER_BOOK"
+        }
+  cost: 79
+  slot: 13
+- item:
+    v: 2586
+    type: CROSSBOW
+    meta:
+      ==: ItemMeta
+      meta-type: CROSSBOW
+      display-name: '{"text":"","extra":[{"text":"Арбалет Домера","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:multishot: 1
+        minecraft:piercing: 4
+        minecraft:power: 5
+        minecraft:quick_charge: 3
+        minecraft:unbreaking: 3
+  cost: 399
+  slot: 14
+- item:
+    v: 2586
+    type: POTION
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Паучья Сила","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"red"}]}'
+      custom-effects:
+      - ==: PotionEffect
+        effect: minecraft:speed
+        duration: 2400
+        amplifier: 1
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:strength
+        duration: 2400
+        amplifier: 1
+        ambient: true
+        has-particles: true
+        has-icon: true
+      - ==: PotionEffect
+        effect: minecraft:fire_resistance
+        duration: 16000
+        amplifier: 0
+        ambient: true
+        has-particles: true
+        has-icon: true
+  cost: 119
+  slot: 15
+- item:
+    v: 2586
+    type: TIPPED_ARROW
+    amount: 2
+    meta:
+      ==: ItemMeta
+      meta-type: POTION
+      display-name: '{"text":"","extra":[{"text":"Клирик","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"white"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Очищает все эффекты c врага","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_ADDITIONAL_TOOLTIP
+      - HIDE_DYE
+      - HIDE_STORED_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "minecraft:clear_arrow": "CLEAR_ARROW"
+        }
+      custom-color:
+        ==: Color
+        ALPHA: 255
+        RED: 255
+        BLUE: 255
+        GREEN: 255
+  cost: 119
+  slot: 16
+- item:
+    v: 2586
+    type: ENCHANTED_BOOK
+    meta:
+      ==: ItemMeta
+      meta-type: ENCHANTED
+      display-name: '{"text":"","extra":[{"text":"Чародейская книга","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Бур (Копает 3x3)","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      PublicBukkitValues: |-
+        {
+            "minecraft:drill": "DRILL_BOOK"
+        }
+  cost: 119
+  slot: 19
+- item:
+    v: 2586
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Секира","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"gold"}]}'
+      enchants:
+        minecraft:efficiency: 10
+        minecraft:fortune: 3
+        minecraft:unbreaking: 3
+  cost: 239
+  slot: 20
+- item:
+    v: 2586
+    type: FIREWORK_STAR
+    meta:
+      ==: ItemMeta
+      meta-type: FIREWORK_EFFECT
+      display-name: '{"text":"","extra":[{"text":"Анти Полет","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Проклятье утраты","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии SHIFT:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Запрещает полеты в радиусе 16 блоков","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_ADDITIONAL_TOOLTIP
+      - HIDE_DYE
+      - HIDE_STORED_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "minecraft:anti_fly": "ANTI_FLY"
+        }
+  cost: 479
+  slot: 21
+- item:
+    v: 2586
+    type: NETHERITE_PICKAXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Кирка Каменщика","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      enchants:
+        minecraft:efficiency: 10
+        minecraft:unbreaking: 3
+  cost: 239
+  slot: 22
+- item:
+    v: 2586
+    type: BOW
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      enchants:
+        minecraft:flame: 1
+        minecraft:infinity: 1
+        minecraft:mending: 1
+        minecraft:power: 5
+        minecraft:punch: 5
+        minecraft:unbreaking: 2
+  cost: 319
+  slot: 23
+- item:
+    v: 2586
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Фростморн","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"aqua"}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:sharpness: 6
+        minecraft:unbreaking: 3
+      Unbreakable: true
+  cost: 459
+  slot: 24
+- item:
+    v: 2586
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '"§d§lПА§5§lСХ§9§lАЛ§3§lЬН§b§lЫЙ ТОПОР"'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 10001.0
+        flags: []
+        strings: []
+        colors: []
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:sharpness: 6
+        minecraft:unbreaking: 3
+  cost: 599
+  slot: 25
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 459
+  slot: 28
+- item:
+    v: 2586
+    type: ENCHANTED_GOLDEN_APPLE
+  cost: 179
+  slot: 29
+- item:
+    v: 2586
+    type: NETHERITE_SWORD
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Фарм Меч","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      enchants:
+        minecraft:looting: 5
+        minecraft:unbreaking: 5
+  cost: 359
+  slot: 30
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 259
+  slot: 31
+- item:
+    v: 2586
+    type: FURNACE
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"text":"","extra":[{"text":"Комбинированая Печь","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"dark_purple"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Имеет ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"100%","italic":false,"color":"gold"},{"text":"
+        шанс удвоить ресурс","italic":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Работает на ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"30%","italic":false,"color":"gold"},{"text":"
+        быстрее","italic":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Потребляет ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"очень
+        много","italic":false,"color":"red"},{"text":" топлива","italic":false,"color":"gray"}]}'
+      enchants:
+        minecraft:unbreaking: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_UNBREAKABLE
+      PublicBukkitValues: |-
+        {
+            "rwfurnace:nfurnace-block": "COMBINATION",
+            "rwfurnace:nfurnace-level": 1
+        }
+      blockMaterial: FURNACE
+  cost: 459
+  slot: 32
+- item:
+    v: 2586
+    type: FLOWER_BANNER_PATTERN
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Свиток опыта","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      lore:
+      - '""'
+      - '{"text":"","extra":["  ",{"text":"||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||  ","italic":false,"color":"gray"}]}'
+      - '{"text":"","extra":["  ",{"text":"0 ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"ꐇ  ","italic":false,"color":"white"}]}'
+      - '""'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда во второй руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":["  ",{"text":"Собирает в себя весь опыт","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      - '""'
+      - '{"text":"","extra":[{"text":"Когда в основной руке:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":[{"text":"При нажатии ПКМ:","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"blue"}]}'
+      - '{"text":"","extra":["  ",{"text":"Дает вам 5 опыта","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"yellow"}]}'
+      - '""'
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_ADDITIONAL_TOOLTIP
+      - HIDE_DYE
+      - HIDE_STORED_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "minecraft:scroll_of_exp": "SCROLL_OF_EXPERIENCE"
+        }
+  cost: 399
+  slot: 33
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 639
+  slot: 34
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 299
+  slot: 37
+- item:
+    v: 2586
+    type: TOTEM_OF_UNDYING
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Тотем Драконида","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Срабатывает, когда","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"лежит в инвентаре","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_ADDITIONAL_TOOLTIP
+      - HIDE_DYE
+      - HIDE_STORED_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "minecraft:draconid_totem": "DRACONID_TOTEM"
+        }
+  cost: 199
+  slot: 38
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 339
+  slot: 39
+- item:
+    v: 2586
+    type: GOLD_NUGGET
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Аура Богача","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gold"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Умножает множитель добычи денег с мобов на ","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"},{"text":"1.0","italic":false,"color":"gold"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      PublicBukkitValues: |-
+        {
+            "mcrwauras:rich": "aura"
+        }
+  cost: 279
+  slot: 40
+- item:
+    v: 2586
+    type: CLAY_BALL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Аура Твёрдости Брони","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"aqua"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Уменьшает входящий урон от игрока","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:vanishing_curse: 1
+      PublicBukkitValues: |-
+        {
+            "mcrwauras:damage": "aura"
+        }
+  cost: 839
+  slot: 41
+- item:
+    v: 2586
+    type: ELYTRA
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Крылья Ангела","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"dark_aqua"}]}'
+      enchants:
+        minecraft:mending: 1
+        minecraft:thorns: 1
+        minecraft:unbreaking: 5
+      attribute-modifiers:
+        minecraft:max_health:
+        - ==: org.bukkit.attribute.AttributeModifier
+          amount: 6.0
+          slot: chest
+          operation: 0
+          key: minecraft:47fa394d-8fb4-4892-96b4-c0c4ca1aff4d
+  cost: 799
+  slot: 42
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 859
+  slot: 43
+random_pool:
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 479
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 479
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 479
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 479
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 479
+- item:
+    v: 2586
+    type: PLAYER_HEAD
+    meta: null
+  cost: 479
+- item:
+    v: 2586
+    type: TRIDENT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Трезубец Нептуна","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"aqua"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Даёт рывок к цели, при успешном попадании трезубцем
+        на расстоянии","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:channeling: 1
+        minecraft:loyalty: 3
+        minecraft:mending: 1
+        minecraft:piercing: 5
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_ADDITIONAL_TOOLTIP
+      - HIDE_DYE
+      - HIDE_STORED_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "minecraft:neptun_trident": "NEPTUN_TRIDENT"
+        }
+  cost: 479
+- item:
+    v: 2586
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Топор Кратоса","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"red"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false}]}'
+      - '{"text":"","extra":[{"text":"Когда в руке","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Замедление II","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"red"}]}'
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:sharpness: 6
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      - HIDE_UNBREAKABLE
+      - HIDE_DESTROYS
+      - HIDE_PLACED_ON
+      - HIDE_ADDITIONAL_TOOLTIP
+      - HIDE_DYE
+      - HIDE_STORED_ENCHANTS
+      PublicBukkitValues: |-
+        {
+            "minecraft:kratos_axe": "KRATOS_AXE"
+        }
+  cost: 479
+- item:
+    v: 2586
+    type: NETHERITE_AXE
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Коса Жнеца","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"red"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Острота VI","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Заговор огня II","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"gray"}]}'
+      - '{"text":"","extra":[{"text":"Проклятье Утраты","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"dark_red"}]}'
+      - '{"text":"","extra":[{"text":"Легендарный предмет выкованный Богом Смерти","strikethrough":false,"obfuscated":false,"bold":false,"italic":true,"underlined":false,"color":"red"}]}'
+      custom-model-data:
+        ==: CustomModelData
+        floats:
+        - 100.0
+        flags: []
+        strings: []
+        colors: []
+      enchants:
+        minecraft:fire_aspect: 2
+        minecraft:sharpness: 6
+        minecraft:vanishing_curse: 1
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ATTRIBUTES
+      PublicBukkitValues: |-
+        {
+            "reallyworld:owner": "H0Seek",
+            "reallyworld:uuid": "c02b359d-194a-4843-8f2e-25189b13e13a"
+        }
+  cost: 599
+current_random:
+- item:
+    v: 4189
+    type: PLAYER_HEAD
+  cost: 479
+  slot: 46
+- item:
+    v: 4189
+    type: TRIDENT
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"","extra":[{"text":"Трезубец Нептуна","strikethrough":false,"obfuscated":false,"bold":true,"italic":false,"underlined":false,"color":"aqua"}]}'
+      lore:
+      - '{"text":"","extra":[{"text":"Даёт рывок к цели, при успешном попадании трезубцем
+        на расстоянии","strikethrough":false,"obfuscated":false,"bold":false,"italic":false,"underlined":false,"color":"gray"}]}'
+      enchants:
+        minecraft:channeling: 1
+        minecraft:loyalty: 3
+        minecraft:mending: 1
+        minecraft:piercing: 5
+        minecraft:unbreaking: 3
+      ItemFlags:
+      - HIDE_ENCHANTS
+      - HIDE_ADDITIONAL_TOOLTIP
+      PublicBukkitValues: |-
+        {
+            "minecraft:neptun_trident": "NEPTUN_TRIDENT"
+        }
+  cost: 479
+  slot: 49
+- item:
+    v: 4189
+    type: PLAYER_HEAD
+  cost: 479
+  slot: 52
+last_update: '2026-12-15'

@@ -1,0 +1,28 @@
+id: гроугарденхитбокс
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: f47627cd-a202-4906-8dbd-3e768cd3cb98
+world: spawn
+location:
+  x: 44.5
+  y: 63.0
+  z: 0.5
+  yaw: -89.09941
+  pitch: -5.250017
+type: player
+properties:
+  entity_sitting: 'true'
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_jacket: 'true'
+  invisible: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTY5NjE3MDU0NDExOSwKICAicHJvZmlsZUlkIiA6ICI0ODI1MmJmMjE0Yzk0Y2JjODZiMWRkNjgxNDA5NmYxNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNZWNoYW5pY2FsX2hpdmUiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGY3MzhkOGNiMTgyNjQ0MGVmN2YxZDk4OTljZWM3ZDljZGQ4NzAzMjE4ZTVjZTM5MGNlYTkzMjA4NDZkZDgzZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9;xr35X8DWNsL2qLtKSdtFXRJMfnVHDYi3Z7PdWmz/CQ62uZEZRa9EUNn0nEH4wurokHE/PUTsQtyDECRPelYXwLCVXgHFf/7SQ99VM/ncm9muhDptKIyMhccV8p49SU12tKl7iBvae9/h7/IRF7L73BrEiayxzRbYN+9zMWrioqEs5gBYOSKkMKYs8N/LZI6X7vQqjAoL/cZ7ToG1pGjVvRzJNwIgQSylssgAPKzNjtUMkzxycbzYRGBSIGxiMmn2UURKZjEzdB6F5JZpoccsqyeoSabhYNEBROxsXXKCrwP43yMH3UQH+VhsOZo+BLh6ycEy9cusP0kNh20O6ftPoGJcZUsdB2FVOiyinQ2x7D14ep5sCDRL0zREe61pgogR2w2fjJD1CW353ZPAblTNzLpNbvaYXKomv0YldmuCPPMe8H0o3kEYmhUP2M1FbE0JCP5ZY8WYWqdUvnUzrd8omB18/X4btFj19ws7OqhEWCmlVJ0GPVwtKkuG0niNv270dOiSPp25IsFyKHU2wra5TQ+f7Hro4YTMuvvfkZic5JGjAcEq1GICPAJzXPksQGOwVTTG9jePVy28XjYRG230p7m0CvmpPGPUA6gfW2F8UAgBqCxt2Ejr5uWdbsyD9qssx+STjwywSr9Rmxv4SF5ACh4z0mqFZlFwOCPOb/+k0sg=;
+  skin_left_sleeve: 'true'
+  skin_hat: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines: []
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;Z3Jvd2dhcmRlbg==;1000;RIGHT_CLICK;0

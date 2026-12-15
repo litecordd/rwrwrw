@@ -1,0 +1,503 @@
+menu_title: §fꈁꀀꈂꌰꈂꀁ§fꈃꄅ
+open_command:
+- shop_weapon
+- extract_740
+size: 54
+items:
+  arrow:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  clock:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  trident:
+    material: TRIDENT
+    slot: 13
+    display_name: '&#55FFFF&lТрезубец Нептуна'
+    lore:
+    - '&#AAAAAAГромовержец'
+    - '&#AAAAAAПронзающий V'
+    - '&#AAAAAAВерность III'
+    - '&#AAAAAAПочинка'
+    - '&#AAAAAAПрочность III'
+    - '&#AAAAAAДает рывок к цели, при успешном попадании'
+    - '&#AAAAAAтрезубцем на расстоянии'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00319 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 319'
+    - '[console] cashback %player_name% 319'
+    - '[console] mcrwitems NEPTUN_TRIDENT %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  netherite_sword:
+    material: NETHERITE_SWORD
+    slot: 20
+    display_name: '&#FFAA00Фарм Меч'
+    lore:
+    - '&#AAAAAAДобыча V'
+    - '&#AAAAAAПрочность V'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00222 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 222
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 222'
+    - '[console] cashback %player_name% 222'
+    - '[console] mcrwitems FARM_SWORD %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  fishing_rod:
+    material: FISHING_ROD
+    slot: 21
+    display_name: '&#00AAAA&lРыбачок'
+    lore:
+    - '&#AAAAAAВезение моря V'
+    - '&#AAAAAAПриманка V'
+    - '&#AAAAAAПочинка'
+    - '&#AAAAAAПрочность III'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00119 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 119'
+    - '[console] cashback %player_name% 119'
+    - '[console] mcrwitems FISHER %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  bow:
+    material: BOW
+    slot: 22
+    display_name: '&#AAAAAA&lПушечка'
+    lore:
+    - '&#AAAAAAВоспламенение'
+    - '&#AAAAAAБесконечность'
+    - '&#AAAAAAПочинка'
+    - '&#AAAAAAСила V'
+    - '&#AAAAAAОтбрасывание V'
+    - '&#AAAAAAПрочность II'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00239 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 239'
+    - '[console] cashback %player_name% 239'
+    - '[console] mcrwitems BOW_CANNON %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  netherite_axe:
+    material: NETHERITE_AXE
+    slot: 23
+    display_name: '&#FFAA00&lСекира'
+    lore:
+    - '&#AAAAAAЭффективность X'
+    - '&#AAAAAAУдача III'
+    - '&#AAAAAAПрочность III'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA0099 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 99
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 99'
+    - '[console] cashback %player_name% 99'
+    - '[console] mcrwitems SEKIRA %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  netherite_pickaxe:
+    material: NETHERITE_PICKAXE
+    slot: 24
+    display_name: '&#FFAA00Кирка Каменщика'
+    lore:
+    - '&#AAAAAAЭффективность X'
+    - '&#AAAAAAПрочность III'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00129 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 129
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 129'
+    - '[console] cashback %player_name% 129'
+    - '[console] mcrwitems MASON_PICKAXE %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  netherite_sword_1:
+    material: NETHERITE_SWORD
+    slot: 29
+    display_name: '&#55FFFF&lФростморн'
+    lore:
+    - '&#AAAAAAЗаговор огня II'
+    - '&#AAAAAAОстрота VI'
+    - '&#AAAAAAПрочность III'
+    - '&#5555FFНеразрушаемый'
+    - ''
+    - '&#AAAAAA=================================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00329 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 329
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 329'
+    - '[console] cashback %player_name% 329'
+    - '[console] mcrwitems FROSTMOURNE %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  netherite_shovel:
+    material: NETHERITE_SHOVEL
+    slot: 30
+    display_name: '&#FFAA00&lЛопата &#555555Песочника '
+    lore:
+    - '&#AAAAAAЭффективность VIII'
+    - '&#AAAAAAУдача III'
+    - '&#AAAAAAПрочность III'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA0069 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 69
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 69'
+    - '[console] cashback %player_name% 69'
+    - '[console] mcrwitems SAND_SHOVEL %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  crossbow:
+    material: CROSSBOW
+    slot: 31
+    display_name: '&#FFAA00Арбалет Домера'
+    lore:
+    - '&#AAAAAAПочинка'
+    - '&#AAAAAAТройной выстрел'
+    - '&#AAAAAAПробивание IV'
+    - '&#AAAAAAСила V'
+    - '&#AAAAAAБыстрая перезарядка III'
+    - '&#AAAAAAПрочность III'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00239 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 239
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 239'
+    - '[console] cashback %player_name% 239'
+    - '[console] mcrwitems DOMER_CROSSBOW %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  netherite_axe_1:
+    material: NETHERITE_AXE
+    slot: 32
+    display_name: '&#FF5555&lТопор Кратоса'
+    lore:
+    - '&#AAAAAAЗаговор огня II'
+    - '&#AAAAAAОстрота VI'
+    - '&#AAAAAAПрочность III'
+    - ''
+    - '&#AAAAAAКогда в руке'
+    - '&#FF5555Замедление II'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00319 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 319'
+    - '[console] cashback %player_name% 319'
+    - '[console] mcrwitems KRATOS_AXE %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  netherite_pickaxe_1:
+    material: NETHERITE_PICKAXE
+    slot: 33
+    display_name: '&#AA00AA&lВезунчик'
+    lore:
+    - '&#AAAAAAУдача V'
+    - '&#AAAAAAПочинка'
+    - '&#AAAAAAПрочность III'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00259 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 259
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 259'
+    - '[console] cashback %player_name% 259'
+    - '[console] mcrwitems LUCKY_PICKAXE %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  mace:
+    material: MACE
+    slot: 39
+    display_name: '&#FFAA00Булава'
+    lore:
+    - '&#AAAAAAПлотность V'
+    - '&#AAAAAAШустрое подкрадывание III'
+    - '&#AAAAAAПорыв ветра III'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00319 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 319
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 319'
+    - '[console] cashback %player_name% 319'
+    - '[console] mcrwitems MACE_WEAPON %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  netherite_sword_2:
+    material: NETHERITE_SWORD
+    slot: 40
+    display_name: '&#AA0000&lАлый Лотос'
+    lore:
+    - '&#AAAAAAЗаговор огня II'
+    - '&#AAAAAAДобыча III'
+    - '&#AAAAAAОстрота VI'
+    - '&#AAAAAAПрочность III'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00179 &#FFFFFFꐃ'
+    - ''
+    model_data: 105
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 179'
+    - '[console] cashback %player_name% 179'
+    - '[console] mcrwitems LOTOS %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  mace_1:
+    material: MACE
+    slot: 41
+    display_name: '&#5555FF&lГравиМол'
+    lore:
+    - '&#AAAAAAПролом IV'
+    - '&#AAAAAAЗаговор огня II'
+    - '&#AAAAAAПочинка'
+    - '&#AAAAAAПрочность III'
+    - '&#AAAAAAПорыв ветра III'
+    - ''
+    - '&#AAAAAA====================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00399 &#FFFFFFꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 399'
+    - '[console] cashback %player_name% 399'
+    - '[console] mcrwitems GRAVIMOL %player_name%'
+    - '[refresh]'
+    enchantments:
+    - UNBREAKING;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES

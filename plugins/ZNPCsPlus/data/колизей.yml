@@ -1,0 +1,27 @@
+id: колизей
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 214e951e-c240-470f-8cd1-59bb0698bc19
+world: spawn
+location:
+  x: -33.30000001192093
+  y: 69.0
+  z: -8.492910456370442
+  yaw: -75.59924
+  pitch: 18.150003
+type: player
+properties:
+  skin_jacket: 'true'
+  skin_right_leg: 'true'
+  skin_hat: 'true'
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+  skin_cape: 'true'
+hologram:
+  lines:
+  - '&6Колизей'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;L3dhcnAgY29saXNldW1faXNsYW5k;1000;ANY_CLICK;0
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;d2FycCBjb2xpc2V1bV9pc2xhbmQ=;1000;ANY_CLICK;0

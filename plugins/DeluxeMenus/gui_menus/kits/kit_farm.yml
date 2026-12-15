@@ -1,0 +1,216 @@
+menu_title: §fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r
+open_command: kitfarm
+size: 54
+items:
+  hoe:
+    slot: 0
+    material: NETHERITE_HOE
+    display_name: '&a&lМотыга Фермера'
+    enchantments:
+    - EFFICIENCY;5
+    - FORTUNE;3
+    - UNBREAKING;3
+    - MENDING;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  farm_sword:
+    slot: 1
+    material: NETHERITE_SWORD
+    display_name: '&6&lФарм Меч'
+    enchantments:
+    - LOOT_BONUS_MOBS;5
+    - DAMAGE_ALL;5
+    - UNBREAKING;3
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  shears:
+    slot: 2
+    material: SHEARS
+    display_name: '&6&lСупер Ножницы'
+    enchantments:
+    - DIG_SPEED;5
+    - UNBREAKING;3
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  farm_ball:
+    slot: 3
+    material: PLAYER_HEAD
+    display_name: '&a&lШар огородника'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  bonemeal:
+    slot: 9
+    material: BONE_MEAL
+    amount: 64
+    display_name: '&fКостная мука'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  wheat_seeds:
+    slot: 10
+    material: WHEAT_SEEDS
+    amount: 64
+    display_name: '&aСемена пшеницы'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  carrot:
+    slot: 11
+    material: CARROT
+    amount: 64
+    display_name: '&6Морковь'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  potato:
+    slot: 12
+    material: POTATO
+    amount: 64
+    display_name: '&eКартофель'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  beetroot_seeds:
+    slot: 13
+    material: BEETROOT_SEEDS
+    amount: 64
+    display_name: '&cСемена свеклы'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  melon_seeds:
+    slot: 14
+    material: MELON_SEEDS
+    amount: 64
+    display_name: '&aСемена арбуза'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  pumpkin_seeds:
+    slot: 15
+    material: PUMPKIN_SEEDS
+    amount: 64
+    display_name: '&6Семена тыквы'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  nether_wart:
+    slot: 18
+    material: NETHER_WART
+    amount: 64
+    display_name: '&4Адский нарост'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  sugar_cane:
+    slot: 19
+    material: SUGAR_CANE
+    amount: 64
+    display_name: '&aСахарный тростник'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  cactus:
+    slot: 20
+    material: CACTUS
+    amount: 64
+    display_name: '&2Кактус'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  cocoa_beans:
+    slot: 21
+    material: COCOA_BEANS
+    amount: 64
+    display_name: '&6Какао-бобы'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  bamboo:
+    slot: 22
+    material: BAMBOO
+    amount: 64
+    display_name: '&aБамбук'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  sweet_berries:
+    slot: 23
+    material: SWEET_BERRIES
+    amount: 64
+    display_name: '&cСладкие ягоды'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  kelp:
+    slot: 24
+    material: KELP
+    amount: 64
+    display_name: '&2Ламинария'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  spawner_pig:
+    slot: 27
+    material: SPAWNER
+    display_name: '&6Рассадник свиней'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  spawner_cow:
+    slot: 28
+    material: SPAWNER
+    display_name: '&6Рассадник коров'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  bee_nest:
+    slot: 29
+    material: BEE_NEST
+    amount: 4
+    display_name: '&eПчелиное гнездо'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  honey_bottle:
+    slot: 30
+    material: HONEY_BOTTLE
+    amount: 16
+    display_name: '&6Бутылочка меда'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  golden_carrot:
+    slot: 31
+    material: GOLDEN_CARROT
+    amount: 64
+    display_name: '&6Золотая морковь'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  brewing_stand:
+    slot: 32
+    material: BREWING_STAND
+    display_name: '&fЗельеварка ведьмы 3 уровня'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  furnace:
+    slot: 33
+    material: BLAST_FURNACE
+    display_name: '&fПечь Сатаны 3 уровня'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  arrow:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]'
+    - '[player] kits'
+    right_click_commands:
+    - '[close]'
+    - '[player] kits'
+  claim_button:
+    slot: 53
+    material: SLIME_BLOCK
+    display_name: '&r&l&#55ff55Получить набор&r'
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa003 дня&r'
+    - '&r&#ffffffДоступен &6FARM&r'
+    left_click_commands:
+    - '[close]'
+    - '[player] kit farm'
+    right_click_commands:
+    - '[close]'
+    - '[player] kit farm'
+    item_flags:
+    - HIDE_ATTRIBUTES

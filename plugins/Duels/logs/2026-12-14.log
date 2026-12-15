@@ -1,0 +1,158 @@
+[26-12-14 12:42:08] [INFO] [DEBUG] onEnable start -> 1797241328463
+
+[26-12-14 12:42:08] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-12-14 12:42:08] [INFO] [DEBUG] Starting load of Config at 1797241328618
+[26-12-14 12:42:08] [INFO] [DEBUG] Config has been loaded. (took 38ms)
+[26-12-14 12:42:08] [INFO] [DEBUG] Starting load of Lang at 1797241328656
+[26-12-14 12:42:08] [INFO] [DEBUG] Lang has been loaded. (took 24ms)
+[26-12-14 12:42:08] [INFO] [DEBUG] Starting load of UserManagerImpl at 1797241328680
+[26-12-14 12:42:08] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-12-14 12:42:08] [INFO] [DEBUG] Starting load of GuiListener at 1797241328681
+[26-12-14 12:42:08] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-12-14 12:42:08] [INFO] [DEBUG] Starting load of KitManagerImpl at 1797241328681
+[26-12-14 12:42:09] [INFO] KitManagerImpl: Loaded 9 kit(s).
+[26-12-14 12:42:09] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 578ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1797241329259
+[26-12-14 12:42:09] [INFO] ArenaManagerImpl: Loaded 18 arena(s).
+[26-12-14 12:42:09] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 29ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of SettingsManager at 1797241329288
+[26-12-14 12:42:09] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1797241329288
+[26-12-14 12:42:09] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 2ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1797241329290
+[26-12-14 12:42:09] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of BettingManager at 1797241329290
+[26-12-14 12:42:09] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of InventoryManager at 1797241329291
+[26-12-14 12:42:09] [INFO] [DEBUG] InventoryManager has been loaded. (took 0ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of DuelManager at 1797241329291
+[26-12-14 12:42:09] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of QueueManager at 1797241329291
+[26-12-14 12:42:09] [INFO] QueueManager: Loaded 0 queue(s).
+[26-12-14 12:42:09] [INFO] [DEBUG] QueueManager has been loaded. (took 3ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1797241329294
+[26-12-14 12:42:09] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-12-14 12:42:09] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of RequestManager at 1797241329295
+[26-12-14 12:42:09] [INFO] [DEBUG] RequestManager has been loaded. (took 0ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of Teleport at 1797241329296
+[26-12-14 12:42:09] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-12-14 12:42:09] [INFO] [DEBUG] Starting load of ExtensionManager at 1797241329296
+[26-12-14 12:42:09] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] onDisable start -> 1797265932495
+
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of ExtensionManager at 1797265932505
+[26-12-14 19:32:12] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of Teleport at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of RequestManager at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of QueueManager at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of DuelManager at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of InventoryManager at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of BettingManager at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1797265932506
+[26-12-14 19:32:12] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 1ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of SettingsManager at 1797265932507
+[26-12-14 19:32:12] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1797265932507
+[26-12-14 19:32:12] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1797265932507
+[26-12-14 19:32:12] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of GuiListener at 1797265932507
+[26-12-14 19:32:12] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1797265932508
+[26-12-14 19:32:12] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 29ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of Lang at 1797265932537
+[26-12-14 19:32:12] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Starting unload of Config at 1797265932537
+[26-12-14 19:32:12] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] unload done (took 42ms)
+[26-12-14 19:32:12] [INFO] [DEBUG] Log#clearSources done (took 0ms)
+[26-12-14 20:03:40] [INFO] [DEBUG] onEnable start -> 1797267820280
+
+[26-12-14 20:03:40] [INFO] Using Economy Provider: com.earth2me.essentials.economy.vault.VaultEconomyProvider
+[26-12-14 20:03:40] [INFO] [DEBUG] Starting load of Config at 1797267820411
+[26-12-14 20:03:40] [INFO] [DEBUG] Config has been loaded. (took 38ms)
+[26-12-14 20:03:40] [INFO] [DEBUG] Starting load of Lang at 1797267820449
+[26-12-14 20:03:40] [INFO] [DEBUG] Lang has been loaded. (took 22ms)
+[26-12-14 20:03:40] [INFO] [DEBUG] Starting load of UserManagerImpl at 1797267820471
+[26-12-14 20:03:40] [INFO] [DEBUG] UserManagerImpl has been loaded. (took 1ms)
+[26-12-14 20:03:40] [INFO] [DEBUG] Starting load of GuiListener at 1797267820472
+[26-12-14 20:03:40] [INFO] [DEBUG] GuiListener has been loaded. (took 0ms)
+[26-12-14 20:03:40] [INFO] [DEBUG] Starting load of KitManagerImpl at 1797267820472
+[26-12-14 20:03:41] [INFO] KitManagerImpl: Loaded 9 kit(s).
+[26-12-14 20:03:41] [INFO] [DEBUG] KitManagerImpl has been loaded. (took 658ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of ArenaManagerImpl at 1797267821130
+[26-12-14 20:03:41] [INFO] ArenaManagerImpl: Loaded 18 arena(s).
+[26-12-14 20:03:41] [INFO] [DEBUG] ArenaManagerImpl has been loaded. (took 30ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of SettingsManager at 1797267821160
+[26-12-14 20:03:41] [INFO] [DEBUG] SettingsManager has been loaded. (took 0ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of PlayerInfoManager at 1797267821160
+[26-12-14 20:03:41] [INFO] [DEBUG] PlayerInfoManager has been loaded. (took 2ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of SpectateManagerImpl at 1797267821162
+[26-12-14 20:03:41] [INFO] [DEBUG] SpectateManagerImpl has been loaded. (took 0ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of BettingManager at 1797267821162
+[26-12-14 20:03:41] [INFO] [DEBUG] BettingManager has been loaded. (took 0ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of InventoryManager at 1797267821162
+[26-12-14 20:03:41] [INFO] [DEBUG] InventoryManager has been loaded. (took 1ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of DuelManager at 1797267821163
+[26-12-14 20:03:41] [INFO] [DEBUG] DuelManager has been loaded. (took 0ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of QueueManager at 1797267821163
+[26-12-14 20:03:41] [INFO] QueueManager: Loaded 0 queue(s).
+[26-12-14 20:03:41] [INFO] [DEBUG] QueueManager has been loaded. (took 2ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of QueueSignManagerImpl at 1797267821165
+[26-12-14 20:03:41] [INFO] QueueSignManagerImpl: Loaded 0 queue sign(s).
+[26-12-14 20:03:41] [INFO] [DEBUG] QueueSignManagerImpl has been loaded. (took 1ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of RequestManager at 1797267821166
+[26-12-14 20:03:41] [INFO] [DEBUG] RequestManager has been loaded. (took 1ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of Teleport at 1797267821167
+[26-12-14 20:03:41] [INFO] [DEBUG] Teleport has been loaded. (took 0ms)
+[26-12-14 20:03:41] [INFO] [DEBUG] Starting load of ExtensionManager at 1797267821167
+[26-12-14 20:03:41] [INFO] [DEBUG] ExtensionManager has been loaded. (took 1ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] onDisable start -> 1797273450633
+
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of ExtensionManager at 1797273450651
+[26-12-14 21:37:30] [INFO] [DEBUG] ExtensionManager has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of Teleport at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] Teleport has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of RequestManager at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] RequestManager has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of QueueSignManagerImpl at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] QueueSignManagerImpl has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of QueueManager at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] QueueManager has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of DuelManager at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] DuelManager has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of InventoryManager at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] InventoryManager has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of BettingManager at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] BettingManager has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of SpectateManagerImpl at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] SpectateManagerImpl has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of PlayerInfoManager at 1797273450652
+[26-12-14 21:37:30] [INFO] [DEBUG] PlayerInfoManager has been unloaded. (took 1ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of SettingsManager at 1797273450653
+[26-12-14 21:37:30] [INFO] [DEBUG] SettingsManager has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of ArenaManagerImpl at 1797273450653
+[26-12-14 21:37:30] [INFO] [DEBUG] ArenaManagerImpl has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of KitManagerImpl at 1797273450653
+[26-12-14 21:37:30] [INFO] [DEBUG] KitManagerImpl has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of GuiListener at 1797273450653
+[26-12-14 21:37:30] [INFO] [DEBUG] GuiListener has been unloaded. (took 1ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of UserManagerImpl at 1797273450654
+[26-12-14 21:37:30] [INFO] [DEBUG] UserManagerImpl has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of Lang at 1797273450654
+[26-12-14 21:37:30] [INFO] [DEBUG] Lang has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Starting unload of Config at 1797273450654
+[26-12-14 21:37:30] [INFO] [DEBUG] Config has been unloaded. (took 0ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] unload done (took 21ms)
+[26-12-14 21:37:30] [INFO] [DEBUG] Log#clearSources done (took 0ms)

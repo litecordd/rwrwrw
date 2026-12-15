@@ -1,0 +1,6 @@
+# Список недоступных команд при заполненном инвентаре
+commands:
+  - "//wand"
+  - "/fastasyncworldedit:/wand"
+
+message: "&8(&4&lFAWE&8) &7An error occurred while executing the command. Please contact the administrator if you see this message. Error Code: WNDGVERR"

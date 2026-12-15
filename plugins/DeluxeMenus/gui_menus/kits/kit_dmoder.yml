@@ -1,0 +1,132 @@
+menu_title: §fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r
+open_command: kitdmoder
+size: 54
+items:
+  '2':
+    slot: 2
+    material: netherite_helmet
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '3':
+    slot: 3
+    material: netherite_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '4':
+    slot: 4
+    material: netherite_leggings
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '5':
+    slot: 5
+    material: netherite_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '9':
+    slot: 9
+    material: netherite_sword
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '10':
+    slot: 10
+    material: bow
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '11':
+    slot: 11
+    material: netherite_pickaxe
+    display_name: '&6Кирка Каменщика'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '12':
+    slot: 12
+    material: netherite_axe
+    display_name: '&d&lПА&5&lСХ&9&lАЛ&3&lЬН&b&lЫЙ ТОПОР'
+    model_data: 10001
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '13':
+    slot: 13
+    material: netherite_shovel
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ATTRIBUTES
+    - HIDE_ENCHANTS
+  '14':
+    slot: 14
+    material: totem_of_undying
+    item_flags:
+    - HIDE_ATTRIBUTES
+  '15':
+    slot: 15
+    material: ender_pearl
+    amount: 16
+    item_flags:
+    - HIDE_ATTRIBUTES
+  '16':
+    slot: 16
+    material: enchanted_golden_apple
+    amount: 5
+    item_flags:
+    - HIDE_ATTRIBUTES
+  '17':
+    slot: 17
+    material: end_crystal
+    amount: 32
+    item_flags:
+    - HIDE_ATTRIBUTES
+  arrow:
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]'
+    - '[player] kits'
+    right_click_commands:
+    - '[close]'
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa002 дня&r'
+    - '&r&#ffffffДоступен &9&lD.MODER&r'
+    left_click_commands:
+    - '[close]'
+    - '[player] kit dmoder'
+    right_click_commands:
+    - '[close]'
+    - '[player] kit dmoder'
+    item_flags:
+    - HIDE_ATTRIBUTES

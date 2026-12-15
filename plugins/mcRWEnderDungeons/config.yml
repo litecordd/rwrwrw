@@ -1,0 +1,10 @@
+settings:
+  world: "world_the_end"
+  max-dungeons: 25
+  lifetime-days: 7
+  min-distance: 200
+  max-distance: 10000
+  check-interval-minutes: 10
+  # Сколько предметов (стаков) из сохраненного лута будет появляться в сундуке
+  chest-min-items: 3
+  chest-max-items: 8

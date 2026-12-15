@@ -1,0 +1,257 @@
+menu_title: '<font:Font[id=minecraft:default]>&#FFFFFFꈁꀀꈂꌶꈂꀁ</font><font:Font[id=minecraft:default]>&#000000ꈃꄈ</font>'
+open_command: extract_367
+size: 54
+items:
+  'structure_void':
+    material: structure_void
+    slot: 20
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№1</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х500 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 15м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_1':
+    material: structure_void
+    slot: 21
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№2</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х1000 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 45м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_2':
+    material: structure_void
+    slot: 22
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№3</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х1500 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 75м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_3':
+    material: structure_void
+    slot: 23
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№4</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х1500 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х2 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х2 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 120м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_4':
+    material: structure_void
+    slot: 24
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№5</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х1500 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х2 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х2 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 180м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_5':
+    material: structure_void
+    slot: 29
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№6</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х1500 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х3 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х3 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКит </font><font:Font[id=minecraft:default]>&#FFFFFFꕄ </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 300м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_6':
+    material: structure_void
+    slot: 30
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№7</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х2000 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х3 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х4 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 420м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_7':
+    material: structure_void
+    slot: 31
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№8</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х2000 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х4 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х4 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКит ꕡ </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 520м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_8':
+    material: structure_void
+    slot: 32
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№9</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х2000 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х4 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х5 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКит ꕡ </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 720м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+  'structure_void_9':
+    material: structure_void
+    slot: 33
+    display_name: '<font:Font[id=minecraft:default]>&#AAAAAA» </font><font:Font[id=minecraft:default]>&#FFFF55Уровень </font><font:Font[id=minecraft:default]>&#FFFF55&n№10</font>'
+    lore:
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437➥ Нажмите</font><font:Font[id=minecraft:default]>&#FFFFFF, чтобы получить</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПризы за выполнение:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFРиллики </font><font:Font[id=minecraft:default]>&#55FF55х6000 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с СУПЕР донатом </font><font:Font[id=minecraft:default]>&#55FF55х5 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКейс с рилликами </font><font:Font[id=minecraft:default]>&#55FF55х7 шт.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFКит </font><font:Font[id=minecraft:default]>&#FFFFFFꔐ </font><font:Font[id=minecraft:default]>&#55FF55х1 шт.</font>'
+      - ''
+      - '<font:Font[id=minecraft:default]>&#FFFFFFПодробная информация:</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFМожно получить </font><font:Font[id=minecraft:default]>&#FF5555отыграв 1440м.</font>'
+      - '<font:Font[id=minecraft:default]> </font><font:Font[id=minecraft:default]>&#EEC437● </font><font:Font[id=minecraft:default]>&#FFFFFFОткрыть кейсы </font><font:Font[id=minecraft:default]>&#FFFF55/warp case</font>'
+    model_data: 101050
+    hide_enchantments: true
+    hide_attributes: true
+
+levels_settings:
+  'structure_void':
+    minutes: 15
+    commands:
+      - 'p give %player% 500'
+      - 'cases give %player% riliks 1'
+  'structure_void_1':
+    minutes: 45
+    commands:
+      - 'p give %player% 1000'
+      - 'cases give %player% sdonate 1'
+      - 'cases give %player% riliks 1'
+  'structure_void_2':
+    minutes: 75
+    commands:
+      - 'p give %player% 1500'
+      - 'cases give %player% sdonate 1'
+      - 'cases give %player% riliks 1'
+  'structure_void_3':
+    minutes: 120
+    commands:
+      - 'p give %player% 1500'
+      - 'cases give %player% sdonate 2'
+      - 'cases give %player% riliks 2'
+  'structure_void_4':
+    minutes: 180
+    commands:
+      - 'p give %player% 1500'
+      - 'cases give %player% sdonate 2'
+      - 'cases give %player% riliks 2'
+  'structure_void_5':
+    minutes: 300
+    commands:
+      - 'p give %player% 1500'
+      - 'cases give %player% sdonate 3'
+      - 'cases give %player% riliks 3'
+      - 'kit dracula %player%'
+  'structure_void_6':
+    minutes: 420
+    commands:
+      - 'p give %player% 2000'
+      - 'cases give %player% sdonate 3'
+      - 'cases give %player% riliks 4'
+  'structure_void_7':
+    minutes: 520
+    commands:
+      - 'p give %player% 2000'
+      - 'cases give %player% sdonate 4'
+      - 'cases give %player% riliks 4'
+      - 'kit dstmoder %player%'
+  'structure_void_8':
+    minutes: 720
+    commands:
+      - 'p give %player% 2000'
+      - 'cases give %player% sdonate 4'
+      - 'cases give %player% riliks 5'
+      - 'kit dstmoder %player%'
+  'structure_void_9':
+    minutes: 1440
+    commands:
+      - 'p give %player% 6000'
+      - 'cases give %player% sdonate 5'
+      - 'cases give %player% riliks 7'
+      - 'kit dadmin %player%'
+
+messages:
+  claimed: "&cВы уже забрали эту награду!"
+  not_enough_time: "&cВы еще не отыграли нужное количество времени!"
+  success: "&aВы успешно забрали награду!"

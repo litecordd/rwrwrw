@@ -1,0 +1,220 @@
+######################
+##CODED#BY#HOKOKRTET##
+######################
+# ЕСЛИ НУЖНА МОДЕЛ ДАТА, ТО ПИШИТЕ model: 1001 ПРИМЕР!!!!
+
+Menu-auction:
+  size: 54
+  name: '&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ'
+
+your-items: # Открывает меню Menu-My
+  slot: 49
+  material: STRUCTURE_VOID
+  model: 10004
+  name: '&6&lВаши Товары'
+  lore:
+    - ' &7Истекшие товары: &6<expiredtovar>' # Плейсхолдер истекшие товары
+    - ' &7Товары на продаже: &6<tovarnaprodaze>&7/&6<maxtovarovnaprodze>' # Плейсхолдеры: сколько на продаже / сколько доступно
+    - '&f'
+    - '&6Нажмите, чтобы просмотреть свои товары'
+
+reload-auctions: # Перезагружает страницу аукциона
+  slot: 4
+  material: STRUCTURE_VOID
+  model: 10005
+  name: '&6&lОбновить Аукцион'
+  lore:
+    - '&7Нажмите, чтобы &6обновить'
+    - '&7список товаров'
+
+category-items: # При нажатии открывается Menu-Category
+  slot: 5
+  material: STRUCTURE_VOID
+  model: 10007
+  name: '&6&lВыбрать категорию'
+  lore:
+    - '&7Нажмите, чтобы выбрать категорию'
+
+sorting-items: # При нажатии выбирается сортировка
+  slot: 3
+  material: STRUCTURE_VOID
+  model: 10006
+  name: '&6&lСортировка'
+  lore:
+    - '&7Нажмите, чтобы изменить сортировку'
+    - '&7Сейчас выбрана: &6&l<sortingselect>'
+    - '<sorting-new>'
+    - '<sorting-old>'
+    - '<sorting-cheap>'
+    - '<sorting-expensive>'
+
+next:
+  slot: 53
+  material: STRUCTURE_VOID
+  model: 10003
+  name: '&6&lСледующая страница'
+  lore:
+    - '&7Нажмите, чтобы перейти на'
+    - '&7&6следующую &7страницу'
+
+back:
+  slot: 45
+  material:  STRUCTURE_VOID
+  model: 10002
+  name: '&6&lПредыдущая страница'
+  lore:
+    - '&7Нажмите, чтобы перейти на'
+    - '&7&6предыдущую &7страницу'
+
+auction-items-view:
+  name: '<name-predmet>' # Плейсхолдер названия предмета
+  material: STRUCTURE_VOID
+  lore:
+    - '&f'
+    - ' &7Продавец: &6<seller> &7(<online-offline>&7)' # Плейсхолдер &cОффлайн или &aОнлайн
+    - ' &7Цена: &6<vault-item>' # Плейсхолдер цены
+    - ' &7Истекает через: &6<expired-time>' # Плейсхолдер времени истечения
+    - '&f'
+    - ' &6Нажмите, чтобы купить'
+
+Menu-My: # Тут будут истекшие предметы и предметы на аукционе
+  size: 54
+  name: '&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ'
+
+Glavnaya:
+  name: '&6&lГлавная' # Возвращает в основное GUI
+  material: STRUCTURE_VOID
+  slot: 49
+  model: 1
+  lore:
+    - '&f'
+
+Menu-Confirm: # Меню подтверждения покупки
+  size: 54
+  name: '&fꈁꀀꈂꌵꈂꀁꈃ&0ꄙ'
+
+Confirm:
+  name: '&6&lКупить'
+  material: LIME_STAINED_GLASS_PANE
+  slots:
+    - 19
+    - 20
+    - 28
+    - 29
+
+Cancel:
+  name: '&c&lОтмена'
+  material: RED_STAINED_GLASS_PANE
+  slots:
+    - 24
+    - 25
+    - 33
+    - 34
+
+Menu-Category:
+  size: 54
+  name: '&fꈁꀀꈂꌴꈂꀁꈃ&0ꄙ'
+
+vse-predmeti:
+  name: '&6&lВсе Предметы'
+  material: BARRIER # Исправлено на верхний регистр
+  slot: 10
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+instrymenti:
+  name: '&6&lИнструменты'
+  material: DIAMOND_PICKAXE # Верхний регистр
+  slot: 19
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+enchant:
+  name: '&6&lЗачарования'
+  material: ENCHANTED_BOOK # Верхний регистр
+  slot: 28
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+bronya:
+  name: '&6&lБроня'
+  material: TOTEM_OF_UNDYING # Верхний регистр
+  slot: 13
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+shari:
+  name: '&6&lШары&r&8/&6&lГоловы'
+  material: PLAYER_HEAD # Верхний регистр
+  slot: 22
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+eda:
+  name: '&6&lЕда'
+  material: APPLE # Верхний регистр
+  slot: 31
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+oryzka:
+  name: '&6&lОружие'
+  material: BOW # Верхний регистр
+  slot: 16
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+spawnera:
+  name: '&6&lСпавнеры'
+  material: SPAWNER # Верхний регистр
+  slot: 25
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+potion:
+  name: '&6&lЗелья'
+  material: POTION # Верхний регистр
+  slot: 34
+  lore:
+    - '&7Нажмите, чтобы выбрать'
+
+expired-time: 82 # В часах
+max-sell-cost: 1000000000000000000
+min-sell-cost: 1
+
+default-slots: 999
+hero-slots: 5
+titan-slots: 7
+avenger-slots: 9
+overlord-slots: 14
+magister-slots: 22
+imperator-slots: 36
+god-slots: 999
+dragon-slots: 999
+rabbit-slots: 999
+cobra-slots: 999
+santa-slots: 999
+pegas-slots: 999
+grok-slots: 999
+
+items-slots-in-auction: # Предметы на одной странице от 10 до 43
+  - 10
+  - 43
+
+message:
+  reload: '&6Аукцион &7» &aКонфиг перезагружен'
+  Players-Only: '&6Аукцион &7» &cИспользовать с консоли нельзя'
+  Need-More-Money: '&6Аукцион &7» &cНедостаточно средств для совершения этой покупки'
+  Inventory-Full: '&6Аукцион &7» &cУ вас полный инвентарь'
+  No-Permission: '&6Аукцион &7» &cНет прав'
+  Doesnt-Have-Item-In-Hand: '&6Аукцион &7» &cВозьмите предмет в руку, который хотите продать'
+  Error-Selling-Items: '&6Аукцион &7» &cЦена указана некорректно'
+  Sell-Item: '&6Аукцион &7» &aВы успешно выставили предмет на продажу'
+  Your-Item-No-Sell: '&6Аукцион &7» &cВы не можете купить свой же товар'
+  Limit-Items: '&6Аукцион &7» &cВы достигли лимита на продажу предметов'
+  You-Sell: '&6Аукцион &7» &6<player-buyer> &fкупил у вас &6<Item-sell> &fза &6<vault-buy>$'
+  Ah-Usage:
+    - '&6Аукцион &7» &6&lАукцион'
+    - '&6Аукцион &7» &6/ah &7- открыть товары'
+    - '&6Аукцион &7» &6/ah search [Предмет] &7- поиск по аукциону'
+    - '&6Аукцион &7» &6/ah my &7- просмотреть свои товары'

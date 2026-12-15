@@ -1,0 +1,628 @@
+{
+  "format": "mcdev-plugin-manifest-v1",
+  "plugins": [
+    {
+      "main": "fr.xephi.authme.AuthMe",
+      "name": "AuthMe",
+      "path": "plugins/AuthMe-6.0.1-Spigot-Legacy.jar",
+      "sha256": "e0f4560420371db95eacdc960d78dd6cc8c5ff62e2f5ad37c61d92187180ae9b",
+      "version": "6.0.1-b2770"
+    },
+    {
+      "main": "\"eu.decentsoftware.holograms.plugin.DecentHologramsPlugin\"",
+      "name": "\"DecentHolograms\"",
+      "path": "plugins/DecentHolograms-2.10.1.jar",
+      "sha256": "e247b7362c277dad0596cb48b5d1570b1002fba014a5afd8458d978963a253b4",
+      "version": "2.10.1"
+    },
+    {
+      "main": "com.extendedclip.deluxemenus.DeluxeMenus",
+      "name": "DeluxeMenus",
+      "path": "plugins/DeluxeMenus-1.14.1-Release.jar",
+      "sha256": "ec10a1317152aa57d76eec8cb3e1e7dc7f52e45c7a5d742c0baa1e394496ec20",
+      "version": "1.14.1-Release"
+    },
+    {
+      "main": "me.realized.duels.DuelsPlugin",
+      "name": "Duels",
+      "path": "plugins/Duels-3.6.4.jar",
+      "sha256": "dd1eb6dfdbdd8979563588375521848b57dd6c85e068b4519a9b4a36d3eabe73",
+      "version": "3.6.4"
+    },
+    {
+      "main": "com.earth2me.essentials.Essentials",
+      "name": "Essentials",
+      "path": "plugins/EssentialsX-2.22.0.jar",
+      "sha256": "90238f45e574fea332f52f84df9089a0a3a1ca004a71659087ab9199e41dbdf6",
+      "version": "2.22.0"
+    },
+    {
+      "main": "com.earth2me.essentials.spawn.EssentialsSpawn",
+      "name": "EssentialsSpawn",
+      "path": "plugins/EssentialsXSpawn-2.22.0.jar",
+      "sha256": "dd5377c4c921b9b67814209f4f6646ffbb959729003e721ec5e63c47c7c010b8",
+      "version": "2.22.0"
+    },
+    {
+      "main": "com.sk89q.worldedit.bukkit.WorldEditPlugin",
+      "name": "FastAsyncWorldEdit",
+      "path": "plugins/FastAsyncWorldEdit-Bukkit-2.15.4.jar",
+      "sha256": "36a925a1d92ddeb9a725218476628184a829bc1aec3690c6e94ab4f10c85ecf4",
+      "version": "\"2.15.4+d8666b3\""
+    },
+    {
+      "main": "dev._2lstudios.hamsterapi.HamsterAPI",
+      "name": "HamsterAPI",
+      "path": "plugins/HamsterAPI.jar",
+      "sha256": "b42f89149d792bc8690e167500a6111b8601328d57732e9c1436bc0e58c63bee",
+      "version": "0.3.5"
+    },
+    {
+      "main": "com.mrmag518.HideStream.Main",
+      "name": "HideStream",
+      "path": "plugins/HideStream.jar",
+      "sha256": "ff591abcaf16c1fdd67db51ad139af79df38b83aff813731a179a12f8800c3c5",
+      "version": "'3.10'"
+    },
+    {
+      "main": "com.loohp.imageframe.ImageFrame",
+      "name": "ImageFrame",
+      "path": "plugins/ImageFrame-2026.1.4.0.jar",
+      "sha256": "91ad140fea6975c416d597cf94b27ab87954228e96ffb1bb7d9ee791fb9ccd69",
+      "version": "'2026.1.4.0'"
+    },
+    {
+      "main": "it.ytnoos.lpx.Hr",
+      "name": "LPX",
+      "path": "plugins/LPX v3.8.1.jar",
+      "sha256": "323baff6e6af09333123944a9664f229c467faa31bd177e72d7f5d38a261288e",
+      "version": "3.8.1"
+    },
+    {
+      "main": "litebans.BukkitPlugin",
+      "name": "LiteBans",
+      "path": "plugins/LiteBans 2.18.8.jar",
+      "sha256": "234d8b9938f66d90c894460f01478a16da0f3856551b8a2913b60c9e9673fd0b",
+      "version": "2.18.8"
+    },
+    {
+      "main": "me.lucko.luckperms.bukkit.loader.BukkitLoaderPlugin",
+      "name": "LuckPerms",
+      "path": "plugins/LuckPerms-Bukkit-5.5.71.jar",
+      "sha256": "49cecb66fa1fd22a133039a490e9c1e5095a238e7cd66eb9d2a16fe6c897550d",
+      "version": "5.5.71"
+    },
+    {
+      "main": "wtf.n1zamu.NClans",
+      "name": "NClans",
+      "path": "plugins/NClans.jar",
+      "sha256": "55f7c71f84efd4c4c207ca5d85d10a9fd436bf2c3dfa5a4eccf8cb1834858d34",
+      "version": "'1.0'"
+    },
+    {
+      "main": "\"me.clip.placeholderapi.PlaceholderAPIPlugin\"",
+      "name": "PlaceholderAPI",
+      "path": "plugins/PlaceholderAPI-2.12.3.jar",
+      "sha256": "fde03259f5af6938f3c33eeb4d814000a1adabf1d2304ce14970be81f609a437",
+      "version": "2.12.3"
+    },
+    {
+      "main": "org.black_ixx.playerpoints.PlayerPoints",
+      "name": "PlayerPoints",
+      "path": "plugins/PlayerPoints-3.3.3.jar",
+      "sha256": "bda8bf55bb332933f3b5275b9fd70913b7b51374df81f2c671e13774ebc4cb57",
+      "version": "'3.3.3'"
+    },
+    {
+      "main": "com.comphenix.protocol.ProtocolLib",
+      "name": "ProtocolLib",
+      "path": "plugins/ProtocolLib-5.4.0.jar",
+      "sha256": "ee2e7ab9b5386f2d103081c4d108e61b1035df2ca692b53d6e2409fb1f5caccf",
+      "version": "5.4.0"
+    },
+    {
+      "main": "net.skinsrestorer.bukkit.SRBukkitBootstrap",
+      "name": "SkinsRestorer",
+      "path": "plugins/SkinsRestorer-15.12.6.jar",
+      "sha256": "a85b4a370f988741c9a38f4d0498262edacbf3220314790ac1c127461996359c",
+      "version": "15.12.6"
+    },
+    {
+      "main": "me.neznamy.tab.platforms.bukkit.BukkitTAB",
+      "name": "TAB",
+      "path": "plugins/TAB.v6.2.0.-.Paper.1.20.5.-.1.21.4.jar",
+      "sha256": "e03964e58182314c1a4ab65692cc5c7166b23ff623bce74696463e6164720153",
+      "version": "6.2.0"
+    },
+    {
+      "main": "de.codingair.tradesystem.spigot.TradeSystem",
+      "name": "TradeSystem",
+      "path": "plugins/TradeSystem_v2.6.3.jar",
+      "sha256": "7116f4660a35079c0986340abcf5000fab847b9d065539198c4fb7214213fef2",
+      "version": "\"2.6.3\""
+    },
+    {
+      "main": "net.milkbowl.vault.Vault",
+      "name": "Vault",
+      "path": "plugins/Vault.jar",
+      "sha256": "a6b5ed97f43a5cf5bbaf00a7c8cd23c5afc9bd003f849875af8b36e6cf77d01d",
+      "version": "1.7.3-b131"
+    },
+    {
+      "main": "com.viaversion.viabackwards.BukkitPlugin",
+      "name": "ViaBackwards",
+      "path": "plugins/ViaBackwards-5.12.0.jar",
+      "sha256": "194e9250224632274d7b3c17e411e031a9223c1863c6f5138d53c721f07ab78d",
+      "version": "5.12.0"
+    },
+    {
+      "main": "com.viaversion.viaversion.ViaVersionPlugin",
+      "name": "ViaVersion",
+      "path": "plugins/ViaVersion-5.12.0.jar",
+      "sha256": "72c40a6a702d67f226fc9a0d8ad82aba1483fdabe2e6159bcdddb2dc070750b0",
+      "version": "\"5.12.0\""
+    },
+    {
+      "main": "com.hokokrtet.voicechatmute.VoiceChatMute",
+      "name": "VoiceChatMute",
+      "path": "plugins/VoiceChatMute.jar",
+      "sha256": "ff4cfc8de70957bd6c796a59dbd0b493f528f5159476a9e8e5a6f9ee0db7a6e8",
+      "version": "'1.0.0'"
+    },
+    {
+      "main": "com.hokokrtet.wgextenderfork.WGExtender",
+      "name": "WGExtender",
+      "path": "plugins/WGExtender-fork.jar",
+      "sha256": "b00fd91dd694b92a905c7133a60c8d9c79e8833631129d7658b0e2d7c980c68c",
+      "version": "'1'"
+    },
+    {
+      "main": "com.sk89q.worldguard.bukkit.WorldGuardPlugin",
+      "name": "WorldGuard",
+      "path": "plugins/WorldGuard-7.0.13.jar",
+      "sha256": "73b43a46aefc76514b90994532ea18bfd6d92e7bc5dcabbef9049a71778b21b5",
+      "version": "\"7.0.13+82fdc65\""
+    },
+    {
+      "main": "lol.pyr.znpcsplus.ZNpcsPlusBootstrap",
+      "name": "ZNPCsPlus",
+      "path": "plugins/ZNPCsPlus-2.0.0.jar",
+      "sha256": "c135420790ebd185870af20d7c26855427415638745aa9f6df335299cf486714",
+      "version": "2.0.0"
+    },
+    {
+      "main": "kolbasa6839745210",
+      "name": "mcKits",
+      "path": "plugins/mcKits-1.1.0.jar",
+      "sha256": "af1cdd1c6b6a7ca03c18ff71c6286b6d8f92550d66c2d17ca1007f3a02885b87",
+      "version": "1.1.0"
+    },
+    {
+      "main": "kolbasa9825317640",
+      "name": "mcRWAir",
+      "path": "plugins/mcRWAir-1.0.0.jar",
+      "sha256": "66b7351b4a27875f2f6f0bdef3817252c26973c810d7971c22814607dfe35c82",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa6198570324",
+      "name": "mcRWAuction",
+      "path": "plugins/mcRWAuction-1.0.0.jar",
+      "sha256": "bb20f0da91ce159cbe7d26d8c43cc9dee472e83790f113353128718d7bd78d81",
+      "version": "'2.0'"
+    },
+    {
+      "main": "kolbasa1465739820",
+      "name": "mcRWAuras",
+      "path": "plugins/mcRWAuras-1.0.0.jar",
+      "sha256": "8052843c6eacf0bc6de85da028439c10775f47cc1bf80c40ad1be1d8a907e2f3",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa4958072316",
+      "name": "mcRWBans",
+      "path": "plugins/mcRWBans-1.0.0.jar",
+      "sha256": "ffdc8bec0ad0351bbc2b41c037353f462e458b6f704cabc71e13912e69d1aa4d",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa3694712850",
+      "name": "mcRWBattlePass",
+      "path": "plugins/mcRWBattlePass-1.0.0.jar",
+      "sha256": "544fb93d18517c02d36ce32072e7c919cf8412d346185897758851c347da70ba",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa3062819547",
+      "name": "mcRWBossFight",
+      "path": "plugins/mcRWBossFight-1.0.0.jar",
+      "sha256": "5630eeacded2e55383eb9cc8f151b03ac0a1b1122af2763cbed267da959de326",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa4503167289",
+      "name": "mcRWCase",
+      "path": "plugins/mcRWCase-1.0.0.jar",
+      "sha256": "ef5c0ad9dcd54f637c6931f13da15e4074c0e74169f71ed052dbfc5e965d03fe",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa2681407395",
+      "name": "mcRWCasino",
+      "path": "plugins/mcRWCasino-1.0.0.jar",
+      "sha256": "4d35f81603a74a56b08c0cbe02d6229e26e0fa97ba9d8f20b464616ac826359f",
+      "version": "'1.0'"
+    },
+    {
+      "main": "kolbasa9137062548",
+      "name": "mcRWChamomile",
+      "path": "plugins/mcRWChamomile-1.0.0.jar",
+      "sha256": "fbfeb66b0318f10ef3e9f5ec2aa9b8afae94f0ea50d5705d7bb21caa810e73a1",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa9271638450",
+      "name": "mcRWChat",
+      "path": "plugins/mcRWChat-1.0.0.jar",
+      "sha256": "614dcf82544cf32dbf6173d0467fdcf888fca50a04cf8341ee878e9b85d070e1",
+      "version": "1.0"
+    },
+    {
+      "main": "kolbasa2097658314",
+      "name": "mcRWCheck",
+      "path": "plugins/mcRWCheck-1.0.0.jar",
+      "sha256": "fa80c1908969dd23176531012b48413fd9302197ed0bd216144e6a42d5fc8512",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa5136289704",
+      "name": "mcRWClock",
+      "path": "plugins/mcRWClock-1.0.0.jar",
+      "sha256": "6b83ccbdc227315a213b4efef42afdbd4bae732be0937bceb7685c0e0c7f03d2",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa2513978064",
+      "name": "mcRWCodes",
+      "path": "plugins/mcRWCodes-1.0.0.jar",
+      "sha256": "a3f2e5a8489082697b6459b5cfd9f879230a123d7d2a13660321edc0cec4a50a",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa6157349802",
+      "name": "mcRWContracts",
+      "path": "plugins/mcRWContracts-1.0.0.jar",
+      "sha256": "8c454e0032ba85d90e989dcb5b6ddc9ec9c4a0738756b9e5a11aac19774af5aa",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa2560194783",
+      "name": "mcRWCooldowns",
+      "path": "plugins/mcRWCooldowns-1.0.0.jar",
+      "sha256": "7c27dce6cbb788016a8c984145bda1583475286740ecde5f10a427d296e25423",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa8295043617",
+      "name": "mcRWCore",
+      "path": "plugins/mcRWCore-1.0.0.jar",
+      "sha256": "a092dc3990f772e447b85b1a802954ee9420e5e594c04a0be798929cf2df5a22",
+      "version": "latest"
+    },
+    {
+      "main": "kolbasa0289346571",
+      "name": "mcRWCrafts",
+      "path": "plugins/mcRWCrafts-1.0.0.jar",
+      "sha256": "a738dae01c3dd1887ebc729b4e24fd1e6851c8fccc2192dc54843a51c36a1331",
+      "version": "'1.0'"
+    },
+    {
+      "main": "kolbasa4875061932",
+      "name": "mcRWDealer",
+      "path": "plugins/mcRWDealer-1.0.0.jar",
+      "sha256": "264317eb018110b0bf91e9ffa445479fcec21f6fa6f7e2ca61049405a33e9668",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa7958140326",
+      "name": "mcRWElo",
+      "path": "plugins/mcRWElo-1.0.0.jar",
+      "sha256": "2987f47e0e864abff0b263ad3042dbd9f2431aebc7f3e7da9f4d3b6e5d39a6cf",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa0547816329",
+      "name": "mcRWEnchants",
+      "path": "plugins/mcRWEnchants-1.0.0.jar",
+      "sha256": "2f2a6e7abb2ba1361bc422c678701cc7feacb775efc0370851490391b0f1a92b",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa6578243190",
+      "name": "mcRWEnderChest",
+      "path": "plugins/mcRWEnderChest-1.0.0.jar",
+      "sha256": "cefdc0e65db488e9d50202208719aad893b0933d07a37a12929b5b21d6eabd28",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa2837609145",
+      "name": "mcRWEnderDungeons",
+      "path": "plugins/mcRWEnderDungeons-1.0.0.jar",
+      "sha256": "68d6e981df4015b47f522aef5db2cbfff81d7a660baef2dfacbe8d020c96b7d0",
+      "version": "${project.version}"
+    },
+    {
+      "main": "kolbasa3826974150",
+      "name": "mcRWEvents",
+      "path": "plugins/mcRWEvents-1.0.0.jar",
+      "sha256": "43232b4ba07b7bbe6919d3335ee9e0f0e93bf5b41686ccc88fa2bb9e4ada8719",
+      "version": "1.0-SNAPSHOT"
+    },
+    {
+      "main": "kolbasa6021957348",
+      "name": "mcRWFree",
+      "path": "plugins/mcRWFree-1.0.0.jar",
+      "sha256": "c4d59c97c00536ca75be20d49165b1296cd74d68ebbcaffdc55b4caf16132437",
+      "version": "1.0"
+    },
+    {
+      "main": "kolbasa8294130756",
+      "name": "mcRWFurnace",
+      "path": "plugins/mcRWFurnace-1.0.0.jar",
+      "sha256": "4b4102b46b99148ed6050376ab07eaaceeadd53804e00720f6f89ba05c15d49e",
+      "version": "'1'"
+    },
+    {
+      "main": "su.mcdev.grant.McRWGrant",
+      "name": "mcRWGrant",
+      "path": "plugins/mcRWGrant-1.0.0.jar",
+      "sha256": "9d4110fec2abd081f939f4737f9855b97f001a86c9ee1efa45b5eae6da0ceeec",
+      "version": "1.1.0-mcdev"
+    },
+    {
+      "main": "kolbasa3908675241",
+      "name": "mcRWGrowGarden",
+      "path": "plugins/mcRWGrowGarden-1.0.0.jar",
+      "sha256": "fdbe48f7edfc46dcc2df5068e14a4ee7995cab351e11b5647a37519c15d8d872",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa9250613784",
+      "name": "mcRWItems",
+      "path": "plugins/mcRWItems-1.0.0.jar",
+      "sha256": "b8c2692daba33aa8c69a4b38667a5e2759a9fd7ed17c00b2aa6f4232cfdd7074",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa4891250673",
+      "name": "mcRWJobs",
+      "path": "plugins/mcRWJobs-1.0.0.jar",
+      "sha256": "0c2204b1a2e24620f4eb7b622c5a004a2cbd70f92577a81fb8cef8aa937a9115",
+      "version": "'4'"
+    },
+    {
+      "main": "kolbasa5216304897",
+      "name": "mcRWKiller",
+      "path": "plugins/mcRWKiller-1.0.0.jar",
+      "sha256": "a5b74c7ba629a1d7d4ccbb52aee835c5f37a45dd2f7ee6cfae4e1e830111699d",
+      "version": "1.0-SNAPSHOT"
+    },
+    {
+      "main": "kolbasa6957218340",
+      "name": "mcRWMarket",
+      "path": "plugins/mcRWMarket-1.0.0.jar",
+      "sha256": "563e80f14115dd8a9fdd33cf09eacbafc24d87bb22be5a38a29328ca800fd3ba",
+      "version": "'2'"
+    },
+    {
+      "main": "kolbasa9752486013",
+      "name": "mcRWMascot",
+      "path": "plugins/mcRWMascot-1.0.0.jar",
+      "sha256": "eaacab1ac4573eca16cd6758f037a0c44f8bc43181542455d79d376fe75b4599",
+      "version": "1.0"
+    },
+    {
+      "main": "kolbasa2897403156",
+      "name": "mcRWMerchant",
+      "path": "plugins/mcRWMerchant-1.0.0.jar",
+      "sha256": "ecd909da6aa5e2bf9e4efa9ed95d342b40244eb7fe1efc923776b302f3bf2c49",
+      "version": "1.0"
+    },
+    {
+      "main": "kolbasa7312089654",
+      "name": "mcRWMobMoney",
+      "path": "plugins/mcRWMobMoney-1.0.0.jar",
+      "sha256": "f66827afb8a8871eb924a7aa9ca5943e6da0310c6227f9692a8c2e4afedc1cc0",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa4685091237",
+      "name": "mcRWNear",
+      "path": "plugins/mcRWNear-1.0.0.jar",
+      "sha256": "0520ad9b4ae8c7c407d43db7343b94b1c1e34687710e7fc8ed30444d15644f3a",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa9512370684",
+      "name": "mcRWPlHide",
+      "path": "plugins/mcRWPlHide-1.0.0.jar",
+      "sha256": "43e6710e95f37c90e47014d17b39d1318e663b5ac24217ac3ffe446a20d1d167",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa3462859107",
+      "name": "mcRWPotions",
+      "path": "plugins/mcRWPotions-1.0.0.jar",
+      "sha256": "51da0859d181715e7be19245db621ace39199c1e5b84998d460cd2c1b2d50c27",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa9857631204",
+      "name": "mcRWPresents",
+      "path": "plugins/mcRWPresents-1.0.0.jar",
+      "sha256": "6c067b5b591bd55ca7869aea72552b8783142a63af9d77b9e0e28289051e8006",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa5038271694",
+      "name": "mcRWPvP",
+      "path": "plugins/mcRWPvP-1.0.0.jar",
+      "sha256": "12a61453bdccd0f49f50a65e88b94212016ee9bcb54c6700f99eb5a206c963a2",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa4309275681",
+      "name": "mcRWPvPChest",
+      "path": "plugins/mcRWPvPChest-1.0.0.jar",
+      "sha256": "97b4b2622fd184cbd3e35b5e07970f043b2ba6ba15b0f3db5ee23deb7470aa5e",
+      "version": "'1.0'"
+    },
+    {
+      "main": "kolbasa6574392801",
+      "name": "mcRWPvPRoom",
+      "path": "plugins/mcRWPvPRoom-1.0.0.jar",
+      "sha256": "c2fab655a1ea5ddbe893493ef8d435945af88cd5e16dc85e59c0acf287005fc0",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa8062417539",
+      "name": "mcRWQuests",
+      "path": "plugins/mcRWQuests-1.0.0.jar",
+      "sha256": "884d8738f0ec7ae26eafff914bc88998f7306b8d4a20be437ddcc557ef007b4d",
+      "version": "2.0"
+    },
+    {
+      "main": "kolbasa0531278469",
+      "name": "mcRWRegionGrief",
+      "path": "plugins/mcRWRegionGrief-1.0.0.jar",
+      "sha256": "b47d2e2dd1891e24878c606d5629f653ac097a7b161c8a6fcbb750cb7fd866cf",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa9103857246",
+      "name": "mcRWReports",
+      "path": "plugins/mcRWReports-1.0.0.jar",
+      "sha256": "cf3e8e484ca28360262204968f627b85a18d2933304cc6e98aca1555df19f9b6",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa9740358612",
+      "name": "mcRWResourcePack",
+      "path": "plugins/mcRWResourcePack-1.0.0.jar",
+      "sha256": "34457bd75f18adeb8e62373d766ca2982bfc936522aa328239995190e50cc89e",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa1598047623",
+      "name": "mcRWRtp",
+      "path": "plugins/mcRWRtp-1.0.0.jar",
+      "sha256": "895fa5d517ace6cf922c9542b016d5e05cdea513b1c60e3a6d1cd65c86c50bc5",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa5690814273",
+      "name": "mcRWShatter",
+      "path": "plugins/mcRWShatter-1.0.0.jar",
+      "sha256": "fce68bac7ee54f4f376e69be295a7a38a9898ca2ba84c8b7a9c1f8bee1d977cc",
+      "version": "1.0.0"
+    },
+    {
+      "main": "kolbasa2081634957",
+      "name": "mcRWSiege",
+      "path": "plugins/mcRWSiege-1.0.0.jar",
+      "sha256": "1a9053f53c6832f4343c49df2e5ad7bfd8f4cf9e60bb6dc11e262786ccd32a5f",
+      "version": "'1.0'"
+    },
+    {
+      "main": "su.mcdev.smith.McRWSmith",
+      "name": "mcRWSmith",
+      "path": "plugins/mcRWSmith-1.0.0.jar",
+      "sha256": "e31af509f5d3242404da539a90d5c1a676aa3c128230e08bcc1c8f677606d70e",
+      "version": "1.1.0-mcdev-source"
+    },
+    {
+      "main": "kolbasa6981470352",
+      "name": "mcRWSpec",
+      "path": "plugins/mcRWSpec-1.0.0.jar",
+      "sha256": "f8df6302ca5321f8981026a48ca47fef445eae30c1ad97310c05eae68f1c1e31",
+      "version": "1.0-SNAPSHOT"
+    },
+    {
+      "main": "kolbasa1042736859",
+      "name": "mcRWStaffWork",
+      "path": "plugins/mcRWStaffWork-1.0.0.jar",
+      "sha256": "ed7283d03a6b5a24edf78900a8297459b243178acb70d8a62ba43b822013b1bc",
+      "version": "1.0"
+    },
+    {
+      "main": "kolbasa9407538612",
+      "name": "mcRWSub",
+      "path": "plugins/mcRWSub-1.0.0.jar",
+      "sha256": "d08da6a715155dbfee21745d8b8db286dbcd49eb2b68a128ec8f05740089af4c",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa9102653487",
+      "name": "mcRWTops",
+      "path": "plugins/mcRWTops-1.0.0.jar",
+      "sha256": "f581388e7b70c5fe761dfa3b9f339c96235d2493fcb2f04ca3618122bd83b0e5",
+      "version": "'2'"
+    },
+    {
+      "main": "kolbasa8216549703",
+      "name": "mcRWWarps",
+      "path": "plugins/mcRWWarps-1.0.0.jar",
+      "sha256": "a134939b2128306f29b08059ffb531467b5cd87af08e5b66a83033b8b52d275c",
+      "version": "'1'"
+    },
+    {
+      "main": "kolbasa7048265139",
+      "name": "mcRelog",
+      "path": "plugins/mcRelog-1.2.0.jar",
+      "sha256": "33622f53dce77d836994360ad945d0b8a6fbc07905050fd836c5e98d48174e5c",
+      "version": "1.2.0"
+    },
+    {
+      "main": "su.mcdev.mctriton.mcTriton",
+      "name": "mcTriton",
+      "path": "plugins/mcTriton-FREE.jar",
+      "sha256": "34898fddadec3a448f1cbb49c55518cf3e63916425773178d18bc1aab8a1b5b6",
+      "version": "'1.0'"
+    },
+    {
+      "main": "com.onarandombox.MultiverseCore.MultiverseCore",
+      "name": "Multiverse-Core",
+      "path": "plugins/multiverse-core-4.3.16.jar",
+      "sha256": "218cb1774b3bbace3046624c61a5212c1020fbe959f726f4c85ee20b85e288f7",
+      "version": "4.3.16"
+    },
+    {
+      "main": "wtf.n1zamu.NSeller",
+      "name": "nSeller",
+      "path": "plugins/nSeller-1.jar",
+      "sha256": "7c5c68e8fd590ff033cde16cb0c7930ebd6dc5303c8de8f83ae577a024211419",
+      "version": "'1'"
+    },
+    {
+      "main": "io.github.retrooper.packetevents.PacketEventsPlugin",
+      "name": "packetevents",
+      "path": "plugins/packetevents-spigot-2.14.0.jar",
+      "sha256": "060087c58ec268eae7dd0eb1f17ac3bea1eaadda1693414141ff64e506091bd7",
+      "version": "2.14.0"
+    },
+    {
+      "main": "de.maxhenkel.voicechat.Voicechat",
+      "name": "voicechat",
+      "path": "plugins/voicechat-bukkit-2.6.21.jar",
+      "sha256": "c08145770c19ec5550881b13c897e2a357e43ec419f7da4039f73dcf279b94d8",
+      "version": "2.6.21"
+    },
+    {
+      "main": "ru.screamoov.xfawedupefix.XFAWEDupeFix",
+      "name": "xFAWEDupeFix",
+      "path": "plugins/xFAWEDupeFix.jar",
+      "sha256": "e05a83abb309dcbff72a4647c8ac42ff6068510a678abf8408b7fb0cecd70d72",
+      "version": "'1.0.1-SNAPSHOT'"
+    }
+  ]
+}

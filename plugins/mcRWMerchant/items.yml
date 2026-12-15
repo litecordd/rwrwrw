@@ -1,0 +1,906 @@
+# ========================================== #
+# СТРАНИЦА 1
+# ========================================== #
+item_1:
+  page: 1
+  slot: 2
+  item: DRAGON_BREATH
+  count: 16
+  name: "&fДыхание дракона"
+  price: 50000.0
+  limit: 7
+  click-commands:
+  - "console;give %player% dragon_breath 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_2:
+  page: 1
+  slot: 3
+  item: DIAMOND_BLOCK
+  count: 16
+  name: "&fАлмазный блок"
+  price: 150000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% diamond_block 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_3:
+  page: 1
+  slot: 4
+  item: IRON_BLOCK
+  count: 16
+  name: "&fЖелезный блок"
+  price: 50000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% iron_block 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_4:
+  page: 1
+  slot: 5
+  item: GOLD_BLOCK
+  count: 16
+  name: "&fЗолотой блок"
+  price: 20000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% gold_block 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_5:
+  page: 1
+  slot: 6
+  item: BOW
+  count: 1
+  name: "&fЛук"
+  price: 2000000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% bow 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_6:
+  page: 1
+  slot: 7
+  item: POTION
+  count: 1
+  name: "&rБыстрее ветра&r"
+  price: 500000.0
+  limit: 4
+  click-commands:
+  - "console;ik give быстрее_ветра %player%"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_7:
+  page: 1
+  slot: 8
+  item: SHIELD
+  name: "&fЩит"
+  price: 800000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% shield 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_10:
+  page: 1
+  slot: 11
+  item: SPAWNER
+  name: "&fСпавнер"
+  price: 150000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% spawner 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_11:
+  page: 1
+  slot: 12
+  item: FIREWORK_ROCKET
+  count: 64
+  name: "&fФейерверк"
+  price: 15000.0
+  limit: 15
+  click-commands:
+  - "console;give %player% firework_rocket 64"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_12:
+  page: 1
+  slot: 13
+  item: ENCHANTED_BOOK
+  name: "&fЗачарованная книга"
+  price: 20000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% enchanted_book 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_13:
+  page: 1
+  slot: 14
+  item: ENCHANTED_BOOK
+  name: "&fЗачарованная книга"
+  price: 50000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% enchanted_book 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_14:
+  page: 1
+  slot: 15
+  item: ENCHANTED_BOOK
+  name: "&fЗачарованная книга"
+  price: 50000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% enchanted_book 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_15:
+  page: 1
+  slot: 16
+  item: ENCHANTED_BOOK
+  name: "&fЗачарованная книга"
+  price: 50000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% enchanted_book 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_16:
+  page: 1
+  slot: 17
+  item: BEACON
+  name: "&fМаяк"
+  price: 50000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% beacon 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_19:
+  page: 1
+  slot: 20
+  item: END_PORTAL_FRAME
+  count: 12
+  name: "&fРамка портала Края"
+  price: 500000.0
+  limit: 2
+  click-commands:
+  - "console;give %player% end_portal_frame 12"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_20:
+  page: 1
+  slot: 21
+  item: END_CRYSTAL
+  count: 16
+  name: "&fКристалл Края"
+  price: 250000.0
+  limit: 2
+  click-commands:
+  - "console;give %player% end_crystal 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_21:
+  page: 1
+  slot: 22
+  item: TIPPED_ARROW
+  count: 32
+  name: "&fСтрела с эффектом"
+  price: 50000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% tipped_arrow 32"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_22:
+  page: 1
+  slot: 23
+  item: TIPPED_ARROW
+  count: 8
+  name: "&rГравитационная стрела&r"
+  price: 50000.0
+  limit: 2
+  click-commands:
+  - "console;ik give гравитационная_стрела %player%"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_23:
+  page: 1
+  slot: 24
+  item: ENCHANTED_GOLDEN_APPLE
+  count: 3
+  name: "&fЗачарованное золотое яблоко"
+  price: 800000.0
+  limit: 2
+  click-commands:
+  - "console;give %player% enchanted_golden_apple 3"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_24:
+  page: 1
+  slot: 25
+  item: GOLDEN_CARROT
+  count: 64
+  name: "&fЗолотая морковь"
+  price: 80000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% golden_carrot 64"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_25:
+  page: 1
+  slot: 26
+  item: GOLDEN_APPLE
+  count: 20
+  name: "&fЗолотое яблоко"
+  price: 150000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% golden_apple 20"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_28:
+  page: 1
+  slot: 29
+  item: BLAZE_POWDER
+  count: 64
+  name: "&fОгненный порошок"
+  price: 2000000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% blaze_powder 64"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_29:
+  page: 1
+  slot: 30
+  item: FISHING_ROD
+  name: "&fУдочка"
+  price: 600000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% fishing_rod 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_30:
+  page: 1
+  slot: 31
+  item: GHAST_TEAR
+  count: 16
+  name: "&fСлеза гаста"
+  price: 350000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% ghast_tear 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_31:
+  page: 1
+  slot: 32
+  item: FERMENTED_SPIDER_EYE
+  count: 16
+  name: "&fМаринованный паучий глаз"
+  price: 50000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% fermented_spider_eye 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_32:
+  page: 1
+  slot: 33
+  item: GLISTERING_MELON_SLICE
+  count: 16
+  name: "&fСверкающий ломтик арбуза"
+  price: 60000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% glistering_melon_slice 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_33:
+  page: 1
+  slot: 34
+  item: BLAZE_POWDER
+  count: 64
+  name: "&fОгненный порошок"
+  price: 50000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% blaze_powder 64"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_34:
+  page: 1
+  slot: 35
+  item: MAGMA_CREAM
+  count: 64
+  name: "&fСгусток магмы"
+  price: 50000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% magma_cream 64"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_37:
+  page: 1
+  slot: 38
+  item: EMERALD
+  count: 32
+  name: "&fИзумруд"
+  price: 150000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% emerald 32"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_38:
+  page: 1
+  slot: 39
+  item: SEA_LANTERN
+  count: 16
+  name: "&fМорской фонарь"
+  price: 50000.0
+  limit: 10
+  click-commands:
+  - "console;give %player% sea_lantern 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_39:
+  page: 1
+  slot: 40
+  item: ROSE_BUSH
+  count: 64
+  name: "&fРозовый куст"
+  price: 30000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% rose_bush 64"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_40:
+  page: 1
+  slot: 41
+  item: ENDER_CHEST
+  count: 8
+  name: "&fЭндер-сундук"
+  price: 150000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% ender_chest 8"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_41:
+  page: 1
+  slot: 42
+  item: EXPERIENCE_BOTTLE
+  count: 64
+  name: "&fПузырек опыта"
+  price: 20000.0
+  limit: 5
+  click-commands:
+  - "console;give %player% experience_bottle 64"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_42:
+  page: 1
+  slot: 43
+  item: COBWEB
+  count: 32
+  name: "&fПаутина"
+  price: 50000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% cobweb 32"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_43:
+  page: 1
+  slot: 44
+  item: DRAGON_HEAD
+  count: 3
+  name: "&fГолова дракона"
+  price: 50000.0
+  limit: 3
+  click-commands:
+  - "console;give %player% dragon_head 3"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+# ========================================== #
+# СТРАНИЦА 2
+# ========================================== #
+item_1_p2:
+  page: 2
+  slot: 2
+  item: ZOMBIE_SPAWN_EGG
+  name: "&fЯйцо призыва зомби"
+  price: 2000000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% zombie_spawn_egg 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_2_p2:
+  page: 2
+  slot: 3
+  item: NETHERITE_SWORD
+  name: "&fНезеритовый меч"
+  price: 3000000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% netherite_sword 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_3_p2:
+  page: 2
+  slot: 4
+  item: TOTEM_OF_UNDYING
+  name: "&r&#ffaa00Тотем Драконида&r"
+  price: 2500000.0
+  limit: 3
+  click-commands:
+  - "console;nitems DRACONID_TOTEM %player%"
+  lore:
+  - "&r"
+  - "&r&#aaaaaaСрабатывает, когда&r"
+  - "&r&#aaaaaaлежит в инвентаре&r"
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_4_p2:
+  page: 2
+  slot: 5
+  item: LEATHER
+  count: 64
+  name: "&fКожа"
+  price: 80000.0
+  limit: 10
+  click-commands:
+  - "console;give %player% leather 64"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_5_p2:
+  page: 2
+  slot: 6
+  item: TURTLE_EGG
+  count: 16
+  name: "&fЧерепашье яйцо"
+  price: 125000.0
+  limit: 10
+  click-commands:
+  - "console;give %player% turtle_egg 16"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_6_p2:
+  page: 2
+  slot: 7
+  item: COW_SPAWN_EGG
+  name: "&fЯйцо призыва коровы"
+  price: 3000000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% cow_spawn_egg 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_7_p2:
+  page: 2
+  slot: 8
+  item: VILLAGER_SPAWN_EGG
+  name: "&fЯйцо призыва жителя"
+  price: 3450000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% villager_spawn_egg 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_10_p2:
+  page: 2
+  slot: 11
+  item: SKELETON_SPAWN_EGG
+  name: "&fЯйцо призыва скелета"
+  price: 2500000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% skeleton_spawn_egg 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_11_p2:
+  page: 2
+  slot: 12
+  item: CHICKEN_SPAWN_EGG
+  name: "&fЯйцо призыва курицы"
+  price: 2000000.0
+  limit: 1
+  click-commands:
+  - "console;give %player% chicken_spawn_egg 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_12_p2:
+  page: 2
+  slot: 13
+  item: NETHERITE_INGOT
+  count: 10
+  name: "&fНезеритовый слиток"
+  price: 100000.0
+  limit: 10
+  click-commands:
+  - "console;give %player% netherite_ingot 10"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_13_p2:
+  page: 2
+  slot: 14
+  item: BOW
+  name: "&fЛук"
+  price: 1500000.0
+  limit: 2
+  click-commands:
+  - "console;give %player% bow 1"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_14_p2:
+  page: 2
+  slot: 15
+  item: NETHERITE_AXE
+  name: "&r&lСекира&r"
+  price: 1500000.0
+  limit: 1
+  click-commands:
+  - "console;ik give секира %player%"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_15_p2:
+  page: 2
+  slot: 16
+  item: NETHERITE_SHOVEL
+  name: "&r&lЛопата &r&#555555Песочника &r"
+  price: 1000000.0
+  limit: 1
+  click-commands:
+  - "console;ik give лопата_песочника %player%"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_16_p2:
+  page: 2
+  slot: 17
+  item: NETHERITE_PICKAXE
+  name: "&r&l&#aa00aaВезунчик&r"
+  price: 2500000.0
+  limit: 1
+  click-commands:
+  - "console;ik give везунчик %player%"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_19_p2:
+  page: 2
+  slot: 20
+  item: NETHERITE_PICKAXE
+  name: "&rКирка Каменщика&r"
+  price: 3000000.0
+  limit: 1
+  click-commands:
+  - "console;ik give кирка_каменщика %player%"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_20_p2:
+  page: 2
+  slot: 21
+  item: TOTEM_OF_UNDYING
+  name: "&r&#aa00aaТотем Ведьмы&r"
+  price: 1200000.0
+  limit: 3
+  click-commands:
+  - "console;nitems WITCH_TOTEM %player%"
+  lore:
+  - "&r"
+  - "&r&#aaaaaaСохраняет эффекты&r"
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_21_p2:
+  page: 2
+  slot: 22
+  item: BOW
+  name: "&r&l&#aaaaaaПушечка&r"
+  price: 2500000.0
+  limit: 1
+  click-commands:
+  - "console;ik give пушечка %player%"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_22_p2:
+  page: 2
+  slot: 23
+  item: NETHERITE_SWORD
+  name: "&rФарм Меч&r&#aa0000&r"
+  price: 3000000.0
+  limit: 1
+  click-commands:
+  - "console;ik give фарм_меч %player%"
+  lore:
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_23_p2:
+  page: 2
+  slot: 24
+  item: BREWING_STAND
+  name: "&r&#ffffffЗельеварка ведьмы &r&#ffaa004 уровня&r"
+  price: 550000.0
+  limit: 2
+  click-commands:
+  - "console;nfurnace %player% BREWING_STAND 4"
+  lore:
+  - "&r&#aaaaaaСкорость варки &r&#ffaa005 сек&r"
+  - "&r&#aaaaaaТратит в &r&#ffaa004 раза больше порошка&r"
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_24_p2:
+  page: 2
+  slot: 25
+  item: FURNACE
+  name: "&r&#aa00aaКомбинированая Печь&r"
+  price: 550000.0
+  limit: 2
+  click-commands:
+  - "console;nfurnace %player% FURNACE COMBINATION"
+  lore:
+  - "&r&#aaaaaaИмеет &r&#ffaa00100% &r&#aaaaaaшанс удвоить ресурс&r"
+  - "&r&#aaaaaaРаботает на &r&#ffaa0030% &r&#aaaaaaбыстрее&r"
+  - "&r&#aaaaaaПотребляет &r&#ff5555очень много &r&#aaaaaaтоплива&r"
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_25_p2:
+  page: 2
+  slot: 26
+  item: SMOKER
+  name: "&r&#aa00aaКомбинированая Коптильня&r"
+  price: 550000.0
+  limit: 2
+  click-commands:
+  - "console;nfurnace %player% SMOKER COMBINATION"
+  lore:
+  - "&r&#aaaaaaИмеет &r&#ffaa00100% &r&#aaaaaaшанс удвоить ресурс&r"
+  - "&r&#aaaaaaРаботает на &r&#ffaa0030% &r&#aaaaaaбыстрее&r"
+  - "&r&#aaaaaaПотребляет &r&#ff5555очень много &r&#aaaaaaтоплива&r"
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"
+
+item_28_p2:
+  page: 2
+  slot: 29
+  item: BLAST_FURNACE
+  name: "&r&#aa00aaКомбинированая Плавильня&r"
+  price: 550000.0
+  limit: 2
+  click-commands:
+  - "console;nfurnace %player% BLAST_FURNACE COMBINATION"
+  lore:
+  - "&r&#aaaaaaИмеет &r&#ffaa00100% &r&#aaaaaaшанс удвоить ресурс&r"
+  - "&r&#aaaaaaРаботает на &r&#ffaa0030% &r&#aaaaaaбыстрее&r"
+  - "&r&#aaaaaaПотребляет &r&#ff5555очень много &r&#aaaaaaтоплива&r"
+  - "&r&#aaaaaa  Цена: &r&#ffaa00$%price%&r"
+  - "&r&#aaaaaa  Куплено: &r&#ffaa00%current_limit%/%limit% шт&r"
+  - "&r"
+  - "&r&#ffaa00Нажмите, чтобы купить предмет&r"

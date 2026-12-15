@@ -1,0 +1,21 @@
+# РРЅС‚РµСЂРІР°Р» РѕР±РЅРѕРІР»РµРЅРёСЏ С‚РѕРїРѕРІ РІ С‚РёРєР°С… (20 С‚РёРєРѕРІ = 1 СЃРµРєСѓРЅРґР°)
+update-interval: 600
+
+# Р’РєР»СЋС‡РµРЅРёРµ/РѕС‚РєР»СЋС‡РµРЅРёРµ С‚РѕРїРѕРІ
+enabled:
+  online: true
+  kills: true
+  elo: true
+  eco: true
+  bp: true
+  clan: true
+  duels: true
+
+widths:
+  online: 150
+  kills: 120
+  elo: 120
+  eco: 90
+  bp: 30
+  clan: 130
+  duels: 140

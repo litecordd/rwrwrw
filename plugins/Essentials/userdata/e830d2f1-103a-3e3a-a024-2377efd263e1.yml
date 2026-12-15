@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1797346937450
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1797349856640
+  login: 1797349178636
+money: '66.810997036028364'
+last-account-name: sereja2200
+lastlocation:
+  world: 2070e25f-714b-44da-91c7-77f3f1057ff5
+  world-name: world_nether
+  x: -75.46651787185186
+  y: 53.0
+  z: -145.11576911518293
+  yaw: 172.65005493164062
+  pitch: 26.099985122680664
+logoutlocation:
+  world: 8de9d192-7ad6-4276-9724-c68fbf7275d2
+  world-name: world
+  x: 56.66709681786175
+  y: -14.875
+  z: -1729.9088414281396
+  yaw: 103.138916015625
+  pitch: 19.22620964050293

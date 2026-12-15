@@ -1,0 +1,31 @@
+id: рынок
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 7cfc5173-0fec-46f9-a7d7-4954ad5a2399
+world: spawn
+location:
+  x: 20.5
+  y: 68.0
+  z: 18.5
+  yaw: 125.55018
+  pitch: -1.6500301
+type: player
+properties:
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc3ODAwNTk3NjEyNywKICAicHJvZmlsZUlkIiA6ICIwZGM0MmZhY2M1ODI0YmQ0OTE2NzllMGJjMmM5NzJjZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJOYXJ1dG8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzk0NDFkMTRjZDZmOWZkMzAxN2RmNTAyNWE2MjAyN2I1MTM3NWUzNjRlNGM0OTYwNTZjYWM0MTZkNmJiZTBkNSIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjhkZTRhODE2ODhhZDE4YjQ5ZTczNWEyNzNlMDg2YzE4ZjFlMzk2Njk1NjEyM2NjYjU3NDAzNGMwNmY1ZDMzNiIKICAgIH0KICB9Cn0=;NGgQSl5W9WslkiT2uCPWjzNusrjpmhGn44SVSuVW2zw0qLIxV2cBppSKeoGvb/3cw6zJ1CReL8d0eFwVtWUfkGF6Ju1ZYMIjQ9L+HX80l5eFxSc9hcLhEzhOnywnJSwXJkyWq5G/VrY60xX+9sx+VuOFNN/f+rhuQgo92va1j4iZJ/GT6TJbX0fl+UK3AM41E8LdrwZft3VYy+k1yLJnsirN1C7KMpjeV2Z4jlJaWWmEC1ZkjFdJ3d1M5XXxTMAxvABua4guFHFZTZR6hfCQ7NGjYbyB/l+PCwMw1CZ7IZzADnNJRJnWNq4Rof//lOJqAMLOKKKTu9PDyGxL6kJzothimXbgpXI7YyqqNvrldDrqquu3li2V2080NtIzzwwD/98NDsITq7r3MSqSy21p28PM6I7yCvnZlg4aO/DSdKGs1J4A5vWUq8AHe/AVoulfFntNAjoaSSH5kphTz3q8Fm1ltQgCflzYJMy1xZdrmaQHWWgUBb8NMSbhdHuClHw4Ipiw4KxBz4ykAm8pAWLQWCjtJBXcT1ibARpPLV+vtdKAm0oprcCxHDKkx0e/SRY2+bkien51tiuMC4oJ8qS6hwEi0W7tGFMMqQ8Ghlw2JuE0bdeDj8ZM7h/dx62K3flNmmEsMe17fxw2KTx6S0LD8maAdamMMdY7rLZtTqjZBbQ=;
+  skin_right_leg: 'true'
+  skin_hat: 'true'
+  skin_left_leg: 'true'
+  skin_left_sleeve: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&6/market &7- Открыть маркет'
+  - '&6/market my &7- Посмотреть свои товары'
+  - '&6/market sell <цена за штуку> &7- Выставить предмет на продажу'
+  - '&6/market search <запрос> &7- Поиск по предметам'
+  - '&e&lРЫНОК'
+  - '&f0 &c❤'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;bWFya2V0;1000;RIGHT_CLICK;0

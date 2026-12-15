@@ -1,0 +1,138 @@
+Menu:
+  size: 54
+  name: '&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ'
+
+next:
+  name: '&6Следующая страница'
+  material: STRUCTURE_VOID
+  model: 10003
+  slot: 53
+
+my-osnova:
+  name: '&6Ваши товары'
+  material: STRUCTURE_VOID
+  lore:
+    - '&f'
+    - '&6Нажмите, чтобы просмотреть свои товары'
+  model: 10004
+  slot: 49
+
+back:
+  name: '&6Предыдущая страница'
+  material: STRUCTURE_VOID
+  model: 10002
+  slot: 45
+
+min: 1
+max: 1000000
+sell-arrow: false
+sell-potions: false
+sell-enchant: false
+sell-armor: false
+sell-guns: false
+sell-eggs: false
+
+blacklist:
+  - PLAYER_HEAD
+  - TOTEM_OF_UNDYING
+  - SHIELD
+  - TRIDENT
+  - BOW
+  - CROSSBOW
+
+reload: 10
+
+primer-view-items-market-osnova-gui-ksta-plugin-by-hokokrtet:
+  lore:
+    - '&7Количество предметов на маркете: &6<skokapredmetovetogotipa>'
+    - '&f'
+    - '&7Минимальная цена: &6<minsymma>'
+    - '&7Средняя цена: &6<srednayasymma>'
+    - '&f'
+    - '&cНажмите, чтобы перейти к покупке'
+
+Menu-Buy:
+  size: 54
+  name: '&fꈁꀀꈂꌉꈂꀁꈃ&0ꄙ'
+
+back-min:
+  name: '&6Купить меньше'
+  lore:
+    - '&f'
+    - '&7ЛКМ убрать 1'
+    - '&7SHIFT+ЛКМ убрать 16'
+  material: STRUCTURE_VOID
+  model: 10002
+  slot: 20
+
+next-max:
+  name: '&6Купить больше'
+  lore:
+    - '&f'
+    - '&7ЛКМ добавить 1'
+    - '&7SHIFT+ЛКМ добавить 16'
+  material: STRUCTURE_VOID
+  model: 10003
+  slot: 24
+
+primer-buy-viev-v-etom-menu:
+  slot: 22
+  lore:
+    - '&f'
+    - '&7▪ &6<skokatovara> &7<tovarilirovara> по &6<skoka> &7= &6<skoka2>'
+    - '&f'
+    - '&7Итого: &6<skoka2>'
+    - '&f'
+    - '<proverkasrestv>'
+    - '&f'
+
+primer-zagryzka:
+  lore:
+    - '&f'
+    - '&7Загрузка...'
+    - '&f'
+
+Menu-My:
+  size: 54
+  name: '&fꈁꀀꈂꌗꈂꀁꈃ&0ꄙ'
+
+my-menu-my:
+  name: '&6Рынок'
+  material: STRUCTURE_VOID
+  lore:
+    - '&f'
+    - '&6Нажмите, чтобы просмотреть товары рынка'
+  model: 10004
+  slot: 49
+
+# Лор для предметов в меню Мои Товары (Сделал под твой скриншот)
+primer-view-items-my-menu:
+  lore:
+    - '&7Цена за предмет: &6<price>'
+    - '&7Количество: &6<amount>'
+    - ''
+    - '&cНажмите, чтобы снять с продажи'
+
+message:
+  message:
+    reload: '&6Маркет &8» &aКонфиг перезагружен'
+    Players-Only: '&6Маркет &8» &cИспользовать с консоли нельзя'
+    Need-More-Money: '&6Маркет &8» &cУ вас недостаточно денег для покупки!'
+    Inventory-Full: '&6Маркет &8» &cВ вашем инвентаре недостаточно места! Предметы выпали рядом с вами.'
+    Doesnt-Have-Item-In-Hand: '&6Маркет &8» &cУ вас нет предмета в руке.'
+    Error-Selling-Items: '&6Маркет &8» &cНеправильная цена'
+    back: '&6Маркет &8» &fВы сняли товары с продажи.' # нужно сделать
+    Error-Selling2-Items: '&6Маркет &8» &cНеверный формат цены. Используйте целое число.'
+    Limit-Item: '&6Маркет &8» &cНедостаточно предметов на маркете'
+    Blacklist-Items: '&6Маркет &8» &cНельзя выставлять на продажу уникальные или модифицированные предметы.'
+    Sell-Item:
+      - '&6Маркет &8» &fВаш предмет выставлен на продажу за &6<vaultsell> &fмонет за штуку.'
+      - '&6Маркет &8» &fОбщая стоимость: &6<vaultosnova> &fмонет.'
+    Buy-Item: '&6Маркет &8» &fВы успешно купили &6<skokakypil> &fпредметов за &6<skokassymma> &fмонет.'
+    You-Sell: '&6Маркет &8» &7Вы получили  &a<vaultyougive> &7монет с маркета!'
+    Ah-Usage:
+      - '&6Маркет &8» &cИспользование:'
+      - '&6Маркет &8» &6/market &7- Открыть маркет'
+      - '&6Маркет &8» &6/market my &7- Посмотреть свои товары'
+      - '&6Маркет &8» &6/market sell (цена за штуку) &7- Выставить предмет на продажу'
+      - '&6Маркет &8» &6/market search <название> &7Найти предмет'

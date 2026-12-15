@@ -1,0 +1,218 @@
+menu_title: §fꈁꀀꈂꌕꈂꀁ§0ꈃꄅ
+open_command: shop_aura
+size: 54
+items:
+  назад:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  информация:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  аура-охотника:
+    material: SUNFLOWER
+    item_flags:
+    - HIDE_ENCHANTS
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 21
+    display_name: '&e&lАура Охотника'
+    lore:
+    - '&7Увеличивает количество'
+    - '&7ресурсов с убитого моба'
+    - ''
+    - '&8Одновременно работает только одна аура!'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 2999 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2999
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2999'
+    - '[console] cashback %player_name% 2999'
+    - '[console] mcrwauras HUNTER %player_name%'
+    - '[refresh]'
+  аура-твердости_брони:
+    material: CLAY_BALL
+    item_flags:
+    - HIDE_ENCHANTS
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 22
+    display_name: '&bАура Твёрдости Брони'
+    lore:
+    - '&7Уменьшает входящий урон от игрока'
+    - ''
+    - '&8Одновременно работает только одна аура!'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 4999 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 4999
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 4999'
+    - '[console] cashback %player_name% 4999'
+    - '[console] mcrwauras DAMAGE %player_name%'
+    - '[refresh]'
+  аура-телепортации:
+    material: POPPED_CHORUS_FRUIT
+    item_flags:
+    - HIDE_ENCHANTS
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 23
+    display_name: '&5&lАура Телепортации'
+    lore:
+    - '&7Увеличивает радиус'
+    - '&7телепортации хоруса'
+    - '&7до &616 блоков'
+    - ''
+    - '&8Одновременно работает только одна аура!'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 2999 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2999
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2999'
+    - '[console] cashback %player_name% 2999'
+    - '[console] mcrwauras TELEPORTATION %player_name%'
+    - '[refresh]'
+  аура-богача:
+    material: GOLD_NUGGET
+    item_flags:
+    - HIDE_ENCHANTS
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 30
+    display_name: '&bАура Богача'
+    lore:
+    - '&7Увеличивает множитель добычи денег'
+    - '&7с мобов на &61.0'
+    - ''
+    - '&8Одновременно работает только одна аура!'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 3499 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 3499
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 3499'
+    - '[console] cashback %player_name% 3499'
+    - '[console] mcrwauras RICH %player_name%'
+    - '[refresh]'
+  аура-защиты_от_падения:
+    material: WHITE_DYE
+    item_flags:
+    - HIDE_ENCHANTS
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 31
+    display_name: '&bАура Защиты От Падения'
+    lore:
+    - '&7Уменьшает урона от падения на &680%'
+    - ''
+    - '&8Одновременно работает только одна аура!'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 499 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 499
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 499'
+    - '[console] cashback %player_name% 499'
+    - '[console] mcrwauras FALL %player_name%'
+    - '[refresh]'
+  аура-защиты_от_кристаллов:
+    material: GHAST_TEAR
+    item_flags:
+    - HIDE_ENCHANTS
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 32
+    display_name: '&bАура Защиты От Кристаллов'
+    lore:
+    - '&7Уменьшает урона от кристаллов на &620%'
+    - ''
+    - '&8Одновременно работает только одна аура!'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 1999 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1999
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1999'
+    - '[console] cashback %player_name% 1999'
+    - '[console] mcrwauras CRYSTAL %player_name%'
+    - '[refresh]'

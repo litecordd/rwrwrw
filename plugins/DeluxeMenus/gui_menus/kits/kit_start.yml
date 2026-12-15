@@ -1,0 +1,181 @@
+# Настройки меню ReallyWorld — mcdev.su
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kitstart
+size: 54
+items:
+  '2':
+
+    slot: 2
+    material: leather_helmet
+    item_flags: [HIDE_ATTRIBUTES]
+  '3':
+
+    slot: 3
+    material: leather_chestplate
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '4':
+
+    slot: 4
+    material: leather_leggings
+    item_flags: [HIDE_ATTRIBUTES]
+  '5':
+
+    slot: 5
+    material: leather_boots
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '6':
+
+    slot: 6
+    material: shield
+    item_flags: [HIDE_ATTRIBUTES]
+  '9':
+
+    slot: 9
+    material: iron_sword
+    item_flags: [HIDE_ATTRIBUTES]
+  '10':
+
+    slot: 10
+    material: bow
+    item_flags: [HIDE_ATTRIBUTES]
+  '11':
+
+    slot: 11
+    material: stone_pickaxe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '12':
+
+    slot: 12
+    material: golden_axe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '13':
+
+    slot: 13
+    material: stone_shovel
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '14':
+
+    slot: 14
+    material: golden_hoe
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '15':
+
+    slot: 15
+    material: cooked_mutton
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+
+    slot: 16
+    material: flint_and_steel
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+
+    slot: 17
+    material: coal
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: oak_log
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+
+    slot: 19
+    material: glass
+    amount: 21
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+
+    slot: 20
+    material: wheat_seeds
+    amount: 20
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+
+    slot: 21
+    material: fletching_table
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: furnace
+    amount: 2
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: cartography_table
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: gold_ingot
+    amount: 3
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+
+    slot: 25
+    material: iron_ingot
+    amount: 8
+    item_flags: [HIDE_ATTRIBUTES]
+  '26':
+    display_name: '&r&#55ffffАура Защиты От Падения&r'
+    slot: 26
+    material: white_dye
+    lore:
+    - '&r&#aaaaaaУменьшает урона от падения на &r&#ffaa0080%&r'
+    - '&r'
+    - '&r&#555555Одновременно работает только одна аура!&r'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags: [HIDE_ATTRIBUTES, HIDE_ENCHANTS]
+  '27':
+
+    slot: 27
+    material: arrow
+    amount: 32
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa001 час, 6 мин.&r'
+    - '&r&#ffffffДоступен &r&#55ff55всем&r'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit start'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit start'
+    item_flags: [HIDE_ATTRIBUTES]

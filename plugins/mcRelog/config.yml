@@ -1,0 +1,116 @@
+settings:
+  default-combat-seconds: 30
+  refresh-on-every-hit: true
+  honor-bypass-permission: true
+  disabled-worlds:
+  - world
+  update-period-ticks: 5
+quit-punishment:
+  enabled: true
+  kill-on-leave: true
+  kill-on-kick: true
+  run-commands-on-kick: true
+  safe-kick-messages:
+  - Прокси-сервер выключается.
+  - Server Closed
+  kick-messages: []
+  console-commands: []
+restrictions:
+  commands:
+    enabled: true
+    deny-message: '&6АнтиРелог &7» &cКоманды недоступны в PVP режиме'
+    whitelist:
+    - spec
+    - msg
+    - r
+    - m
+  teleports:
+    enabled: true
+    deny-message: '&6АнтиРелог &7» &cВы не можете телепортироваться в PVP режиме'
+  ender-chest:
+    enabled: true
+    deny-message: '&6АнтиРелог &7» &cНедоступно в PVP режиме'
+  item-cooldowns:
+    mode: MINECRAFT
+    title: '&c&l✖'
+    subtitle: '&fПредмет будет доступен через &6%cooldown% &fсек.'
+    items:
+      golden-apple: 15
+      enchanted-golden-apple: 45
+      firework: 5
+      ender-pearl: 15
+      chorus-fruit: 15
+      totem-of-undying: 0
+  cancel-interact-with-entities: false
+powerups:
+  disable-on-combat-start: true
+  message: ''
+  console-commands: []
+server-messages:
+  hide-join: false
+  hide-leave: false
+  hide-death: false
+worldguard:
+  ignore-pvp-deny-for-tagged-players: false
+  join-pvp-in-deny-region: false
+  ignored-regions: []
+  disable-combat-in-ignored-region: false
+  allowed-combat-regions:
+  - pvp
+  - kabinka1
+  - kabinka2
+  - island_pvp
+style: mcrw
+styles:
+  mcrw:
+    bossbar:
+      enabled: true
+      text: '&7До окончания PVP режима &c%time% &7сек.'
+      color: RED
+      overlay: SOLID
+    actionbar: false
+    quit-message:
+      enabled: false
+      text: ''
+    combat-start:
+      message: '&6АнтиРелог &7» &fВы вошли в PVP режим. За выход с сервера - &cсмерть'
+      title: ''
+      subtitle: ''
+      actionbar: ''
+    combat-end:
+      message: '&6АнтиРелог &7» &fPVP режим &aзакончился&f. Можно спокойно выходить'
+      title: ''
+      subtitle: ''
+      actionbar: ''
+    custom-scoreboard:
+      enabled: true
+      title: '&x&F&B&E&1&0&8&lP&x&F&D&9&F&0&4&lV&x&F&F&5&D&0&0&lP'
+      lines:
+      - ' &x&F&B&6&2&2&6ꐁ &f%nick1%: &x&F&B&6&2&2&6%health1% хп'
+      - ' &x&F&B&6&9&2&3ꐁ &f%nick2%: &x&F&B&6&9&2&3%health2% хп'
+      - ' &x&F&B&7&0&2&0ꐁ &f%nick3%: &x&F&B&7&0&2&0%health3% хп'
+      - ' &x&F&C&7&7&1&Dꐁ &f%nick4%: &x&F&C&7&7&1&D%health4% хп'
+      - ' &x&F&C&7&E&1&Aꐁ &f%nick5%: &x&F&C&7&E&1&A%health5% хп'
+      - ' &x&F&C&8&5&1&7ꐁ &f%nick6%: &x&F&C&8&5&1&7%health6% хп'
+      - ' &x&F&C&8&D&1&5ꐁ &f%nick7%: &x&F&C&8&D&1&5%health7% хп'
+      - ' &x&F&C&9&4&1&2ꐁ &f%nick8%: &x&F&C&9&4&1&2%health8% хп'
+      - ' &x&F&C&9&B&0&Fꐁ &f%nick9%: &x&F&C&9&B&0&F%health9% хп'
+      - ' &x&F&D&A&2&0&Cꐀ &f%nick10%: &x&F&D&A&2&0&C%health10% хп'
+      - ' &x&F&B&6&2&2&6ꐁ &fДо окончания PVP'
+      - ' &x&F&B&6&2&2&6ꐀ &fрежима &x&F&B&6&2&2&6%time%!'
+      - '       &6&lmcdev.su'
+messages:
+  prefix: ''
+  combat-started: ''
+  combat-ended: ''
+  combat-given: '&aИгроку &f%player% &aвыдан PVP-режим на &f%seconds% сек.'
+  combat-removed: '&aPVP-режим игрока &f%player% &aснят.'
+  combat-cancelled: '&cВыдача PVP-режима игроку &f%player% &cбыла отменена другим
+    плагином.'
+  not-in-combat: '&eИгрок &f%player% &eсейчас не в PVP-режиме.'
+  check: '&eУ игрока &f%player% &eосталось &f%seconds% сек.'
+  player-not-found: '&cИгрок &f%player% &cне найден.'
+  invalid-seconds: '&cУкажите целое число секунд от 1 до 86400.'
+  no-permission: '&cНедостаточно прав.'
+  reload: '&aКонфигурация mcRelog перезагружена.'
+  usage: '&eИспользование: /mcrelog <give игрок [секунды]|remove игрок|check [игрок]|reload>'

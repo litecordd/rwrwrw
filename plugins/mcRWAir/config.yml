@@ -1,0 +1,122 @@
+##############################################################
+#                                                            #
+#                     t.me/zovsqdd                           #
+#                                                            #
+##############################################################
+
+spawnCooldown: 6000
+openCooldown: 300
+deleteCooldown: 120
+waitingKill: 900
+# ===== ВЫСОТА ГОЛОГРАММ =====
+# Высота голограммы над блоком аирдропа (в блоках)
+# 1.5 = прямо над сундуком
+# 3.0 = на 3 блока выше
+# 5.0 = высоко над структурой
+hologramHeight: 3.7
+dropItems: 20
+xCords: 2000
+zCords: 2000
+
+schematicPath: "plugins/Schematics/schematic.schem"
+activateMaterial: "RESPAWN_ANCHOR"
+worldName: "world"
+
+# ===== РАСПИСАНИЕ АВТОСПАВНА =====
+# Аирдроп будет спавниться каждые 2 часа начиная с 09:00 по МСК до 01:00
+# Формат времени: 'H:MM' или 'HH:MM'
+schedule:
+  enabled: true
+  timezone: "Europe/Moscow"
+  times:
+    - '9:00'
+    - '11:00'
+    - '13:00'
+    - '15:00'
+    - '17:00'
+    - '19:00'
+    - '21:00'
+    - '23:00'
+    - '1:00'
+# ==================================
+
+zombieBossName: "&6&lКороль Зомби"
+zombieBossMythicMob: "mso_lavastone_golem"
+zombieBossHP: 666
+
+spiderBossName: "&6&lПаукан"
+spiderBossMythicMob: "mso_lavastone_golem"
+spiderBossHP: 666
+
+catBossName: "&6&lАдский тигр"
+catBossMythicMob: "mso_lavastone_golem"
+catBossHP: 666
+
+glowItems: true
+
+hologram:
+  airdropClosed: "%airType%: &cзакрыт\n&7Для открытия победите босса"
+  killBoss: "%airType%: &cзакрыт\n&7Для открытия победите босса"
+  killedBoss: "%airType%: &cзакрыт\n&7Открытие через &e%time% &7сек"
+  openedAir: "%airType%: &aоткрыт\n&aАирДроп &7доступен"
+
+tickingBarColor: YELLOW
+tickingBarStyle: SOLID
+
+spawnBarColor: RED
+spawnBarStyle: SOLID
+
+openBarColor: GREEN
+openBarStyle: SOLID
+
+bossBarColor: RED
+bossBarStyle: SOLID
+
+removeBoss: false
+activateAir: "&6АирДроп &7» &fИгрок &6%player% &fактивировал АирДроп!"
+spawnName: "%airType% §8| &cНе активирован §8| §bx: §7%xCord% §bz: &7%zCord%"
+bossDontKilled: "%airType% §8| §cБосс не убит §8| §bx: §7%xCord% §bz: &7%zCord%"
+tickingName: "%airType% §8| §eОткрытие через §7%time% §eсек §8| §bx: §7%xCord% §bz: &7%zCord%"
+openedName: "%airType% §8| §aОткрыт §8| §bx: §7%xCord% §bz: &7%zCord%"
+
+airDrops:
+  legendaryName: "&6&lЛегендарный Аирдроп"
+  mythicName: "&x&f&2&3&e&4&3&lМифический Аирдроп"
+  epicName: "&x&b&5&3&f&f&c&lЭпический Аирдроп"
+  rareName: "&x&3&9&7&d&f&c&lРедкий Аирдроп"
+  commonName: "&a&lОбычный Аирдроп"
+
+  legendaryChance: 5
+  mythicChance: 10
+  epicChance: 15
+  rareChance: 50
+  commonChance: 60
+
+notification:
+  sound: true
+  soundType: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  message: true
+  messageText:
+    - '&6Аирдроп &7» &fПоявился %airType%'
+    - '&6Аирдроп &7» &fНаграда за открытие:'
+    - '&6Аирдроп &7» &f%reward1%'
+    - '&6Аирдроп &7» &f%reward2%'
+    - '&6Аирдроп &7» &f%reward3%'
+    - '&6Аирдроп &7» &fи еще &6%count% &fнаград!'
+    - '&6Аирдроп &7» &fКоординаты &8[&6%xCord%&8; &6%zCord%&8]'
+    - '&6Аирдроп &7» &cЗа убийство босса ваш клан'
+    - '&6Аирдроп &7» &cполучит клановые &bКоины &fи &bОпыт'
+  title: false
+  titleName: "АирДроп блаблабла"
+  titleText: "Аирдроп: Координаты x: %xCord% z: %zCord%"
+
+exp-at-BossKill: 50
+points-at-BossKill: 50
+
+need-bc: true
+broadcast-on-kill: "&6Кланы &7» &fКлан &6%clan_name% &fубил босса на аирдропе и получил награду!\n&6Кланы &7» &fКлан получил: &6%exp% опыта &fи &6%points% коинов&f."
+boss-kill-message: "&6АирДроп &7» &fБосс был убит игроком &6%player%"
+
+admin-start: "&6АирДроп &7» &aАирдроп успешно запущен!"
+admin-stop: "&6АирДроп &7» &cАирдроп успешно остановлен!"
+admin-save-loot: "&6АирДроп &7» &aЛут для &6%type% &aсохранён!"

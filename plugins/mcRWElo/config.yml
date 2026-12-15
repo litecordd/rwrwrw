@@ -1,0 +1,93 @@
+settings:
+  unknown: "отсутствует"
+  zero: 0
+  eloChange: 3 # Количество эло изменяемое при смерти/убийстве
+  eloDefault: 590 # Дефолтное кол-во ELO
+  ranks:
+    1:
+      elo: "0-284" # От 0 до 284 ELO
+      display: "#B1673CБронза I"
+    2:
+      elo: "285-394"
+      display: "#B1673CБронза II"
+    3:
+      elo: "395-494"
+      display: "#B1673CБронза III"
+    4:
+      elo: "495-589"
+      display: "#B1673CБронза IV"
+    # Bronze - Silver
+    5:
+      elo: "590-709"
+      display: "&7Сильвер I"
+    6:
+      elo: "710-824"
+      display: "&7Сильвер II"
+    7:
+      elo: "825-939"
+      display: "&7Сильвер III"
+    8:
+      elo: "940-1049"
+      display: "&7Сильвер IV"
+    # Silver - Gold
+    9:
+      elo: "1050-1154"
+      display: "&eГолд I"
+    10:
+      elo: "1155-1249"
+      display: "&eГолд II"
+    11:
+      elo: "1250-1349"
+      display: "&eГолд III"
+    12:
+      elo: "1350-1439"
+      display: "&eГолд IV"
+    # Gold - Phoenix
+    13:
+      elo: "1440-1524"
+      display: "&eФеникс"
+    # Phoenix - Ranger
+    14:
+      elo: "1525-1599"
+      display: "&eРейнджер"
+    # Ranger - Champion
+    15:
+      elo: "1600-1674"
+      display: "&eЧемпион"
+    # Champion - Master
+    16:
+      elo: "1675-1794"
+      display: "#A8E0E0Мастер"
+    # Master - Elite
+    17:
+      elo: "1795-2149"
+      display: "#A8E0E0Элита"
+    # Elite - The legend
+    18:
+      elo: "2150+" # Всё, что больше 2150
+      display: "#46E7E7Легенда"
+  bossbarAction: # Settings of the [Bossbar] action
+    safeFloat: 1.0
+    safeOverlay: "PROGRESS"
+    safeColor: "YELLOW"
+  titleAction: # Settings of the [Title] action
+    oneD: 3000
+    twoD: 3000
+    threeD: 4500
+  soundAction: # Settings of the [Sound] action
+    safeVolume: 0.5
+    safePitch: 1.0
+  particleAction: # Settings of the [Particle] action
+    safeCount: 20
+    safeOffSetX: 0.1
+    safeOffSetY: 0.1
+    safeOffSetZ: 0.1
+    safeSpeed: 0.1
+  achivementAction:
+    safeIcon: "minecraft:bedrock"
+    safeDescription: "@hplugin"
+actions:
+  eloWin:
+    - "[Message] Вы выиграли {eloChange} ELO за убийство {name}, теперь у вас ELO: {eloNew}!"
+  eloLose:
+    - "[Message] Вы проиграли -{eloChange} ELO за смерть от {name}, теперь у вас ELO: {eloNew}!"

@@ -1,0 +1,418 @@
+menu_title: §fꈁꀀꈂꌘꈂꀁ§0ꈃꄅ
+size: 54
+items:
+  назад:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  информация:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  флакон_раздора:
+    material: POTION
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ADDITIONAL_TOOLTIP
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 13
+    display_name: '&4&lФлакон Раздора'
+    lore:
+    - '&9Сила III (01:00)'
+    - '&9Медлительность (01:30)'
+    - '&9Регенерация (00:15)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 1900 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1900
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1900'
+    - '[console] cashback %player_name% 1900'
+    - '[console] minecraft:give %player_name% minecraft:potion{CustomPotionEffects:[{Id:5b,Duration:1200,Amplifier:2b},{Id:2b,Duration:1800,Amplifier:0b},{Id:10b,Duration:300,Amplifier:0b}],display:{Name:''{"text":"Флакон
+      Раздора","color":"dark_red","bold":true,"italic":false}''}} 1'
+    - '[refresh]'
+  зелье_бездны:
+    material: POTION
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ADDITIONAL_TOOLTIP
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 21
+    display_name: '&c&lЗелье Бездны'
+    lore:
+    - '&9Сила III (00:45)'
+    - '&9Скорость III (00:45)'
+    - '&9Огнестойкость III (08:00)'
+    - '&9Отравление (00:45)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 2400 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2400
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2400'
+    - '[console] cashback %player_name% 2400'
+    - '[console] minecraft:give %player_name% minecraft:potion{CustomPotionEffects:[{Id:5b,Duration:900,Amplifier:2b},{Id:1b,Duration:900,Amplifier:2b},{Id:12b,Duration:9600,Amplifier:2b},{Id:19b,Duration:900,Amplifier:0b}],display:{Name:''{"text":"Зелье
+      Бездны","color":"red","bold":true,"italic":false}''}} 1'
+    - '[refresh]'
+  зелье_целителя:
+    material: POTION
+    rgb: 158, 170, 182
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ADDITIONAL_TOOLTIP
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 22
+    display_name: '&d&lЗелье Целителя '
+    lore:
+    - '&9Прибавка здоровья III (00:30)'
+    - '&9Скорость (01:20)'
+    - '&9Регенерация III (00:15)'
+    - '&9Усталость IV (00:15)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 2600 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2600
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2600'
+    - '[console] cashback %player_name% 2600'
+    - '[console] minecraft:give %player_name% minecraft:potion{CustomPotionColor:10398390,CustomPotionEffects:[{Id:21b,Duration:600,Amplifier:2b},{Id:1b,Duration:1600,Amplifier:0b},{Id:10b,Duration:300,Amplifier:2b},{Id:4b,Duration:300,Amplifier:3b}],display:{Name:''{"text":"Зелье
+      Целителя","color":"light_purple","bold":true,"italic":false}''}} 1'
+    - '[refresh]'
+  рандомное_зелье:
+    material: POTION
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ADDITIONAL_TOOLTIP
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 23
+    display_name: '&b&lРандомное зелье'
+    lore:
+    - '&9&kРандомное зелье'
+    - '&9Дает 3 случайных эффекта'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 1200 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1200
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1200'
+    - '[console] cashback %player_name% 1200'
+    - '[console] mcrwitems RANDOM_POTION %player_name%'
+    - '[refresh]'
+  стрела_мгновенный_урон:
+    material: TIPPED_ARROW
+    item_flags:
+    - HIDE_ADDITIONAL_TOOLTIP
+    slot: 29
+    amount: 2
+    display_name: '&6Обработанная стрела'
+    lore:
+    - '&9Стрела мгновенного урона II'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 3000 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 3000
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 3000'
+    - '[console] cashback %player_name% 3000'
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow{CustomPotionColor:4393226,CustomPotionEffects:[{Id:7b,Duration:1,Amplifier:1b}],display:{Name:''{"text":"Обработанная
+      стрела","color":"gold","italic":false}''}} 2'
+    - '[refresh]'
+  быстрее_ветра:
+    material: POTION
+    rgb: 238, 237, 236
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ADDITIONAL_TOOLTIP
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 30
+    display_name: '&6Быстрее ветра'
+    lore:
+    - '&9Левитация II (00:12)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 2400 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2400
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2400'
+    - '[console] cashback %player_name% 2400'
+    - '[console] minecraft:give %player_name% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:25b,Duration:240,Amplifier:1b}],display:{Name:''{"text":"Быстрее
+      ветра","color":"gold","italic":false}''}} 1'
+    - '[refresh]'
+  зелье_разлома:
+    material: POTION
+    rgb: 238, 237, 236
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ADDITIONAL_TOOLTIP
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 31
+    display_name: '&5&lЗелье Разлома'
+    lore:
+    - '&9Огнестойкость (10:00)'
+    - '&9Невидимость (04:00)'
+    - '&9Голод IV (00:30)'
+    - '&9Сила (01:30)'
+    - '&9Скорость (01:30)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 1800 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1800
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1800'
+    - '[console] cashback %player_name% 1800'
+    - '[console] minecraft:give %player_name% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:12b,Duration:12000,Amplifier:0b},{Id:14b,Duration:4800,Amplifier:0b},{Id:17b,Duration:600,Amplifier:3b},{Id:5b,Duration:1800,Amplifier:0b},{Id:1b,Duration:1800,Amplifier:0b}],display:{Name:''{"text":"Зелье
+      Разлома","color":"dark_purple","bold":true,"italic":false}''}} 1'
+    - '[refresh]'
+  зелье_гармонии:
+    material: POTION
+    rgb: 238, 237, 236
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ADDITIONAL_TOOLTIP
+    enchantments:
+    - SILK_TOUCH;1
+    slot: 32
+    display_name: '&d&lЗелье Гармонии'
+    lore:
+    - '&9Прибавка здоровья III (00:17)'
+    - '&9Регенерация III (00:17)'
+    - '&9Сопротивление (00:30)'
+    - '&9Медленное падение (00:30)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 2800 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 2800
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 2800'
+    - '[console] cashback %player_name% 2800'
+    - '[console] minecraft:give %player_name% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:21b,Duration:340,Amplifier:2b},{Id:10b,Duration:340,Amplifier:2b},{Id:11b,Duration:600,Amplifier:0b},{Id:28b,Duration:600,Amplifier:0b}],display:{Name:''{"text":"Зелье
+      Гармонии","color":"light_purple","bold":true,"italic":false}''}} 1'
+    - '[refresh]'
+  гравитационная_стрела:
+    material: TIPPED_ARROW
+    item_flags:
+    - HIDE_ADDITIONAL_TOOLTIP
+    slot: 33
+    amount: 8
+    display_name: '&6Гравитационная стрела'
+    lore:
+    - '&9Левитация II (00:12)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 4500 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 4500
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 4500'
+    - '[console] cashback %player_name% 4500'
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow{CustomPotionColor:13565951,CustomPotionEffects:[{Id:25b,Duration:240,Amplifier:1b}],display:{Name:''{"text":"Гравитационная
+      стрела","color":"gold","italic":false}''}} 8'
+    - '[refresh]'
+  стрела_обморожения:
+    material: TIPPED_ARROW
+    item_flags:
+    - HIDE_ADDITIONAL_TOOLTIP
+    slot: 39
+    amount: 8
+    display_name: '&bСтрела обморожения'
+    lore:
+    - '&9Слепота (0:04)'
+    - '&9Стан (0:04)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 4000 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 4000
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 4000'
+    - '[console] cashback %player_name% 4000'
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow{CustomPotionColor:6194030,CustomPotionEffects:[{Id:15b,Duration:80,Amplifier:0b},{Id:2b,Duration:80,Amplifier:0b}],display:{Name:''{"text":"Стрела
+      обморожения","color":"aqua","italic":false}''}} 8'
+    - '[refresh]'
+  стрела_бури:
+    material: TIPPED_ARROW
+    item_flags:
+    - HIDE_ADDITIONAL_TOOLTIP
+    slot: 40
+    amount: 8
+    display_name: '&b&lСтрела Бури'
+    lore:
+    - '&4Тошнота &7(00:12)'
+    - '&4Регенерация &7(00:10)'
+    - '&4Слепота &7(00:12)'
+    - '&4Утомление &7(00:12)'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 4000 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 4000
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 4000'
+    - '[console] cashback %player_name% 4000'
+    - '[console] minecraft:give %player_name% minecraft:tipped_arrow{CustomPotionColor:6633293,CustomPotionEffects:[{Id:9b,Duration:240,Amplifier:0b},{Id:10b,Duration:200,Amplifier:0b},{Id:15b,Duration:240,Amplifier:0b},{Id:4b,Duration:240,Amplifier:0b}],display:{Name:''{"text":"Стрела
+      Бури","color":"aqua","bold":true,"italic":false}''}} 8'
+    - '[refresh]'
+  клирик:
+    material: TIPPED_ARROW
+    item_flags:
+    - HIDE_ADDITIONAL_TOOLTIP
+    slot: 41
+    amount: 2
+    display_name: '&f&lКлирик'
+    lore:
+    - '&9Очищает все эффекты c врага'
+    - ''
+    - '&7====================='
+    - ''
+    - '&fЦена:&6 6500 %mcrwrp_menu_really1%'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 6500
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 6500'
+    - '[console] cashback %player_name% 6500'
+    - '[console] mcrwitems CLEAR_ARROW %player_name%'
+    - '[console] mcrwitems CLEAR_ARROW %player_name%'
+    - '[refresh]'

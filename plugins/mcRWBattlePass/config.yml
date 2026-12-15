@@ -1,0 +1,127 @@
+# mcRWBattlePass — конфигурация боевого пропуска
+
+settings:
+  quests-per-period: 3
+  reset:
+    timezone: Europe/Moscow
+    hour: 20
+    minute: 0
+    weekly-day: SATURDAY
+  quest-values:
+    daily: [15, 30, 50, 100]
+    weekly: [250, 500, 750, 1000]
+  rewards:
+    daily:
+      experience: 200
+      points: 20
+    weekly:
+      experience: 950
+      points: 75
+
+quest-types:
+  pick-exp:
+    display-name: '&9Подбери'
+    objects:
+      DIAMOND_ORE: опыта
+  break-blocks:
+    display-name: '&9Сломай'
+    objects:
+      DIAMOND_ORE: алмазной руды
+      IRON_ORE: железной руды
+      COAL_ORE: угольной руды
+  place-blocks:
+    display-name: '&9Поставь'
+    objects:
+      DIAMOND_ORE: алмазной руды
+      IRON_ORE: железной руды
+      COAL_ORE: угольной руды
+  kill-mobs:
+    display-name: '&9Убей'
+    objects:
+      ZOMBIE: зомби
+      SKELETON: скелетов
+      CREEPER: криперов
+  eat:
+    display-name: '&9Съешь'
+    objects:
+      GOLDEN_APPLE: золотых яблок
+  craft-items:
+    display-name: '&9Скрафти'
+    objects:
+      DIAMOND_CHESTPLATE: алмазных нагрудников
+
+messages:
+  prefix: '&6Боевой пропуск &8» &r'
+  no-permission: '&cУ вас нет прав.'
+  player-only: '&cЭта команда доступна только игроку.'
+  unknown-subcommand: '&cНеизвестная команда. Используйте &f/brwbattlepass help'
+  player-not-found: '&cИгрок не найден.'
+  number-required: '&cКоличество опыта должно быть целым числом.'
+  set-usage: '&6Использование: &f/brwbattlepass set <игрок> <опыт>'
+  add-usage: '&6Использование: &f/brwbattlepass add <игрок> <опыт>'
+  premium-usage: '&6Использование: &f/brwbattlepass premium <игрок>'
+  clear-usage: '&cДля полной очистки используйте: &f/brwbattlepass clear confirm'
+  set-success: '&aИгроку %player% установлен опыт: %exp%.'
+  add-success: '&aИгроку %player% добавлено опыта: %exp%.'
+  premium-success: '&aПремиальный пропуск выдан игроку %player%.'
+  clear-success: '&aДанные боевого пропуска полностью очищены.'
+  reload-success: '&aКонфигурация и уровни перезагружены.'
+  quest-complete:
+    - '&6Боевой пропуск &8» &fЗадание &6%quest% &fвыполнено!'
+    - '&6Боевой пропуск &8» &fПолучено &6%exp% &fопыта и &6%points% &fпоинтов.'
+
+menu:
+  title: '§fꈁꀀꈂꌠꈂꀁ§0ꈃꄔ'
+  size: 54
+  filler:
+    enabled: true
+    material: BLACK_STAINED_GLASS_PANE
+    name: '&r'
+  info:
+    material: STRUCTURE_VOID
+    custom-model-data: 10001
+    slot: 4
+    name: '&r'
+    lore:
+      - '&r  &6Ваш боевой пропуск:'
+      - ''
+      - '&r  &7Игрок: &6%name%'
+      - '&r  &7Уровень: &6%current_level%'
+      - '&r  &7Всего опыта: &6%current_exp%'
+      - '&r  &7Тип пропуска: %type%'
+      - ''
+      - '&r  &7До следующего уровня: &6%exp_to_next%'
+      - '&r  &8[%exp_bar%&8]'
+      - ''
+      - '&r  &8Выполняйте ежедневные и еженедельные задания.'
+  daily:
+    material: SUNFLOWER
+    custom-model-data: 0
+    start-slot: 28
+    name: '&r&6Ежедневное задание'
+    lore:
+      - '&r%description%'
+      - ''
+      - '&r&7Прогресс: &6%current%&8/&6%need%'
+      - '&r&7Статус: %status%'
+      - ''
+      - '&r&7Награда: &6%reward_exp% опыта &7и &6%reward_points% поинтов'
+  weekly:
+    material: SUNFLOWER
+    custom-model-data: 0
+    start-slot: 32
+    name: '&r&eЕженедельное задание'
+    lore:
+      - '&r%description%'
+      - ''
+      - '&r&7Прогресс: &6%current%&8/&6%need%'
+      - '&r&7Статус: %status%'
+      - ''
+      - '&r&7Награда: &6%reward_exp% опыта &7и &6%reward_points% поинтов'
+  close:
+    enabled: true
+    material: BARRIER
+    slot: 49
+    name: '&r&cЗакрыть'
+    lore:
+      - '&r&7Нажмите, чтобы закрыть меню.'

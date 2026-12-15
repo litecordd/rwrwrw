@@ -1,0 +1,72 @@
+clans:
+- owner: Itz_Solv1x
+  memberList:
+  - kills: 1
+    role:
+      permissions:
+      - sethome
+      - invite
+      - kick
+      - delete
+      - shop
+      - pvp
+      - promote
+      - demote
+      - glow
+      - setleader
+      name: Лидер
+    level: 1
+    name: Itz_Solv1x
+    KDA: 1
+    deaths: 0
+    status: ONLINE
+    points: 1
+  - kills: 5
+    role:
+      permissions: []
+      name: Участник
+    level: -3
+    name: KpytoTip121
+    KDA: 1
+    deaths: 0
+    status: ONLINE
+    points: -3
+  - kills: 1
+    role:
+      permissions: []
+      name: Участник
+    level: -1
+    name: Koboi1i
+    KDA: 1
+    deaths: 0
+    status: ONLINE
+    points: -1
+  - kills: 0
+    role:
+      permissions:
+      - sethome
+      - invite
+      - kick
+      - pvp
+      - glow
+      name: Модератор
+    level: 0
+    name: sereja2200
+    KDA: 1
+    deaths: 0
+    status: ONLINE
+    points: 0
+  name: Газики
+  pvp: true
+  exp: -3
+  glow: false
+  questsCompleted: 0
+  points: -3
+  questProgress: {}
+  home:
+    world: world
+    x: 28.28517738009544
+    y: -14.369696639925095
+    z: -1729.9237728538271
+    pitch: 12.176261901855469
+    yaw: -90.21142578125

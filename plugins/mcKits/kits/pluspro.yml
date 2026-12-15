@@ -1,0 +1,131 @@
+Name: pluspro
+Cooldown: 432000
+Permission: mckits.kits.pluspro
+Order: 0
+FirstTimeJoinKit: false
+OneTimeUse: false
+Inventory:
+  Main:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: WHITE_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_CHEST
+    amount: 4
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: DRAGON_HEAD
+    amount: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLDEN_CARROT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: DRAGON_BREATH
+    amount: 30
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: LIME_SHULKER_BOX
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      internal: H4sIAAAAAAAA/8WUTVPCMBCGt5QqVEX5UEH+iUcdDp7x3gnplmaaJky6Rfn3lq8pw8HpcuH+TJ43u28SAoTQ+9BWZjNDijbfYtmF4IswL0IAmHrQnmtL4EHwaUtDXgdaKoZhrgxKJxJ61yrH6MdaXTE71mOwrRB82ioHc7IO45mRqTCUo6Gd/6Ab1bqVs4SSlDUt8PVaQxvOw41rGvfnYRwtrM2OCf2rWNtnc5mexPxdoVNVWKxyEmk8Jg2ukvTmKtbbs/n817EOg+0y2JDB3jHY+2YT7deVqJ5ArMzyUHKPX/KHZsqTp1UonUVkS5lebu01s07qi66FUUVaXTWSpSvwcvUjYx9PDLbPYAcMdshgRwz2mb2CBAWl6KJEaF137oKP9aWZ+qRzpVk4FFlt9flNf2VbMUmU3P63m0PdAr51zFjJhMG+NWEB/gDwZRh8ugcAAA==
+      blockMaterial: LIME_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SPAWNER
+    amount: 2
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      display-name: '{"extra":[{"text":"pig Spawner"}],"text":""}'
+      internal: H4sIAAAAAAAA/22Pza4BQRCFjx53Qicugr3nsPSzJILEUmooo2P00NNyZ+4Teizd0wsbtamk8lXOdyQg8TvN8uN1oa2y1Y5Sgf6SyhWTSar6qLhALNHe3ulPz8lSC0Kd0LkpzUdDZzu5qxQCnaXSgeGMKrwiNP7hxu3Sb09Q+SGiscBgw4+nMnxauxc2G9Ipoycga2yWP7VFM+SNPnm3PDkU3oZNG90aXeeWXQPKCumiGhJxKPTVNUK8Z5VerEe9XxX8QmqQaAr8zOsiQ+ANqUAexCgBAAA=
+      blockMaterial: SPAWNER
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CREEPER_SPAWN_EGG
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: GOLDEN_APPLE
+    amount: 12
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENCHANTED_GOLDEN_APPLE
+    amount: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: VILLAGER_SPAWN_EGG
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CHORUS_FRUIT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: MAGENTA_SHULKER_BOX
+  - null
+  - null
+  - null
+  - null
+  - null
+  Armor:
+  - null
+  - null
+  - null
+  - null
+PreviewPrefix: '&#FA00E1&lD&#EF07E6&lR&#E30EEA&lA&#D816EF&lG&#CC1DF3&lO&#C124F8&lN'
+PreviewDelay: ''

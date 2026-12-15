@@ -1,0 +1,174 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kitpluspro.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kitpluspro
+size: 54
+items:
+  '9':
+
+    slot: 9
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '10':
+
+    slot: 10
+    material: white_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '11':
+
+    slot: 11
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '12':
+
+    slot: 12
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '13':
+
+    slot: 13
+    material: ender_chest
+    amount: 4
+    item_flags: [HIDE_ATTRIBUTES]
+  '14':
+
+    slot: 14
+    material: dragon_head
+    amount: 2
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+
+    slot: 15
+    material: golden_carrot
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+
+    slot: 16
+    material: dragon_breath
+    amount: 30
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+    display_name: '&rКниги&r'
+    slot: 17
+    material: lime_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+
+    slot: 19
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+    display_name: '&rpig Spawner&r'
+    slot: 20
+    material: spawner
+    amount: 2
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+
+    slot: 21
+    material: creeper_spawn_egg
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: golden_apple
+    amount: 12
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: enchanted_golden_apple
+    amount: 2
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: villager_spawn_egg
+    item_flags: [HIDE_ATTRIBUTES]
+  '25':
+
+    slot: 25
+    material: chorus_fruit
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '26':
+
+    slot: 26
+    material: magenta_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '27':
+
+    slot: 27
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '28':
+
+    slot: 28
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '29':
+
+    slot: 29
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '30':
+
+    slot: 30
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '31':
+
+    slot: 31
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '32':
+
+    slot: 32
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '33':
+
+    slot: 33
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa0025 дней&r'
+    - '&r&#ffffffДоступен &r&l&#fd00e4&lD&r&l&#f107e9&lR&r&l&#e60eed&lA&r&l&#da16f2&lG&r&l&#cf1df6&lO&r&l&#c324fb&lN&r'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit pluspro'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit pluspro'
+    item_flags: [HIDE_ATTRIBUTES]

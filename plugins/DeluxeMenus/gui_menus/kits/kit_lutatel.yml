@@ -1,0 +1,160 @@
+menu_title: §fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r
+open_command: kitlutatel
+size: 54
+items:
+  item_0:
+    slot: 0
+    material: DIAMOND_SWORD
+    display_name: '&#FF6600● &#FF6D36А&#FF7333л&#FF7830м&#FF7E2Eа&#FF832Bз&#FF8928н&#FF8E25ы&#FF9422й&#FF991F
+      &#FF9F1Dм&#FFA41Aе&#FFAA17ч'
+    lore: []
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_1:
+    slot: 1
+    material: POTION
+    display_name: '&#FF6600● &#FF6D36З&#FF7C2Eе&#FF8C27л&#FF9B1Fь&#FFAA17е&#FF6600
+      &#FFFF00x5'
+    lore: []
+    amount: 5
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_2:
+    slot: 2
+    material: ELYTRA
+    display_name: '&#FF6600● &#FF6D36Э&#FF7930л&#FF852Aи&#FF9223т&#FF9E1Dр&#FFAA17ы'
+    lore: []
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_3:
+    slot: 3
+    material: FIREWORK_ROCKET
+    display_name: '&#FF6600● &#FF6D36Ф&#FF7532е&#FF7C2Eй&#FF842Aе&#FF8C27р&#FF9323в&#FF9B1Fе&#FFA21Bр&#FFAA17к&#FF6600
+      &#FFFF00x64'
+    lore: []
+    amount: 64
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_4:
+    slot: 4
+    material: OBSIDIAN
+    display_name: '&#FF6600● &#FF6D36О&#FF7632б&#FF7E2Dс&#FF8729и&#FF9024д&#FF9920и&#FFA11Bа&#FFAA17н&#FF6600
+      &#FFFF00x64'
+    lore: []
+    amount: 64
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_5:
+    slot: 5
+    material: DIAMOND_PICKAXE
+    display_name: '&#FF6600● &#FF6D36А&#FF7234л&#FF7631м&#FF7B2Fа&#FF802Cз&#FF842Aн&#FF8928а&#FF8E25я&#FF9323
+      &#FF9721к&#FF9C1Eи&#FFA11Cр&#FFA519к&#FFAA17а'
+    lore: []
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_6:
+    slot: 6
+    material: ENCHANTED_GOLDEN_APPLE
+    display_name: '&#FF6600● &#FF6D36З&#FF6F35а&#FF7234ч&#FF7432а&#FF7631р&#FF7930о&#FF7B2Fв&#FF7D2Eа&#FF802Cн&#FF822Bн&#FF842Aо&#FF8729е&#FF8928
+      &#FF8C27з&#FF8E25о&#FF9024л&#FF9323о&#FF9522т&#FF9721о&#FF9A1Fе&#FF9C1E &#FF9E1Dя&#FFA11Cб&#FFA31Bл&#FFA519о&#FFA818к&#FFAA17о&#FF6600
+      &#FFFF00x2'
+    lore: []
+    amount: 2
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_7:
+    slot: 7
+    material: GOLDEN_APPLE
+    display_name: '&#FF6600● &#FF6D36З&#FF7234о&#FF7631л&#FF7B2Fо&#FF802Cт&#FF842Aо&#FF8928е&#FF8E25
+      &#FF9323я&#FF9721б&#FF9C1Eл&#FFA11Cо&#FFA519к&#FFAA17о&#FF6600 &#FFFF00x8'
+    lore: []
+    amount: 8
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_8:
+    slot: 8
+    material: POTION
+    display_name: '&#FF6600● &#FF6D36З&#FF7C2Eе&#FF8C27л&#FF9B1Fь&#FFAA17е'
+    lore: []
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_9:
+    slot: 9
+    material: SUGAR
+    display_name: '&#55FFFF[&#55FFF5★&#55FFEC]&#55FFE2 &#55FFD9Я&#55FFCFв&#55FFC5н&#55FFBCа&#55FFB2я&#55FFA8
+      &#55FF9Fп&#55FF95ы&#55FF8Cл&#55FF82ь'
+    lore:
+    - '&#555555●&#8C8C8C &#AAAAAAКаст: &#5555FFСветовая вспышка'
+    - '&#555555●&#8C8C8C &#AAAAAAРадиус: &#5555FF10 блоков'
+    - ''
+    - '&#555555●&#8C8C8C &#AAAAAAЭффекты для противников:'
+    - ' &#8C8C8C- &#FF5555Свечение (00:30)'
+    - ' &#8C8C8C- &#FF5555Слепота (00:01)'
+    - ''
+    - '&#AAAAAAЧем ближе цель, тем дольше'
+    - '&#AAAAAAдлительность эффектов'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  item_10:
+    slot: 10
+    material: ENDER_EYE
+    display_name: '&#00E45D[&#00D971★&#00CE86]&#00C29A &#00B7AEД&#00ACC2е&#00A1D7з&#0095EBо&#008AFFр&#1479F7и&#2868F0е&#3C56E8н&#5145E1т&#6534D9а&#7923D1ц&#8D11CAи&#A100C2я'
+    lore:
+    - '&#555555●&#8C8C8C &#AAAAAAКаст: &#5555FFЗвуковая волна'
+    - '&#555555●&#8C8C8C &#AAAAAAРадиус: &#5555FF10 блоков'
+    - ''
+    - '&#555555●&#8C8C8C &#AAAAAAЭффекты для противников:'
+    - ' &#8C8C8C- &#FF5555Иссушение III (00:10)'
+    - ' &#8C8C8C- &#FF5555Замедление V (00:05)'
+    - ' &#8C8C8C- &#FF5555Утомление V (00:05)'
+    - ' &#8C8C8C- &#FF5555Слепота (00:03)'
+    - ' &#8C8C8C- &#FF5555Тошнота (00:03)'
+    - ''
+    - '&#AAAAAAЧем ближе цель, тем дольше'
+    - '&#AAAAAAдлительность эффектов'
+    enchantments:
+    - KNOCKBACK;1
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  arrow:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]'
+    - '[player] kits'
+    right_click_commands:
+    - '[close]'
+    - '[player] kits'

@@ -1,0 +1,18 @@
+{
+  "issue": "CVE-2021-0341",
+  "upstream": "https://github.com/square/okhttp/pull/6741",
+  "source_license": "MIT for mcdev.su patching utility; original OkHttp Apache-2.0 remains",
+  "changes": [
+    {
+      "path": "plugins/LuckPerms/libs/okhttp-3.14.9.jar",
+      "before_sha256": "2570fab55515cbf881d7a4ceef49fc515490bc027057e666776a2832465aeca0",
+      "sha256": "a1effd0b8d2d2c6afb9333734cb480c3ae1ebacd37b598621d2ebf38b4a7d6a8"
+    },
+    {
+      "path": "plugins/LuckPerms/libs/okhttp-3.14.9-remapped.jar",
+      "before_sha256": "b4c02d81ea02340ff4fabf61462dfeb492558c01b026241b995a599bbcdb1dfa",
+      "sha256": "73501d80fa1b4e414f2b0a0c85468d479345394fe71933e21b11d04861aa9d0c"
+    }
+  ],
+  "regression": "28 isolated checks PASS; ClamAV/MCA delta PASS; actual Linux starter/LuckPerms enable PASS"
+}

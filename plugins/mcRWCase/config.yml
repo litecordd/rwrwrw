@@ -1,0 +1,2455 @@
+menu:
+  donate:
+    openGui:
+      title: '&fꈁꀀꈂꍅꈂꀁ§0ꈃꄖ&r'
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&6&lДОНАТ НИЖЕ ИМЕЮЩЕГОСЯ НЕ ВЫДАЁТСЯ!'
+          - ''
+          - '&7Открыв этот кейс, вы &eгарантированно получите'
+          - '&7случайный &eдонат &7на сервере.'
+          - '&7У нас нет подкрутки, только &eчестный рандом'
+          - ''
+          - '&e&lВнимание! &7Это &6Бесплатный легендарный кейс&7.'
+          - '&7Отсюда можно выбить уникальную привилегию!'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  money:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&7Открыв этот кейс, вы &eгарантированно получите'
+          - '&7случайное количество &eмонет &7на сервере. У нас'
+          - '&7Нет подкрутки, только &eчестный рандом'
+          - ''
+          - '&e&lВнимание! &7Шансы в кейсах увеличены.'
+          - '&7У вас есть &eвозможность &7получить много'
+          - '&7денег за сущие копейки!'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  riliks:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&7Открыв этот кейс, вы &eгарантированно получите'
+          - '&7какое-то количество &eрилликов &7на сервере. У нас'
+          - '&7Нет подкрутки, только &eчестный рандом'
+          - ''
+          - '&e&lВнимание! &7Шансы в кейсах увеличены.'
+          - '&7У вас есть &eвозможность &7получить большое'
+          - '&7кол-во рилликов за сущие копейки!'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  sriliks:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&7Открыв этот кейс, вы &eгарантированно получите'
+          - '&7огромное количество &eрилликов &7на сервере. У нас'
+          - '&7Нет подкрутки, только &eчестный рандом'
+          - ''
+          - '&e&lВнимание! &7Шансы в кейсах увеличены.'
+          - '&7У вас есть &eвозможность &7получить гору'
+          - '&7рилликов за сущие копейки!'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  sdonate:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&6&lДОНАТ НИЖЕ ИМЕЮЩЕГОСЯ НЕ ВЫДАЁТСЯ!'
+          - ''
+          - '&7Открыв этот кейс, вы &eгарантированно получите'
+          - '&7Одну из &eначальных/средних привилегий &7на сервере.'
+          - '&7У нас нет подкрутки, только &eчестный рандом'
+          - ''
+          - '&e&lВнимание! &7Шансы в кейсах увеличены.'
+          - '&7У вас есть &eвозможность &7получить крутой'
+          - '&7донат за сущие копейки!'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  legendary:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&6&lДОНАТ НИЖЕ ИМЕЮЩЕГОСЯ НЕ ВЫДАЁТСЯ!'
+          - ''
+          - '&7Открыв этот кейс, вы &eгарантированно получите'
+          - '&7Одну из &eэлитных привилегий&7 на сервере.'
+          - '&7У нас нет подкрутки, только &eчестный рандом'
+          - ''
+          - '&e&lВнимание! &7Шансы в кейсах увеличены.'
+          - '&7У вас есть &eвозможность &7получить топ'
+          - '&7донат за сущие копейки!'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  kits:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&7Открыв этот кейс, вы &eгарантированно получите'
+          - '&7Один из &eкитов&7 на сервере. У нас'
+          - '&7Нет подкрутки, только &eчестный рандом'
+          - ''
+          - '&e&lВнимание! &7Шансы в кейсах увеличены.'
+          - '&7У вас есть &eвозможность &7получить крутой'
+          - '&7набор за сущие копейки!'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  allornothing:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&7Открыв этот кейс, вы &cрискуете всем&7.'
+          - '&7Шанс выбить &c&lОПКУ&7 всего &c1%&7.'
+          - '&7В остальных &c99%&7 случаев вам выпадет &4Ничего&7.'
+          - '&7У нас нет подкрутки, только &eчестный рандом'
+          - ''
+          - '&e&lВнимание! &7Испытай удачу.'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  easter:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&6Открыть Кейс Lime'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&a&lКЕЙС LIME'
+          - '&7Уникальный праздничный кейс,'
+          - '&7доступный только в &eПасху&7.'
+          - ''
+          - '&7Его можно получить, &eсобрав все яйца'
+          - '&7на &eспавне &7во время ивента.'
+          - ''
+          - '&7Открыв этот кейс, вы можете получить'
+          - '&eлюбой донат-предмет &7с сервера!'
+          - ''
+          - '&6&lШанс на эксклюзив!'
+          - '&7Также у вас есть возможность выбить'
+          - '&7уникальный донат &f&fꕡ&7!'
+          - ''
+          - '&7Без подкрутки — &eчестный рандом&7.'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+  summer:
+    openGui:
+      title: §fꈁꀀꈂꍅꈂꀁ§r§0ꈃꄖ§r
+      items:
+        openCaseItem:
+          slot:
+          - 12
+          - 13
+          - 14
+          - 21
+          - 22
+          - 23
+          - 30
+          - 31
+          - 32
+          item: STRUCTURE_VOID
+          modelData: 10000
+          title: '&eОткрыть Летний Кейс'
+          lore:
+          - '&7Количество кейсов: &e&l%keys%'
+          - ''
+          - '&7Открыв этот кейс, вы &eгарантированно получите'
+          - '&7случаный &eценный предмет &7на сервере. У нас'
+          - '&7Нет подркутки, только &eчестный предмет'
+          - ''
+          - '&e&lВнимание! &7Шансы в кейсах увеличены.'
+          - '&7У вас есть &eвозможность &7получить крутой'
+          - '&7предмет за сущие копейки!'
+          - ''
+          - '&fПокупка &8> &6&lmcdev.su'
+dataBaseType: SQLite
+host: 127.0.0.1
+port: 3306
+schema: reallyworld
+username: ''
+password: ''
+hideHolograms: false
+holograms:
+  donate:
+  - '&7&k||| &2&lБЕСПЛАТНЫЙ ЛЕГЕНДАРНЫЙ КЕЙС &7&k|||'
+  money:
+  - '&7&k||| &5&lКЕЙС С ВАЛЮТОЙ &7&k|||'
+  riliks:
+  - '&7&k||| &e&lКЕЙС С РИЛЛИКАМИ &7&k|||'
+  sriliks:
+  - '&7&k||| &6&lСУПЕР КЕЙС С РИЛЛИКАМИ &7&k|||'
+  legendary:
+  - '&7&k||| &1&lЛЕГЕНДАРНЫЙ КЕЙС &7&k|||'
+  sdonate:
+  - '&7&k||| &b&lСУПЕР ДОНАТ КЕЙС &7&k|||'
+  kits:
+  - '&7&k||| &4&lКЕЙС С КИТАМИ &7&k|||'
+  allornothing:
+  - '&7&k||| {#FF7777}КЕЙС ВСЁ ИЛИ НИЧЕГО{/#8B0000} &7&k|||'
+  easter:
+  - '&7&k||| &a&lКЕЙС LIME &7&k|||'
+  summer:
+  - '&7&k||| &6&lЛЕТНИЙ КЕЙС &7&k|||'
+messages:
+  config_reloaded:
+  - '&6Кейсы &7» &fКонфиг перезагружен!'
+  case_open:
+  - ''
+  case_reserved:
+  - '&6Кейсы &7» &cЭтот кейс открывает кто-то другой'
+  not_keys:
+  - '&6Кейсы &7» &cУ вас нет ключей от этого кейса'
+  takeCase:
+  - '&6Кейсы &7» &fВы забрали у игрока &7%player% &6%amount% &fключей от кейса &6%case%'
+  setCase:
+  - '&6Кейсы &7» &fУ игрока &7%player% &fдобавлено &6%amount% &fкейсов типа &6%case%'
+  lookCase:
+  - '&6Кейсы &7» &fУ игрока &7%player% &fобнаружены кейсы &6%case% &fв количестве
+    &6%amount%'
+  not_permission:
+  - '&6Кейсы &7» &cУ вас не найдено прав на действие!'
+  givedCases:
+  - '&6Кейсы &7» &fВы получили &6%amount% &fкейсов типа &6%case%'
+cases:
+  donate:
+    title: donate
+    type: nogui
+    itemSlot: HEAD
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 68
+      y: 36
+      z: 0
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 5
+    rabbit:
+      title: '&6&lTIGER'
+      material: ORANGE_SHULKER_BOX
+      chance: 55
+      command:
+      - lp user %player% parent add tiger
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lTIGER
+      - bc;&6 ꐁ &fОткрыв &aБесплатный легендарный кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    bunny:
+      title: '&0&lBUNNY'
+      material: BLACK_SHULKER_BOX
+      chance: 30
+      command:
+      - lp user %player% parent add bunny
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &0&lBUNNY
+      - bc;&6 ꐁ &fОткрыв &aБесплатный легендарный кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    cobra:
+      title: '&2&lHYDRA'
+      material: LIME_SHULKER_BOX
+      chance: 15
+      command:
+      - lp user %player% parent add hydra
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lHYDRA
+      - bc;&6 ꐁ &fОткрыв &aБесплатный легендарный кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  money:
+    title: money
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 68
+      y: 36
+      z: 3
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 8
+    15000:
+      title: §x§F§B§E§B§0§8§l1§x§F§B§E§B§0§8§l5§x§F§B§E§B§0§8§l.§x§F§B§E§B§0§8§l0§x§F§B§E§B§0§8§l0§x§F§B§E§B§0§8§l0
+        &fꐂ
+      material: GOLD_INGOT
+      chance: 300
+      command:
+      - eco give %player% 15000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл §x§F§B§E§B§0§8§l1§x§F§B§E§B§0§8§l5§x§F§B§E§B§0§8§l.§x§F§B§E§B§0§8§l0§x§F§B§E§B§0§8§l0§x§F§B§E§B§0§8§l0
+        &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    25000:
+      title: §x§A§9§F§B§0§8§l2§x§A§9§F§B§0§8§l5§x§A§9§F§B§0§8§l.§x§A§9§F§B§0§8§l0§x§A§9§F§B§0§8§l0§x§A§9§F§B§0§8§l0
+        &fꐂ
+      material: GOLD_INGOT
+      chance: 250
+      command:
+      - eco give %player% 25000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл §x§A§9§F§B§0§8§l2§x§A§9§F§B§0§8§l5§x§A§9§F§B§0§8§l.§x§A§9§F§B§0§8§l0§x§A§9§F§B§0§8§l0§x§A§9§F§B§0§8§l0
+        &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    50000:
+      title: §x§6§E§F§B§0§8§l5§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l.§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l0
+        &fꐂ
+      material: GOLD_INGOT
+      chance: 180
+      command:
+      - eco give %player% 50000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл §x§6§E§F§B§0§8§l5§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l.§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l0
+        &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    75000:
+      title: §x§6§E§F§B§0§8§l7§x§6§E§F§B§0§8§l5§x§6§E§F§B§0§8§l.§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l0
+        &fꐂ
+      material: GOLD_INGOT
+      chance: 120
+      command:
+      - eco give %player% 75000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл §x§6§E§F§B§0§8§l7§x§6§E§F§B§0§8§l5§x§6§E§F§B§0§8§l.§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l0§x§6§E§F§B§0§8§l0
+        &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    150000:
+      title: §x§F§B§A§6§0§8§l1§x§F§B§A§6§0§8§l5§x§F§B§A§6§0§8§l0§x§F§B§A§6§0§8§l.§x§F§B§A§6§0§8§l0§x§F§B§A§6§0§8§l0§x§F§B§A§6§0§8§l0
+        &fꐂ
+      material: GOLD_INGOT
+      chance: 80
+      command:
+      - eco give %player% 150000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл §x§F§B§A§6§0§8§l1§x§F§B§A§6§0§8§l5§x§F§B§A§6§0§8§l0§x§F§B§A§6§0§8§l.§x§F§B§A§6§0§8§l0§x§F§B§A§6§0§8§l0§x§F§B§A§6§0§8§l0
+        &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    250000:
+      title: §x§F§B§8§8§0§8§l2§x§F§B§8§8§0§8§l5§x§F§B§8§8§0§8§l0§x§F§B§8§8§0§8§l.§x§F§B§8§8§0§8§l0§x§F§B§8§8§0§8§l0§x§F§B§8§8§0§8§l0
+        &fꐂ
+      material: GOLD_INGOT
+      chance: 40
+      command:
+      - eco give %player% 250000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл §x§F§B§8§8§0§8§l2§x§F§B§8§8§0§8§l5§x§F§B§8§8§0§8§l0§x§F§B§8§8§0§8§l.§x§F§B§8§8§0§8§l0§x§F§B§8§8§0§8§l0§x§F§B§8§8§0§8§l0
+        &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    500000:
+      title: §x§F§B§0§8§0§8§l5§x§F§B§0§8§0§8§l0§x§F§B§0§8§0§8§l0§x§F§B§0§8§0§8§l.§x§F§B§0§8§0§8§l0§x§F§B§0§8§0§8§l0§x§F§B§0§8§0§8§l0
+        &fꐂ
+      material: GOLD_INGOT
+      chance: 25
+      command:
+      - eco give %player% 500000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл §x§F§B§0§8§0§8§l5§x§F§B§0§8§0§8§l0§x§F§B§0§8§0§8§l0§x§F§B§0§8§0§8§l.§x§F§B§0§8§0§8§l0§x§F§B§0§8§0§8§l0§x§F§B§0§8§0§8§l0
+        &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    1000000:
+      title: §x§E§4§0§8§F§B§l1§x§E§4§0§8§F§B§l.§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l.§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l0
+        &fꐂ
+      material: GOLD_INGOT
+      chance: 10
+      command:
+      - eco give %player% 1000000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл §x§E§4§0§8§F§B§l1§x§E§4§0§8§F§B§l.§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l.§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l0§x§E§4§0§8§F§B§l0
+        &fꐂ
+      - bc;&6 ꐁ &fОткрыв &aКейс с валютой
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  riliks:
+    title: riliks
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 68
+      y: 36
+      z: -3
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 14
+    10:
+      title: '&a&l10 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 1000
+      command:
+      - p give %player% 10
+    30:
+      title: '&a&l30 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 900
+      command:
+      - p give %player% 30
+    45:
+      title: '&a&l45 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 800
+      command:
+      - p give %player% 45
+    60:
+      title: '&6&l60 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 700
+      command:
+      - p give %player% 60
+    80:
+      title: '&6&l80 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 600
+      command:
+      - p give %player% 80
+    100:
+      title: '&6&l100 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 500
+      command:
+      - p give %player% 100
+    150:
+      title: '&6&l150 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 400
+      command:
+      - p give %player% 150
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&l150 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    300:
+      title: '&c&l300 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 3000
+      command:
+      - p give %player% 300
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l300 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    500:
+      title: '&c&l500 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 2500
+      command:
+      - p give %player% 500
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l500 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    1000:
+      title: '&c&l1000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 2000
+      command:
+      - p give %player% 1000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l1000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    2000:
+      title: '&c&l2000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 1500
+      command:
+      - p give %player% 2000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l2000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    3000:
+      title: '&4&l3000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 15
+      command:
+      - p give %player% 3000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l3000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    6000:
+      title: '&4&l6000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 5
+      command:
+      - p give %player% 6000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l6000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    15000:
+      title: '&4&l15000 &fꐃ'
+      material: GOLD_NUGGET
+      chance: 2
+      command:
+      - p give %player% 15000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l15000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &aКейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  sriliks:
+    title: sriliks
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 65
+      y: 36
+      z: -3
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 7
+    500:
+      title: '&c&l500 &fꐃ'
+      material: GOLD_BLOCK
+      chance: 1500
+      command:
+      - p give %player% 500
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l500 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &eСупер кейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    1000:
+      title: '&c&l1000 &fꐃ'
+      material: GOLD_BLOCK
+      chance: 1200
+      command:
+      - p give %player% 1000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&l1000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &eСупер кейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    3000:
+      title: '&4&l3000 &fꐃ'
+      material: GOLD_BLOCK
+      chance: 800
+      command:
+      - p give %player% 3000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l3000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &eСупер кейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    6000:
+      title: '&4&l6000 &fꐃ'
+      material: GOLD_BLOCK
+      chance: 400
+      command:
+      - p give %player% 6000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l6000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &eСупер кейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    15000:
+      title: '&4&l15000 &fꐃ'
+      material: GOLD_BLOCK
+      chance: 150
+      command:
+      - p give %player% 15000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l15000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &eСупер кейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    30000:
+      title: '&4&l30000 &fꐃ'
+      material: GOLD_BLOCK
+      chance: 50
+      command:
+      - p give %player% 30000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l30000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &eСупер кейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    50000:
+      title: '&4&l50000 &fꐃ'
+      material: GOLD_BLOCK
+      chance: 10
+      command:
+      - p give %player% 50000
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&l50000 &fꐃ
+      - bc;&6 ꐁ &fОткрыв &eСупер кейс с рилликами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  sdonate:
+    title: sdonate
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 65
+      y: 36
+      z: 9
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 4
+    rabbit:
+      title: '&f&lRABBIT'
+      material: WHITE_SHULKER_BOX
+      chance: 45
+      command:
+      - lp user %player% parent add rabbit
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lRABBIT
+      - bc;&6 ꐁ &fОткрыв &cСУПЕР ДОНАТНЫЙ КЕЙС
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    tiger:
+      title: '&6&lTIGER'
+      material: ORANGE_SHULKER_BOX
+      chance: 30
+      command:
+      - lp user %player% parent add tiger
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lTIGER
+      - bc;&6 ꐁ &fОткрыв &cСУПЕР ДОНАТНЫЙ КЕЙС
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    hydra:
+      title: '&2&lHYDRA'
+      material: GREEN_SHULKER_BOX
+      chance: 15
+      command:
+      - lp user %player% parent add hydra
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lHYDRA
+      - bc;&6 ꐁ &fОткрыв &cСУПЕР ДОНАТНЫЙ КЕЙС
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    dhelper:
+      title: '&6&lDHELPER'
+      material: YELLOW_SHULKER_BOX
+      chance: 10
+      command:
+      - lp user %player% parent add dhelper
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lDHELPER
+      - bc;&6 ꐁ &fОткрыв &cСУПЕР ДОНАТНЫЙ КЕЙС
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  legendary:
+    title: legendary
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 67
+      y: 36
+      z: 6
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 4
+    god:
+      title: '&6&lGOD'
+      material: ORANGE_SHULKER_BOX
+      chance: 45
+      command:
+      - lp user %player% parent add god
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lGOD
+      - bc;&6 ꐁ &fОткрыв &cЛЕГЕНДАРНЫЙ КЕЙС
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pegas:
+      title: '&e&lPEGAS'
+      material: YELLOW_SHULKER_BOX
+      chance: 35
+      command:
+      - lp user %player% parent add pegas
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lPEGAS
+      - bc;&6 ꐁ &fОткрыв &cЛЕГЕНДАРНЫЙ КЕЙС
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    angel:
+      title: '&d&lANGEL'
+      material: MAGENTA_SHULKER_BOX
+      chance: 15
+      command:
+      - lp user %player% parent add grok
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lANGEL
+      - bc;&6 ꐁ &fОткрыв &cЛЕГЕНДАРНЫЙ КЕЙС
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    prime:
+      title: '&6&lPRIME'
+      material: ORANGE_SHULKER_BOX
+      chance: 5
+      command:
+      - lp user %player% parent add santa
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lPRIME
+      - bc;&6 ꐁ &fОткрыв &cЛЕГЕНДАРНЫЙ КЕЙС
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  kits:
+    title: kits
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 65
+      y: 36
+      z: -9
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 17
+    kitstart:
+      title: '&7Начальный набор'
+      material: LIGHT_GRAY_SHULKER_BOX
+      chance: 4000
+      command:
+      - kit start %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Начальный набор
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kithero:
+      title: '&7Набор &9&lHERO'
+      material: BLUE_SHULKER_BOX
+      chance: 2500
+      command:
+      - kit hero %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &9&lHERO
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kittitan:
+      title: '&7Набор &e&lTITAN'
+      material: YELLOW_SHULKER_BOX
+      chance: 1500
+      command:
+      - kit titan %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &e&lTITAN
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitavenger:
+      title: '&7Набор &a&lAVENGER'
+      material: LIME_SHULKER_BOX
+      chance: 800
+      command:
+      - kit avenger %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &a&lAVENGER
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitoverlord:
+      title: '&7Набор &b&lOVERLORD'
+      material: LIGHT_BLUE_SHULKER_BOX
+      chance: 400
+      command:
+      - kit overlord %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &b&lOVERLORD
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitmagister:
+      title: '&7Набор &6&lMAGISTER'
+      material: ORANGE_SHULKER_BOX
+      chance: 250
+      command:
+      - kit magister %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &6&lMAGISTER
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitimperator:
+      title: '&7Набор &c&lIMPERATOR'
+      material: RED_SHULKER_BOX
+      chance: 150
+      command:
+      - kit imperator %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &c&lIMPERATOR
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitdragon:
+      title: '&7Набор &d&lDRAGON'
+      material: MAGENTA_SHULKER_BOX
+      chance: 100
+      command:
+      - kit dragon %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &d&lDRAGON
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitbull:
+      title: '&7Набор &5&lBULL'
+      material: BROWN_SHULKER_BOX
+      chance: 75
+      command:
+      - kit bull %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &5&lBULL
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitrabbit:
+      title: '&7Набор &f&lRABBIT'
+      material: WHITE_SHULKER_BOX
+      chance: 50
+      command:
+      - kit rabbit %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &f&lRABBIT
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kittiger:
+      title: '&7Набор &6&lTIGER'
+      material: ORANGE_SHULKER_BOX
+      chance: 35
+      command:
+      - kit tiger %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &6&lTIGER
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitdhelper:
+      title: '&7Набор &6&lDHELPER'
+      material: ORANGE_SHULKER_BOX
+      chance: 25
+      command:
+      - kit dhelper %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &6&lDHELPER
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitbunny:
+      title: '&7Набор &0&lBUNNY'
+      material: BLACK_SHULKER_BOX
+      chance: 15
+      command:
+      - kit bunny %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &0&lBUNNY
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kithydra:
+      title: '&7Набор &2&lHYDRA'
+      material: GREEN_SHULKER_BOX
+      chance: 10
+      command:
+      - kit hydra %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &2&lHYDRA
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitcobra:
+      title: '&7Набор &a&lCOBRA'
+      material: LIME_SHULKER_BOX
+      chance: 6
+      command:
+      - kit cobra %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &a&lCOBRA
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitgod:
+      title: '&7Набор &6&lGOD'
+      material: ORANGE_SHULKER_BOX
+      chance: 3
+      command:
+      - kit god %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &6&lGOD
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    kitvampire:
+      title: '&7Набор &c&lVAMPIRE'
+      material: RED_SHULKER_BOX
+      chance: 1
+      command:
+      - kit vampire %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7Набор &c&lVAMPIRE
+      - bc;&6 ꐁ &fОткрыв &aКейс с китами
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  allornothing:
+    title: allornothing
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 65
+      y: 36
+      z: 12
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 6
+    op:
+      title: '&6&lДРАКОН'
+      material: DRAGON_HEAD
+      chance: 1
+      command:
+      - lp user %player% parent add dragon
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fсорвал джекпот и выиграл &6&lДРАКОНА!
+      - bc;&6 ꐁ &fОткрыв кейс &4Всё или ничего
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    nothing:
+      title: '&7Ничего'
+      material: BARRIER
+      chance: 99
+      command:
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fсорвал джекпот и выиграл &7Ничего!
+      - bc;&6 ꐁ &fОткрыв кейс &4Всё или ничего
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  easter:
+    title: easter
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 65
+      y: 36
+      z: 15
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 25
+    angel_temp:
+      title: '&d&lANGEL &e(25д)'
+      material: MAGENTA_SHULKER_BOX
+      chance: 80
+      command:
+      - lp user %player% parent addtemp grok 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lANGEL &e(25д)
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    angel_perm:
+      title: '&d&lANGEL'
+      material: MAGENTA_SHULKER_BOX
+      chance: 20
+      command:
+      - lp user %player% parent add grok
+      - bc;&6 ꐁ
+      - 'bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lANGEL '
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    rabbit:
+      title: '&f&lRABBIT'
+      material: WHITE_SHULKER_BOX
+      chance: 10
+      command:
+      - lp user %player% parent add rabbit
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ЭКСКЛЮЗИВ &f&lRABBIT
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    god:
+      title: '&6&lGOD'
+      material: ORANGE_SHULKER_BOX
+      chance: 40
+      command:
+      - lp user %player% parent add god
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lGOD
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ironman_head:
+      title: '&e&lГолова Железного Человека'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give иронман %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lГолову Железного Человека
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    superman_power:
+      title: '&b&lСила СуперМена'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give супермен %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lСилу СуперМена
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    batman_head:
+      title: '&8&lГолова БетМена'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give бетмен %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &8&lГолову БетМена
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    spider_head:
+      title: '&c&lГолова Человека-Паука'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give паук %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lГолову Человека-Паука
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    hulk_head:
+      title: '&2&lГолова Халка'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give халк %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lГолову Халка
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    thor_head:
+      title: '&b&lГолова Тора'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give тор %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lГолову Тора
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    rabbit_head:
+      title: '&7&lГолова Кролика'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give голова_кролика %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7&lГолову Кролика
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    easter_sword:
+      title: '&d&lПасхальный Меч'
+      material: NETHERITE_SWORD
+      chance: 120
+      command:
+      - ik give пасхальный_меч %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lПасхальный Меч
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    easter_axe:
+      title: '&d&lПасхальный Топор'
+      material: NETHERITE_AXE
+      chance: 120
+      command:
+      - ik give пасхальный_топор %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lПасхальный Топор
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_wisdom:
+      title: '&6Чародейская книга (Мудрец)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants WISDOM_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Мудрец)
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_drill:
+      title: '&6Чародейская книга (Бур)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants DRILL_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Бур)
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_woodcutter:
+      title: '&6Чародейская книга (Лесник)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants WOODCUTTER_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Лесник)
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_lightner:
+      title: '&6Чародейская книга (Светлячок)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants LIGHTNER_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Светлячок)
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_telepation:
+      title: '&6Чародейская книга (Телепатия)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants TELEPATION_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Телепатия)
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_stealer:
+      title: '&6Чародейская книга (Грабитель)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants STEALER_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Грабитель)
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    farm_ball:
+      title: '&aШар огородника'
+      material: SLIME_BALL
+      chance: 150
+      command:
+      - mcrwitems FARM_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &aШар огородника
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    brew_2:
+      title: '&fЗельеварка &62 уровня'
+      material: BREWING_STAND
+      chance: 150
+      command:
+      - mcrwfurnace %player% BREWING_STAND 2
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fЗельеварку &62 уровня
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    brew_3:
+      title: '&fЗельеварка &63 уровня'
+      material: BREWING_STAND
+      chance: 100
+      command:
+      - mcrwfurnace %player% BREWING_STAND 3
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fЗельеварку &63 уровня
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    brew_4:
+      title: '&fЗельеварка &64 уровня'
+      material: BREWING_STAND
+      chance: 75
+      command:
+      - mcrwfurnace %player% BREWING_STAND 4
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fЗельеварку &64 уровня
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    furnace_speed:
+      title: '&5Скоростная Печь'
+      material: FURNACE
+      chance: 150
+      command:
+      - mcrwfurnace %player% FURNACE SPEED
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Скоростную Печь
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    furnace_lucky:
+      title: '&5Везучая Печь'
+      material: FURNACE
+      chance: 150
+      command:
+      - mcrwfurnace %player% FURNACE LUCKY
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Везучую Печь
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    furnace_combo:
+      title: '&5Комбинированая Печь'
+      material: FURNACE
+      chance: 75
+      command:
+      - mcrwfurnace %player% FURNACE COMBINATION
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Комбинированую Печь
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    smoker_speed:
+      title: '&5Скоростная Коптильня'
+      material: SMOKER
+      chance: 150
+      command:
+      - mcrwfurnace %player% SMOKER SPEED
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Скоростную Коптильню
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    smoker_lucky:
+      title: '&5Везучая Коптильня'
+      material: SMOKER
+      chance: 150
+      command:
+      - mcrwfurnace %player% SMOKER LUCKY
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Везучую Коптильню
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    smoker_combo:
+      title: '&5Комбинированая Коптильня'
+      material: SMOKER
+      chance: 75
+      command:
+      - mcrwfurnace %player% SMOKER COMBINATION
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Комбинированую Коптильню
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    blast_speed:
+      title: '&5Скоростная Плавильня'
+      material: BLAST_FURNACE
+      chance: 150
+      command:
+      - mcrwfurnace %player% BLAST_FURNACE SPEED
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Скоростную Плавильню
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    blast_lucky:
+      title: '&5Везучая Плавильня'
+      material: BLAST_FURNACE
+      chance: 150
+      command:
+      - mcrwfurnace %player% BLAST_FURNACE LUCKY
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Везучую Плавильню
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    blast_combo:
+      title: '&5Комбинированая Плавильня'
+      material: BLAST_FURNACE
+      chance: 75
+      command:
+      - mcrwfurnace %player% BLAST_FURNACE COMBINATION
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Комбинированую Плавильню
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_titan:
+      title: '&e&lБроня Титанов'
+      material: POTION
+      chance: 150
+      command:
+      - give %player% potion 1 name:&e&lБроня_Титанов color:255,255,85 effect:DAMAGE_RESISTANCE
+        power:3 duration:45 effect:FIRE_RESISTANCE power:1 duration:500 effect:INVISIBILITY
+        power:1 duration:60 effect:LUCK power:4 duration:200
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lБроня Титанов
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_hulk:
+      title: '&a&lРадиация ХАЛКА'
+      material: POTION
+      chance: 150
+      command:
+      - give %player% potion 1 name:&a&lРадиация_ХАЛКА color:85,255,85 effect:INCREASE_DAMAGE
+        power:3 duration:50 effect:JUMP power:1 duration:35 effect:REGENERATION power:1
+        duration:15
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&lРадиация ХАЛКА
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_kript:
+      title: '&2&lКриптонит'
+      material: SPLASH_POTION
+      chance: 150
+      command:
+      - give %player% splash_potion 1 name:&2&lКриптонит color:0,170,0 effect:SLOW_DIGGING
+        power:1 duration:15 effect:HARM power:1 duration:1 effect:CONFUSION power:1
+        duration:90
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lКриптонит
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_thor:
+      title: '&d&lЛечение Тора'
+      material: POTION
+      chance: 150
+      command:
+      - give %player% potion 1 name:&d&lЛечение_Тора color:255,85,255 effect:INCREASE_DAMAGE
+        power:1 duration:50 effect:HEAL power:3 duration:1 effect:REGENERATION power:1
+        duration:25 effect:HEALTH_BOOST power:1 duration:60
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЛечение Тора
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_spider:
+      title: '&c&lПаучья Сила'
+      material: POTION
+      chance: 150
+      command:
+      - give %player% potion 1 name:&c&lПаучья_Сила color:255,85,85 effect:SPEED power:2
+        duration:120 effect:INCREASE_DAMAGE power:2 duration:120 effect:FIRE_RESISTANCE
+        power:1 duration:800
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lПаучья Сила
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_discord:
+      title: '&4&lФлакон Раздора'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionEffects:[{Id:5b,Duration:1200,Amplifier:2b},{Id:2b,Duration:1800,Amplifier:0b},{Id:10b,Duration:300,Amplifier:0b}],display:{Name:'{"text":"Флакон
+        Раздора","color":"dark_red","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&lФлакон Раздора
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_abyss:
+      title: '&c&lЗелье Бездны'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionEffects:[{Id:5b,Duration:900,Amplifier:2b},{Id:1b,Duration:900,Amplifier:2b},{Id:12b,Duration:9600,Amplifier:2b},{Id:19b,Duration:900,Amplifier:0b}],display:{Name:'{"text":"Зелье
+        Бездны","color":"red","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lЗелье Бездны
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_healer:
+      title: '&d&lЗелье Целителя'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionColor:10398390,CustomPotionEffects:[{Id:21b,Duration:600,Amplifier:2b},{Id:1b,Duration:1600,Amplifier:0b},{Id:10b,Duration:300,Amplifier:2b},{Id:4b,Duration:300,Amplifier:3b}],display:{Name:'{"text":"Зелье
+        Целителя","color":"light_purple","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЗелье Целителя
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_random:
+      title: '&b&lРандомное зелье'
+      material: POTION
+      chance: 200
+      command:
+      - mcrwitems RANDOM_POTION %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lРандомное зелье
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_wind:
+      title: '&6Быстрее ветра'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:25b,Duration:240,Amplifier:1b}],display:{Name:'{"text":"Быстрее
+        ветра","color":"gold","italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Быстрее ветра
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_rift:
+      title: '&5&lЗелье Разлома'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:12b,Duration:12000,Amplifier:0b},{Id:14b,Duration:4800,Amplifier:0b},{Id:17b,Duration:600,Amplifier:3b},{Id:5b,Duration:1800,Amplifier:0b},{Id:1b,Duration:1800,Amplifier:0b}],display:{Name:'{"text":"Зелье
+        Разлома","color":"dark_purple","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lЗелье Разлома
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_harmony:
+      title: '&d&lЗелье Гармонии'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:21b,Duration:340,Amplifier:2b},{Id:10b,Duration:340,Amplifier:2b},{Id:11b,Duration:600,Amplifier:0b},{Id:28b,Duration:600,Amplifier:0b}],display:{Name:'{"text":"Зелье
+        Гармонии","color":"light_purple","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЗелье Гармонии
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_harm:
+      title: '&6Стрела мгновенного урона'
+      material: TIPPED_ARROW
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:tipped_arrow{CustomPotionColor:4393226,CustomPotionEffects:[{Id:7b,Duration:1,Amplifier:1b}],display:{Name:'{"text":"Обработанная
+        стрела","color":"gold","italic":false}'}} 2
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Стрелу мгновенного урона
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_grav:
+      title: '&6Гравитационная стрела'
+      material: TIPPED_ARROW
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:tipped_arrow{CustomPotionColor:13565951,CustomPotionEffects:[{Id:25b,Duration:240,Amplifier:1b}],display:{Name:'{"text":"Гравитационная
+        стрела","color":"gold","italic":false}'}} 8
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Гравитационную стрелу
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_frost:
+      title: '&bСтрела обморожения'
+      material: TIPPED_ARROW
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:tipped_arrow{CustomPotionColor:6194030,CustomPotionEffects:[{Id:15b,Duration:80,Amplifier:0b},{Id:2b,Duration:80,Amplifier:0b}],display:{Name:'{"text":"Стрела
+        обморожения","color":"aqua","italic":false}'}} 8
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &bСтрелу обморожения
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_storm:
+      title: '&b&lСтрела Бури'
+      material: TIPPED_ARROW
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:tipped_arrow{CustomPotionColor:6633293,CustomPotionEffects:[{Id:9b,Duration:240,Amplifier:0b},{Id:10b,Duration:200,Amplifier:0b},{Id:15b,Duration:240,Amplifier:0b},{Id:4b,Duration:240,Amplifier:0b}],display:{Name:'{"text":"Стрела
+        Бури","color":"aqua","bold":true,"italic":false}'}} 8
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lСтрелу Бури
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_cleric:
+      title: '&f&lКлирик &7(x2)'
+      material: ARROW
+      chance: 100
+      command:
+      - mcrwitems CLEAR_ARROW %player%
+      - mcrwitems CLEAR_ARROW %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lСтрелу Клирик (x2)
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_fire:
+      title: '&c&lШар Огня'
+      material: PLAYER_HEAD
+      modelData: 5003
+      chance: 150
+      command:
+      - mcrwitems FIRE_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lШар Огня
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_water:
+      title: '&9&lШар Воды'
+      material: PLAYER_HEAD
+      modelData: 5005
+      chance: 150
+      command:
+      - mcrwitems WATER_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &9&lШар Воды
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_earth:
+      title: '&6&lШар Земли'
+      material: PLAYER_HEAD
+      modelData: 5002
+      chance: 150
+      command:
+      - mcrwitems EARTH_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lШар Земли
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_light:
+      title: '&e&lШар Света'
+      material: PLAYER_HEAD
+      modelData: 5004
+      chance: 150
+      command:
+      - mcrwitems LIGHT_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lШар Света
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_harmony:
+      title: '&d&lШар Порядка'
+      material: PLAYER_HEAD
+      modelData: 5006
+      chance: 150
+      command:
+      - mcrwitems HARMONY_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lШар Порядка
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_chaos:
+      title: '&5&lШар Хаоса'
+      material: PLAYER_HEAD
+      modelData: 5007
+      chance: 150
+      command:
+      - mcrwitems CHAOS_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lШар Хаоса
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_air:
+      title: '&f&lШар Воздуха'
+      material: PLAYER_HEAD
+      modelData: 5001
+      chance: 150
+      command:
+      - mcrwitems AIR_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lШар Воздуха
+      - bc;&6 ꐁ &fОткрыв &aПасхальный Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+  summer:
+    title: summer
+    type: nogui
+    animation_direction: X
+    location:
+      world: world_spawn
+      x: 68
+      y: 36
+      z: 12
+    animation_info:
+      sound: UI_BUTTON_CLICK
+      endSound: ENTITY_ITEM_PICKUP
+      radius: 1.5
+      rotateTime: 3
+      itemsSpeed: 11.5
+      particleSpeed: 8
+      itemsOnRound: 25
+    angel_temp:
+      title: '&d&lANGEL &e(25д)'
+      material: MAGENTA_SHULKER_BOX
+      chance: 80
+      command:
+      - lp user %player% parent addtemp grok 25d
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lANGEL &e(25д)
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    angel_perm:
+      title: '&d&lANGEL'
+      material: MAGENTA_SHULKER_BOX
+      chance: 20
+      command:
+      - lp user %player% parent add grok
+      - bc;&6 ꐁ
+      - 'bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lANGEL '
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    rabbit:
+      title: '&f&lRABBIT'
+      material: WHITE_SHULKER_BOX
+      chance: 10
+      command:
+      - lp user %player% parent add rabbit
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл ЭКСКЛЮЗИВ &f&lRABBIT
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    god:
+      title: '&6&lGOD'
+      material: ORANGE_SHULKER_BOX
+      chance: 40
+      command:
+      - lp user %player% parent add god
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lGOD
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ironman_head:
+      title: '&e&lГолова Железного Человека'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give иронман %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lГолову Железного Человека
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    superman_power:
+      title: '&b&lСила СуперМена'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give супермен %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lСилу СуперМена
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    batman_head:
+      title: '&8&lГолова БетМена'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give бетмен %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &8&lГолову БетМена
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    spider_head:
+      title: '&c&lГолова Человека-Паука'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give паук %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lГолову Человека-Паука
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    hulk_head:
+      title: '&2&lГолова Халка'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give халк %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lГолову Халка
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    thor_head:
+      title: '&b&lГолова Тора'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give тор %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lГолову Тора
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    rabbit_head:
+      title: '&7&lГолова Кролика'
+      material: PLAYER_HEAD
+      chance: 100
+      command:
+      - ik give голова_кролика %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &7&lГолову Кролика
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    easter_sword:
+      title: '&d&lПасхальный Меч'
+      material: NETHERITE_SWORD
+      chance: 120
+      command:
+      - ik give пасхальный_меч %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lПасхальный Меч
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    easter_axe:
+      title: '&d&lПасхальный Топор'
+      material: NETHERITE_AXE
+      chance: 120
+      command:
+      - ik give пасхальный_топор %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lПасхальный Топор
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_wisdom:
+      title: '&6Чародейская книга (Мудрец)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants WISDOM_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Мудрец)
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_drill:
+      title: '&6Чародейская книга (Бур)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants DRILL_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Бур)
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_woodcutter:
+      title: '&6Чародейская книга (Лесник)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants WOODCUTTER_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Лесник)
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_lightner:
+      title: '&6Чародейская книга (Светлячок)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants LIGHTNER_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Светлячок)
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_telepation:
+      title: '&6Чародейская книга (Телепатия)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants TELEPATION_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Телепатия)
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    book_stealer:
+      title: '&6Чародейская книга (Грабитель)'
+      material: ENCHANTED_BOOK
+      chance: 150
+      command:
+      - mcrwenchants STEALER_BOOK %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Чародейскую книгу (Грабитель)
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    farm_ball:
+      title: '&aШар огородника'
+      material: SLIME_BALL
+      chance: 150
+      command:
+      - mcrwitems FARM_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &aШар огородника
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    brew_2:
+      title: '&fЗельеварка &62 уровня'
+      material: BREWING_STAND
+      chance: 150
+      command:
+      - mcrwfurnace %player% BREWING_STAND 2
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fЗельеварку &62 уровня
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    brew_3:
+      title: '&fЗельеварка &63 уровня'
+      material: BREWING_STAND
+      chance: 100
+      command:
+      - mcrwfurnace %player% BREWING_STAND 3
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fЗельеварку &63 уровня
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    brew_4:
+      title: '&fЗельеварка &64 уровня'
+      material: BREWING_STAND
+      chance: 75
+      command:
+      - mcrwfurnace %player% BREWING_STAND 4
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &fЗельеварку &64 уровня
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    furnace_speed:
+      title: '&5Скоростная Печь'
+      material: FURNACE
+      chance: 150
+      command:
+      - mcrwfurnace %player% FURNACE SPEED
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Скоростную Печь
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    furnace_lucky:
+      title: '&5Везучая Печь'
+      material: FURNACE
+      chance: 150
+      command:
+      - mcrwfurnace %player% FURNACE LUCKY
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Везучую Печь
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    furnace_combo:
+      title: '&5Комбинированая Печь'
+      material: FURNACE
+      chance: 75
+      command:
+      - mcrwfurnace %player% FURNACE COMBINATION
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Комбинированую Печь
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    smoker_speed:
+      title: '&5Скоростная Коптильня'
+      material: SMOKER
+      chance: 150
+      command:
+      - mcrwfurnace %player% SMOKER SPEED
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Скоростную Коптильню
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    smoker_lucky:
+      title: '&5Везучая Коптильня'
+      material: SMOKER
+      chance: 150
+      command:
+      - mcrwfurnace %player% SMOKER LUCKY
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Везучую Коптильню
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    smoker_combo:
+      title: '&5Комбинированая Коптильня'
+      material: SMOKER
+      chance: 75
+      command:
+      - mcrwfurnace %player% SMOKER COMBINATION
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Комбинированую Коптильню
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    blast_speed:
+      title: '&5Скоростная Плавильня'
+      material: BLAST_FURNACE
+      chance: 150
+      command:
+      - mcrwfurnace %player% BLAST_FURNACE SPEED
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Скоростную Плавильню
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    blast_lucky:
+      title: '&5Везучая Плавильня'
+      material: BLAST_FURNACE
+      chance: 150
+      command:
+      - mcrwfurnace %player% BLAST_FURNACE LUCKY
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Везучую Плавильню
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    blast_combo:
+      title: '&5Комбинированая Плавильня'
+      material: BLAST_FURNACE
+      chance: 75
+      command:
+      - mcrwfurnace %player% BLAST_FURNACE COMBINATION
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5Комбинированую Плавильню
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_titan:
+      title: '&e&lБроня Титанов'
+      material: POTION
+      chance: 150
+      command:
+      - give %player% potion 1 name:&e&lБроня_Титанов color:255,255,85 effect:DAMAGE_RESISTANCE
+        power:3 duration:45 effect:FIRE_RESISTANCE power:1 duration:500 effect:INVISIBILITY
+        power:1 duration:60 effect:LUCK power:4 duration:200
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lБроня Титанов
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_hulk:
+      title: '&a&lРадиация ХАЛКА'
+      material: POTION
+      chance: 150
+      command:
+      - give %player% potion 1 name:&a&lРадиация_ХАЛКА color:85,255,85 effect:INCREASE_DAMAGE
+        power:3 duration:50 effect:JUMP power:1 duration:35 effect:REGENERATION power:1
+        duration:15
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &a&lРадиация ХАЛКА
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_kript:
+      title: '&2&lКриптонит'
+      material: SPLASH_POTION
+      chance: 150
+      command:
+      - give %player% splash_potion 1 name:&2&lКриптонит color:0,170,0 effect:SLOW_DIGGING
+        power:1 duration:15 effect:HARM power:1 duration:1 effect:CONFUSION power:1
+        duration:90
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &2&lКриптонит
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_thor:
+      title: '&d&lЛечение Тора'
+      material: POTION
+      chance: 150
+      command:
+      - give %player% potion 1 name:&d&lЛечение_Тора color:255,85,255 effect:INCREASE_DAMAGE
+        power:1 duration:50 effect:HEAL power:3 duration:1 effect:REGENERATION power:1
+        duration:25 effect:HEALTH_BOOST power:1 duration:60
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЛечение Тора
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_spider:
+      title: '&c&lПаучья Сила'
+      material: POTION
+      chance: 150
+      command:
+      - give %player% potion 1 name:&c&lПаучья_Сила color:255,85,85 effect:SPEED power:2
+        duration:120 effect:INCREASE_DAMAGE power:2 duration:120 effect:FIRE_RESISTANCE
+        power:1 duration:800
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lПаучья Сила
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_discord:
+      title: '&4&lФлакон Раздора'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionEffects:[{Id:5b,Duration:1200,Amplifier:2b},{Id:2b,Duration:1800,Amplifier:0b},{Id:10b,Duration:300,Amplifier:0b}],display:{Name:'{"text":"Флакон
+        Раздора","color":"dark_red","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &4&lФлакон Раздора
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_abyss:
+      title: '&c&lЗелье Бездны'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionEffects:[{Id:5b,Duration:900,Amplifier:2b},{Id:1b,Duration:900,Amplifier:2b},{Id:12b,Duration:9600,Amplifier:2b},{Id:19b,Duration:900,Amplifier:0b}],display:{Name:'{"text":"Зелье
+        Бездны","color":"red","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lЗелье Бездны
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_healer:
+      title: '&d&lЗелье Целителя'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionColor:10398390,CustomPotionEffects:[{Id:21b,Duration:600,Amplifier:2b},{Id:1b,Duration:1600,Amplifier:0b},{Id:10b,Duration:300,Amplifier:2b},{Id:4b,Duration:300,Amplifier:3b}],display:{Name:'{"text":"Зелье
+        Целителя","color":"light_purple","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЗелье Целителя
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_random:
+      title: '&b&lРандомное зелье'
+      material: POTION
+      chance: 200
+      command:
+      - mcrwitems RANDOM_POTION %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lРандомное зелье
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_wind:
+      title: '&6Быстрее ветра'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:25b,Duration:240,Amplifier:1b}],display:{Name:'{"text":"Быстрее
+        ветра","color":"gold","italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Быстрее ветра
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_rift:
+      title: '&5&lЗелье Разлома'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:12b,Duration:12000,Amplifier:0b},{Id:14b,Duration:4800,Amplifier:0b},{Id:17b,Duration:600,Amplifier:3b},{Id:5b,Duration:1800,Amplifier:0b},{Id:1b,Duration:1800,Amplifier:0b}],display:{Name:'{"text":"Зелье
+        Разлома","color":"dark_purple","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lЗелье Разлома
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    pot_harmony:
+      title: '&d&lЗелье Гармонии'
+      material: POTION
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:potion{CustomPotionColor:15658476,CustomPotionEffects:[{Id:21b,Duration:340,Amplifier:2b},{Id:10b,Duration:340,Amplifier:2b},{Id:11b,Duration:600,Amplifier:0b},{Id:28b,Duration:600,Amplifier:0b}],display:{Name:'{"text":"Зелье
+        Гармонии","color":"light_purple","bold":true,"italic":false}'}} 1
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lЗелье Гармонии
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_harm:
+      title: '&6Стрела мгновенного урона'
+      material: TIPPED_ARROW
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:tipped_arrow{CustomPotionColor:4393226,CustomPotionEffects:[{Id:7b,Duration:1,Amplifier:1b}],display:{Name:'{"text":"Обработанная
+        стрела","color":"gold","italic":false}'}} 2
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Стрелу мгновенного урона
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_grav:
+      title: '&6Гравитационная стрела'
+      material: TIPPED_ARROW
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:tipped_arrow{CustomPotionColor:13565951,CustomPotionEffects:[{Id:25b,Duration:240,Amplifier:1b}],display:{Name:'{"text":"Гравитационная
+        стрела","color":"gold","italic":false}'}} 8
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6Гравитационную стрелу
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_frost:
+      title: '&bСтрела обморожения'
+      material: TIPPED_ARROW
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:tipped_arrow{CustomPotionColor:6194030,CustomPotionEffects:[{Id:15b,Duration:80,Amplifier:0b},{Id:2b,Duration:80,Amplifier:0b}],display:{Name:'{"text":"Стрела
+        обморожения","color":"aqua","italic":false}'}} 8
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &bСтрелу обморожения
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_storm:
+      title: '&b&lСтрела Бури'
+      material: TIPPED_ARROW
+      chance: 150
+      command:
+      - minecraft:give %player% minecraft:tipped_arrow{CustomPotionColor:6633293,CustomPotionEffects:[{Id:9b,Duration:240,Amplifier:0b},{Id:10b,Duration:200,Amplifier:0b},{Id:15b,Duration:240,Amplifier:0b},{Id:4b,Duration:240,Amplifier:0b}],display:{Name:'{"text":"Стрела
+        Бури","color":"aqua","bold":true,"italic":false}'}} 8
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &b&lСтрелу Бури
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    arr_cleric:
+      title: '&f&lКлирик &7(x2)'
+      material: ARROW
+      chance: 100
+      command:
+      - mcrwitems CLEAR_ARROW %player%
+      - mcrwitems CLEAR_ARROW %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lСтрелу Клирик (x2)
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_fire:
+      title: '&c&lШар Огня'
+      material: PLAYER_HEAD
+      modelData: 5003
+      chance: 150
+      command:
+      - mcrwitems FIRE_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &c&lШар Огня
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_water:
+      title: '&9&lШар Воды'
+      material: PLAYER_HEAD
+      modelData: 5005
+      chance: 150
+      command:
+      - mcrwitems WATER_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &9&lШар Воды
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_earth:
+      title: '&6&lШар Земли'
+      material: PLAYER_HEAD
+      modelData: 5002
+      chance: 150
+      command:
+      - mcrwitems EARTH_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &6&lШар Земли
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_light:
+      title: '&e&lШар Света'
+      material: PLAYER_HEAD
+      modelData: 5004
+      chance: 150
+      command:
+      - mcrwitems LIGHT_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &e&lШар Света
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_harmony:
+      title: '&d&lШар Порядка'
+      material: PLAYER_HEAD
+      modelData: 5006
+      chance: 150
+      command:
+      - mcrwitems HARMONY_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &d&lШар Порядка
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_chaos:
+      title: '&5&lШар Хаоса'
+      material: PLAYER_HEAD
+      modelData: 5007
+      chance: 150
+      command:
+      - mcrwitems CHAOS_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &5&lШар Хаоса
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ
+    ball_air:
+      title: '&f&lШар Воздуха'
+      material: PLAYER_HEAD
+      modelData: 5001
+      chance: 150
+      command:
+      - mcrwitems AIR_BALL %player%
+      - bc;&6 ꐁ
+      - bc;&6 ꐁ &fИгрок &6%player% &fвыиграл &f&lШар Воздуха
+      - bc;&6 ꐁ &fОткрыв &eЛетний Кейс
+      - 'bc;&6 ꐁ &fПокупка кейсов на сайте: &6&lmcdev.su'
+      - bc;&6 ꐀ

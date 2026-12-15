@@ -1,0 +1,48 @@
+location: spawn:11.500:75.000:0.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&fДонат на сервере &6&lReallyWorld'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&7Цены на донат:'
+    height: 0.3
+  - content: '&fꔲ &8- &f&l19&fp'
+    height: 0.3
+  - content: '&fꕈ &8- &f&l69&fp'
+    height: 0.3
+  - content: '&fꕠ &8- &f&l89&fp'
+    height: 0.3
+  - content: '&fꕒ &8- &f&l169&fp'
+    height: 0.3
+  - content: '&fꔓ &8- &f&l215&fp'
+    height: 0.3
+  - content: '&fꕄ &8- &f&l329&fp'
+    height: 0.3
+  - content: '&fꔡ &8- &f&l379&fp'
+    height: 0.3
+  - content: '&fꕓ &8- &f&l499&fp'
+    height: 0.3
+  - content: '&fꔐ &8- &f&l749&fp'
+    height: 0.3
+  - content: '&fꔦ &8- &f&l1249&fp'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&7[&63 кейса с супер донатом&7] &8- &f&l19p'
+    height: 0.3
+  - content: '&7[&610 кейсов с супер донатом&7] &8- &f&l179p'
+    height: 0.3
+  - content: '&7[&625 кейсов с супер донатом&7] &8- &f&l249p'
+    height: 0.3
+  - content: ''
+    height: 0.3
+  - content: '&7Покупка на сайте: &6&lmcdev.su'
+    height: 0.3
+  actions: {}

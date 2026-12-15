@@ -1,0 +1,67 @@
+menu_title: '§fꈁꀀꈂꌆꈂꀁ§0ꈃꄃ'
+size: 54
+open_command:
+- guide
+items:
+  'ежедневные_награды':
+    material: CHEST_MINECART
+    slot: 21
+    display_name: '&6Ежедневные награды'
+    lore:
+      - ''
+      - '&7  Получай награду за  '
+      - '&7  отыгранное время  '
+      - ''
+    click_commands:
+      - '[player] reward'
+  'работы':
+    material: DIAMOND_AXE
+    slot: 23
+    display_name: '&6Работы'
+    lore:
+      - ''
+      - '&7  Получай деньги  '
+      - '&7  за работу  '
+      - ''
+    click_commands:
+      - '[openguimenu] jobs'
+  'донат_услуги':
+    material: EMERALD
+    slot: 30
+    display_name: '&6Донат услуги'
+    lore:
+      - ''
+      - '&7  Список донат  '
+      - '&7  услуг на сервере  '
+      - ''
+    click_commands:
+      - '[player] donateguide'
+  'ивенты':
+    material: ELYTRA
+    slot: 31
+    display_name: '&6Ивенты'
+    lore:
+      - ''
+      - '&7  Описание всех  '
+      - '&7  ивентов на сервере  '
+      - ''
+    click_commands:
+      - '[openguimenu] events'
+  'варпы':
+    material: COMMAND_BLOCK
+    slot: 32
+    display_name: '&6Варпы'
+    lore:
+      - ''
+      - '&7  Список точек телепортации  '
+      - '&7  на сервере  '
+      - ''
+    click_commands:
+      - '[player] warp'
+  'назад':
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+      - '[openguimenu] menu'

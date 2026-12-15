@@ -1,0 +1,121 @@
+menu_title: '&fꈁꀀꈂꌅꈂꀁ&0ꈃꄂ'
+size: 54
+items:
+  'portals':
+    display_name: '&7Варп &8- &6portals'
+    slot: 1
+    material: ender_pearl
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp portals'
+    left_click_commands:
+    - '[player] warp portals'
+    right_click_commands:
+    - '[player] warp portals'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'case':
+    display_name: '&7Варп &8- &6case'
+    slot: 2
+    material: chest_minecart
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp case'
+    left_click_commands:
+    - '[player] warp case'
+    right_click_commands:
+    - '[player] warp case'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'fish':
+    display_name: '&7Варп &8- &6fish'
+    slot: 3
+    material: fishing_rod
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp fish'
+    left_click_commands:
+    - '[player] warp fish'
+    right_click_commands:
+    - '[player] warp fish'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'casino':
+    display_name: '&7Варп &8- &6casino'
+    slot: 4
+    material: sunflower
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp casino'
+    left_click_commands:
+    - '[player] warp casino'
+    right_click_commands:
+    - '[player] warp casino'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'mine':
+    display_name: '&7Варп &8- &6mine'
+    slot: 5
+    material: iron_pickaxe
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp mine'
+    left_click_commands:
+    - '[player] warp mine'
+    right_click_commands:
+    - '[player] warp mine'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'les':
+    display_name: '&7Варп &8- &6les'
+    slot: 6
+    material: stone_axe
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp les'
+    left_click_commands:
+    - '[player] warp les'
+    right_click_commands:
+    - '[player] warp les'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'farm':
+    display_name: '&7Варп &8- &6farm'
+    slot: 7
+    material: golden_hoe
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp farm'
+    left_click_commands:
+    - '[player] warp farm'
+    right_click_commands:
+    - '[player] warp farm'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'end':
+    display_name: '&7Варп &8- &6end'
+    slot: 10
+    material: ender_eye
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp end'
+    left_click_commands:
+    - '[player] warp end'
+    right_click_commands:
+    - '[player] warp end'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'pvp':
+    display_name: '&7Варп &8- &6pvp'
+    slot: 11
+    material: diamond_sword
+    lore:
+      - '  &7Нажмите, чтобы перейти на &6/warp pvp'
+    left_click_commands:
+    - '[player] warp pvp'
+    right_click_commands:
+    - '[player] warp pvp'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  'назад':
+    display_name: '&eВ главное меню'
+    slot: 49
+    model_data: 10004
+    material: oak_door
+    left_click_commands:
+    - '[openguimenu] warp'
+    right_click_commands:
+    - '[openguimenu] warp'
+    item_flags: [HIDE_ATTRIBUTES]

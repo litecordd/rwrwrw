@@ -1,0 +1,20 @@
+{
+  "uuid": "fd1a6df7-3f2c-3fb1-9bb4-3598974b8ccc",
+  "name": "Itz_Solv1x",
+  "wins": 1,
+  "losses": 0,
+  "requests": true,
+  "rating": {
+    "classic": 1416
+  },
+  "matches": [
+    {
+      "winner": "Itz_Solv1x",
+      "loser": "KpytoTip121",
+      "kit": "classic",
+      "time": 1797267820337,
+      "duration": 149741,
+      "health": 2.0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: true
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1797349420092
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1797349856666
+  login: 1797349307204
+money: '1808335.6426712816692744'
+last-account-name: KpytoTip121
+lastlocation:
+  world: 98f175f0-df77-4b46-9550-8fd072e035c0
+  world-name: spawn
+  x: 7.321876653192929
+  y: 69.0
+  z: -4.678378000863832
+  yaw: -90.0000228881836
+  pitch: -7.897615432739258E-7
+logoutlocation:
+  world: 8de9d192-7ad6-4276-9724-c68fbf7275d2
+  world-name: world
+  x: 47.45244757324912
+  y: -14.419490039837758
+  z: -1725.6089157380072
+  yaw: -110.09408569335938
+  pitch: 54.75
+homes:
+  home:
+    world: 8de9d192-7ad6-4276-9724-c68fbf7275d2
+    world-name: world
+    x: 26.62953424157215
+    y: -15.0
+    z: -1730.744067130294
+    yaw: 149.70571899414062
+    pitch: 16.800018310546875

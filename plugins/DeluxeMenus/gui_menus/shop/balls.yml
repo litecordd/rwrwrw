@@ -1,0 +1,656 @@
+menu_title: §fꈁꀀꈂꌑꈂꀁ§fꈃꄅ
+open_command:
+- shop_balls
+- extract_150
+size: 54
+items:
+  arrow:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  clock:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  player_head:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 12
+    display_name: '&#FF5555&lШар Огня'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAКогда в руке'
+    - '&#AAAAAAОгнеупорность'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +2.5 Урон атаки'
+    - '&#5555FF +0.3 Скорость атаки'
+    - '&#5555FF +4 Макс. здоровье'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    model_data: 5003
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] mcrwitems FIRE_BALL %player_name%'
+    - '[refresh]'
+  player_head_1:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 13
+    display_name: '&#5555FF&lШар Воды'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAПодводное дыхание (01:00)'
+    - '&#AAAAAAГрация дельфина (00:10)'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +30% Скорость передвижения'
+    - '&#5555FF +12 Макс. здоровье'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00219 &#FFFFFFꐃ'
+    - ''
+    model_data: 5005
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 219'
+    - '[console] cashback %player_name% 219'
+    - '[console] mcrwitems WATER_BALL %player_name%'
+    - '[refresh]'
+  player_head_2:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 14
+    display_name: '&#FFAA00&lШар Земли'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAСпешка II (00:08)'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +4.5 Броня'
+    - '&#5555FF +2 Сопротивление отбрасыванию'
+    - '&#5555FF +4 Прочность брони'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00189 &#FFFFFFꐃ'
+    - ''
+    model_data: 5002
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 189
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 189'
+    - '[console] cashback %player_name% 189'
+    - '[console] mcrwitems EARTH_BALL %player_name%'
+    - '[refresh]'
+  player_head_3:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 21
+    display_name: '&#FFFF55&lШар Света'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAВ радиусе 16 блоков'
+    - '&#AAAAAAСветлячок (01:00)'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +2 Урон атаки'
+    - '&#5555FF +3.5 Удача'
+    - '&#5555FF +3 Броня'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00189 &#FFFFFFꐃ'
+    - ''
+    model_data: 5004
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 189
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 189'
+    - '[console] cashback %player_name% 189'
+    - '[console] mcrwitems LIGHT_BALL %player_name%'
+    - '[refresh]'
+  player_head_4:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 22
+    display_name: '&#FF55FF&lШар Порядка'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAРегенерация II (00:08)'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +20 Макс. здоровье'
+    - '&#5555FF +2 Броня'
+    - '&#5555FF +15% Скорость передвижения'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00229 &#FFFFFFꐃ'
+    - ''
+    model_data: 5006
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 229
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 229'
+    - '[console] cashback %player_name% 229'
+    - '[console] mcrwitems HARMONY_BALL %player_name%'
+    - '[refresh]'
+  player_head_5:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 23
+    display_name: '&#AA00AA&lШар Хаоса'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAВ радиусе 8 блоков'
+    - '&#AAAAAAСлабость II (00:10)'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +3 Урон атаки'
+    - '&#5555FF +0.4 Скорость атаки'
+    - '&#5555FF -10 Макс. здоровье'
+    - '&#5555FF +2.5 Броня'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00249 &#FFFFFFꐃ'
+    - ''
+    model_data: 5007
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 249'
+    - '[console] cashback %player_name% 249'
+    - '[console] mcrwitems CHAOS_BALL %player_name%'
+    - '[refresh]'
+  player_head_6:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 29
+    display_name: '&#AA0000&lШар Крови'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAПока во второй руке:'
+    - '&#55FF55+3.5 &#AAAAAAк броне'
+    - '&#55FF55+2 &#AAAAAAк урону'
+    - '&#FF5555-10% &#AAAAAAк скорости передвижения'
+    - ''
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAВ радиусе &#FFAA0015 &#AAAAAAблоков'
+    - '&#FF5555Моментальный урон 2'
+    - '&#555555Игнорирует броню'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00149 &#FFFFFFꐃ'
+    - ''
+    model_data: 5011
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] cashback %player_name% 149'
+    - '[console] mcrwitems BLOOD_BALL %player_name%'
+    - '[refresh]'
+  player_head_7:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 30
+    display_name: '&#AA00AA&lШар Тьмы'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAПока во второй руке:'
+    - '&#55FF55+2 &#AAAAAAк урону'
+    - '&#55FF55+30% &#AAAAAAк скорости передвижения'
+    - '&#55FF55+6 &#AAAAAAк максимальному здоровью'
+    - ''
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAВ радиусе &#FFAA0015 &#AAAAAAблоков'
+    - '&#FF5555Тьма (00:06)'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00149 &#FFFFFFꐃ'
+    - ''
+    model_data: 5010
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] cashback %player_name% 149'
+    - '[console] mcrwitems DARK_BALL %player_name%'
+    - '[refresh]'
+  player_head_8:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 31
+    display_name: '&#FFFFFF&lШар Воздуха'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAЛевитация II (00:08)'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +2.3 Урон атаки'
+    - '&#5555FF +1.5 Отбрасывание атаки'
+    - '&#5555FF +35% Скорость передвижения'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    model_data: 5001
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] mcrwitems AIR_BALL %player_name%'
+    - '[refresh]'
+  player_head_9:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 32
+    display_name: '&#FF55FF&lШар Молнии'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAПока во второй руке:'
+    - '&#55FF55+3 &#AAAAAAк урону'
+    - '&#55FF55+25% &#AAAAAAк скорости передвижения'
+    - ''
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#5555FFСкорость атаки +0.35 (00:08)'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00169 &#FFFFFFꐃ'
+    - ''
+    model_data: 5009
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 169
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 169'
+    - '[console] cashback %player_name% 169'
+    - '[console] mcrwitems LIGHTNING_BALL %player_name%'
+    - '[refresh]'
+  player_head_10:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+    slot: 33
+    display_name: '&#55FFFF&lШар Льда'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAПока во второй руке:'
+    - '&#55FF55+10 &#AAAAAAк максимальному здоровью'
+    - '&#55FF55+2.5 &#AAAAAAк броне'
+    - ''
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAВ радиусе &#FFAA008 &#AAAAAAблоков'
+    - '&#FF5555Заморозка (00:04)'
+    - ''
+    - '&#AAAAAA==================='
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00179 &#FFFFFFꐃ'
+    - ''
+    model_data: 5008
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 179'
+    - '[console] cashback %player_name% 179'
+    - '[console] mcrwitems ICE_BALL %player_name%'
+    - '[refresh]'
+  player_head_11:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA2NWI0OTU3NzdiYTg0MmQyMmRjYTY2M2U5Zjc5NjE3ZDhiZDliOTgzZDQyNGUzNmRkN2Q5OTMwNGJhMjUwOCJ9fX0=
+    slot: 36
+    display_name: '&#FFAA00&lШар Д.Хелпера'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - '&#AAAAAA+7.0 к здоровью'
+    - '&#AAAAAA+0.6 к скорости атаки'
+    - '&#AAAAAA+3 к стойкости'
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#FFAA00&lDHELPER '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA2NWI0OTU3NzdiYTg0MmQyMmRjYTY2M2U5Zjc5NjE3ZDhiZDliOTgzZDQyNGUzNmRkN2Q5OTMwNGJhMjUwOCJ9fX0=
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_dhelper'
+  player_head_12:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmMxNjJjMTZlMDE0MzNiM2RhNjY3NGQ2NDJjM2VhYjRiZTllNmQ3MWUyMGEzMzI1NTY0YzRkMDNhODEyNjA2YSJ9fX0=
+    slot: 37
+    display_name: '&#FFAA00&lТигринная голова'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - '&#FF5555Когда надето на голове:'
+    - '&#FFAA00+2.5 к урону'
+    - '&#FFAA00+25% к скорости'
+    - '&#FFAA00+1 здоровье'
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#FFAA00&lTIGER '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmMxNjJjMTZlMDE0MzNiM2RhNjY3NGQ2NDJjM2VhYjRiZTllNmQ3MWUyMGEzMzI1NTY0YzRkMDNhODEyNjA2YSJ9fX0=
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_tiger'
+  player_head_13:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU5YWMwY2MwNWY1MjgwNTEwZjkxNjcyMWQ3ODgyOTU1YzY4MzE0Yzg5MTcwZGU4MzVkM2QzMTY0MDYwM2U5YiJ9fX0=
+    slot: 38
+    display_name: '&#FF5555&lГолова Дракулы'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAВампиризм'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +8 Макс. здоровье'
+    - '&#5555FF +1.5 Урон атаки'
+    - '&#5555FF +4.5 Броня'
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#AA0000&lDRACULA '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU5YWMwY2MwNWY1MjgwNTEwZjkxNjcyMWQ3ODgyOTU1YzY4MzE0Yzg5MTcwZGU4MzVkM2QzMTY0MDYwM2U5YiJ9fX0=
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_dracula'
+  player_head_14:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0=
+    slot: 39
+    display_name: '&#555555&lШар BUNNY'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAОгнестойкость'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +21% Скорость передвижения'
+    - '&#5555FF +3.9 Броня'
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#000000&lBUNNY '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0=
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_bunny'
+  player_head_15:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYyYTUxNzM4NzkwNDMyOTAxNmE4ZTI1NmM0YjU1MTkyYTZjOWIxNzIwZTQ5YjVhNDQwMTkyNzZjOWMyZmJiMyJ9fX0=
+    slot: 40
+    display_name: '&#FFFF55&lПасхальное яйцо'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - '&#FF5555Когда во второй руке:'
+    - '&#FFFF55+3 к урону'
+    - '&#FFFF55+5.5 к стойкости'
+    - '&#FFFF55+6 к здоровью'
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#FFFFFF&lRABBIT '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYyYTUxNzM4NzkwNDMyOTAxNmE4ZTI1NmM0YjU1MTkyYTZjOWIxNzIwZTQ5YjVhNDQwMTkyNzZjOWMyZmJiMyJ9fX0=
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_rabbit'
+  player_head_16:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg5ZTgwNWJkNmYxNmVjYzI0NTJhZGQxOGU4Zjg2YTIxN2RlNjZmYjRiY2U0MTkwNDZmMWI5NjExYWJkOGYifX19
+    slot: 41
+    display_name: '&#55FF55&lГолова Гидры'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +5 Броня'
+    - '&#5555FF +10 Макс. здоровье'
+    - '&#5555FF +20% Скорость передвижения'
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#00AA00&lHYDRA '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg5ZTgwNWJkNmYxNmVjYzI0NTJhZGQxOGU4Zjg2YTIxN2RlNjZmYjRiY2U0MTkwNDZmMWI5NjExYWJkOGYifX19
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_hydra'
+  player_head_17:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19
+    slot: 42
+    display_name: '&#00AA00&lГолова Кобры'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - '&#AAAAAAКогда во второй руке:'
+    - '&#55FF55+3.0 к Урону'
+    - '&#55FF55+20% к Скорости атаки'
+    - '&#55FF55+2.5 к Стойкости'
+    - '&#55FF55Отравляет врагов ядом '
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#00AA00&lCOBRA '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_cobra'
+  player_head_18:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZkNDI3YTg5YzRjYmZkOTk4ODI2YzY0MjViNjNiZmM3ZmJkMmVkZjgxZWI3ZjUyODE4NmJlNjZjNTQ1ZTc5In19fQ==
+    slot: 43
+    display_name: '&#FFFFFF&lШАР БОГА'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - '&#AAAAAAКогда во второй руке'
+    - '&#AAAAAAПри нажатии SHIFT:'
+    - '&#AAAAAAСопротивление III (00:06)'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +2.5 Урон атаки'
+    - '&#5555FF +3 Броня'
+    - '&#5555FF +25% Скорость передвижения'
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#FFAA00&lGOD '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZkNDI3YTg5YzRjYmZkOTk4ODI2YzY0MjViNjNiZmM3ZmJkMmVkZjgxZWI3ZjUyODE4NmJlNjZjNTQ1ZTc5In19fQ==
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_god'
+  player_head_19:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmU3OGM0NzYyNjc0ZGRlOGIxYTVhMWU4NzNiMzNmMjhlMTNlN2MxMDJiMTkzZjY4MzU0OWIzOGRjNzBlMCJ9fX0=
+    slot: 44
+    display_name: '&#55FFFF&lГолова Пегаса'
+    lore:
+    - '&#FF5555Проклятие утраты'
+    - '&#55FFFF&lПри нажатии SHIFT: '
+    - '&#55FFFF&lВы получаете СКОРОСТЬ III (0:10)'
+    - ''
+    - '&#AAAAAAПри экипировке в левой руке:'
+    - '&#5555FF +3.5 Броня'
+    - '&#5555FF +7 Макс. здоровье'
+    - '&#5555FF +2.5 Урон атаки'
+    - '&#5555FF +0.2 Скорость атаки'
+    - ''
+    - '&#AAAAAA=========================='
+    - ''
+    - '&#AAAAAAДоступно в наборе: &#FFAA00&lPEGAS '
+    - ''
+    base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmU3OGM0NzYyNjc0ZGRlOGIxYTVhMWU4NzNiMzNmMjhlMTNlN2MxMDJiMTkzZjY4MzU0OWIzOGRjNzBlMCJ9fX0=
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_commands:
+    - '[openguimenu] kit_pegas'

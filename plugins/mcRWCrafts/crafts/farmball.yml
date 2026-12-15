@@ -1,0 +1,78 @@
+menu-slot: 12
+cooldown-hours: 24
+permission: quest.farm
+chain: farm
+result:
+  ==: org.bukkit.inventory.ItemStack
+  v: 2586
+  type: PLAYER_HEAD
+  meta:
+    ==: ItemMeta
+    meta-type: SKULL
+    display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"green","text":"Шар
+      огородника"}],"text":""}'
+    lore:
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"red","text":"Проклятие
+      утраты"}],"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Удача
+      III (На растения)"}],"text":""}'
+    - '{"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Когда
+      во второй руке"}],"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"При
+      нажатии SHIFT:"}],"text":""}'
+    - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"blue","text":"Выращивает
+      растения вокруг вас"}],"text":""}'
+    ItemFlags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    - HIDE_UNBREAKABLE
+    - HIDE_DESTROYS
+    - HIDE_PLACED_ON
+    - HIDE_POTION_EFFECTS
+    - HIDE_DYE
+    internal: H4sIAAAAAAAA/02Pz1KCUBjFv5qaMWra9QjtUf40LpkSvYxcFJELd6d4TeDDHASNu+kJ7Fma6THatu4t2sey3Tm/89scBUCBm1leI07Kl3WKQgGlTTtRVqnYX0GnEq9VXYq9AgBnHbgMF1gL+BCNo/Joo64iB5OGmG0PZip6JNs9kG3YLB+JSYp2H1nmuOn/c41qwQyMNWfDt9N6WYTqWPNRjPxuUswPHrMLVxI9ls9anFk972l+bFkWB7nuSh95YWc8GBhUJkfKOFI2VXlm6VQONFfaKe2RxmU09wJMPcZzPnTTddTtA1zDOVm1Jy7w/vvn/XYoT19vv593WAP8AVEx4SwGAQAA
+    PublicBukkitValues:
+      minecraft:farm_ball: FARM_BALL
+ingredients:
+  '0':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: SWEET_BERRIES
+  '1':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: MELON_SLICE
+  '2':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CHORUS_FRUIT
+  '3':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BEETROOT
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: BUBBLE_CORAL
+    meta:
+      ==: ItemMeta
+      meta-type: UNSPECIFIC
+      display-name: '{"text":"§5Осколок Энда"}'
+      custom-model-data: 1001
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: COOKIE
+  '6':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: POTATO
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CARROT
+  '8':
+    ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CAKE

@@ -1,0 +1,33 @@
+id: битвасбоссом
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 8e409069-c396-4853-94a4-a90fdf521e14
+world: spawn
+location:
+  x: -29.5
+  y: 71.0
+  z: -4.5
+  yaw: 0.60104626
+  pitch: -1.9500012
+type: player
+properties:
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTY0MjU2MjAzMjMzNSwKICAicHJvZmlsZUlkIiA6ICJmMjU5MTFiOTZkZDU0MjJhYTcwNzNiOTBmOGI4MTUyMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJmYXJsb3VjaDEwMCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85ZGI4NGJiMzNhZmY1MGU1ZmZlMzA5NTJiMzA2MDliZjJlYTMwMDk1Yjc4NDk3Y2M5N2ZiOWVmMGZiNjA0Y2ZlIgogICAgfQogIH0KfQ==;oNLiCgzb4zYvgyKBpWxqj2IA7Aa+JD80lTDhwkv8yfKxQiIxAbpY9yZvdcSVAL5AUMEgm5715EGifYTExUpEITRTtS8UBlcOfar16HGNH1Q0hLy0iYFSQXxwd68VPYhx0f16nAQLUR6TgTErvkRxTFeUYdwuNtepl5N3b5TF3lAxW1r4QzUnEsknzERPqzYYN7J2EY2GmTx+nDCP5m8LdyjzvvHADcign2fl9RceXNdhyHu/9yUHzlhMmdQ5DBw89hqNDWnkVwkod+WGHxs8eVKlhpdhI0GEIGjrDDgoAN8vQndIuM3kSCm2/0PMGeFBfLYMdSq0tkr1VVcHI6nFSyI970jZfKn4LcDKNkX5wIm68PaM+AHT1FhMQohSttP/a0ScIa1OyCqAohWH9qmV5PXO3j1M0OQry+N2mrBM0VLyhcK1WzaxdggpOJB+54ApYvRNM+DyMYGGkv2Jdjlt054D+lKXC9dBxCwDSwDolIhjQxUeTFJTKvhdz1fabth8Xi07eNwXeq3+OcD7FwyFfbRAdg+euPy9FJYW89arwIklPogffNW9LOHb0PH+/uV9+pGNc9hyDr7WiCC7kCIUja+02We5Nl6erirP9Rk8Q+np6lZ1JDRrxymA2zAvkaNWjWBeYTSFnvO2sLC5Rw6BzeoADfFuAF2qq3guCeoFDf4=;
+  skin_left_sleeve: 'true'
+  force_body_rotation: 'true'
+  skin_hat: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&6&lБитва с Боссом'
+  - '&bПонедельник, Среда, Пятница &6в &b17:30'
+  - ''
+  - '&aОдолейте &bсильного босса &aи получите &bнаграду!'
+  - '&aДля входа на арену используйте &b/boss join'
+  - '&aИли &bкликните &aна NPC'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;Ym9zcyBqb2lu;1000;RIGHT_CLICK;0

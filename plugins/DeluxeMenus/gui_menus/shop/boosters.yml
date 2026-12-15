@@ -1,0 +1,212 @@
+menu_title: §fꈁꀀꈂꌙꈂꀁ§0ꈃꄅ
+size: 54
+items:
+  назад:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  информация:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% &fꐃ'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  персональные_бустеры:
+    material: ORANGE_SHULKER_BOX
+    slots:
+    - 1
+    - 2
+    display_name: '&6&lПерсональные бустеры'
+    lore:
+    - ''
+    - '&7Данные бустеры могут покупаться'
+    - '&7и использоваться только &6лично вами&7.'
+    - ''
+  глобальные_бустеры:
+    material: LIME_SHULKER_BOX
+    slots:
+    - 6
+    - 7
+    display_name: '&a&lГлобальные бустеры'
+    lore:
+    - ''
+    - '&7Данные бустеры работают для &6всех игроков'
+    - '&7на текущем сервере, включая и вас.'
+    - ''
+    - '&7Глобальные бустеры - отличный способ'
+    - '&7помочь развиться другим и просто'
+    - '&7показать свою щедрость.'
+    - ''
+  персональный_1час:
+    material: COMMAND_BLOCK_MINECART
+    slot: 10
+    display_name: '&fПерсональный бустер &6x2 &fна &61 час'
+    lore:
+    - ''
+    - '&7В течение времени действия бустера,'
+    - '&7вся зарплата умножается &6вдвое'
+    - ''
+    - '&8 &fСрок действия: &61 час'
+    - '&8 &fЦена:&6 49 &fꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 49
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 49'
+    - '[console] mcrwjobs booster personal 3600 %player_name%'
+    - '[refresh]'
+  персональный_3часа:
+    material: COMMAND_BLOCK_MINECART
+    slot: 11
+    display_name: '&fПерсональный бустер &6x2 &fна &63 часа'
+    lore:
+    - ''
+    - '&7В течение времени действия бустера,'
+    - '&7вся зарплата умножается &6вдвое'
+    - ''
+    - '&8 &fСрок действия: &63 часа'
+    - '&8 &fЦена:&6 115 &fꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 115
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 115'
+    - '[console] mcrwjobs booster personal 10800 %player_name%'
+    - '[refresh]'
+  персональный_24часа:
+    material: COMMAND_BLOCK_MINECART
+    slot: 19
+    display_name: '&fПерсональный бустер &6x2 &fна &6сутки (24ч)'
+    lore:
+    - ''
+    - '&7В течение времени действия бустера,'
+    - '&7вся зарплата умножается &6вдвое'
+    - ''
+    - '&8 &fСрок действия: &624 часа (сутки)'
+    - '&8 &fЦена:&6 250 &fꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 250
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 250'
+    - '[console] mcrwjobs booster personal 86400 %player_name%'
+    - '[refresh]'
+  глобальный_1час:
+    material: TNT_MINECART
+    slot: 15
+    display_name: '&fГлобальный бустер &ax2 &fна &a1 час'
+    lore:
+    - ''
+    - '&7В течение времени действия бустера,'
+    - '&7вся зарплата умножается &aвдвое'
+    - ''
+    - '&7Бустер действителен &aвсему серверу'
+    - '&7Покупается на один гриф-режим'
+    - ''
+    - '&8 &fСрок действия: &a1 час'
+    - '&8 &fЦена:&a 149 &fꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] mcrwjobs booster global 3600'
+    - '[refresh]'
+  глобальный_3часа:
+    material: TNT_MINECART
+    slot: 16
+    display_name: '&fГлобальный бустер &ax2 &fна &a3 часа'
+    lore:
+    - ''
+    - '&7В течение времени действия бустера,'
+    - '&7вся зарплата умножается &aвдвое'
+    - ''
+    - '&7Бустер действителен &aвсему серверу'
+    - '&7Покупается на один гриф-режим'
+    - ''
+    - '&8 &fСрок действия: &a3 часа'
+    - '&8 &fЦена:&a 215 &fꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 215
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 215'
+    - '[console] mcrwjobs booster global 10800'
+    - '[refresh]'
+  глобальный_24часа:
+    material: TNT_MINECART
+    slot: 25
+    display_name: '&fГлобальный бустер &ax2 &fна &aсутки (24ч)'
+    lore:
+    - ''
+    - '&7В течение времени действия бустера,'
+    - '&7вся зарплата умножается &aвдвое'
+    - ''
+    - '&7Бустер действителен &aвсему серверу'
+    - '&7Покупается на один гриф-режим'
+    - ''
+    - '&8 &fСрок действия: &a24 часа (сутки)'
+    - '&8 &fЦена:&a 350 &fꐃ'
+    - ''
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 350
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 350'
+    - '[console] mcrwjobs booster global 86400'
+    - '[refresh]'

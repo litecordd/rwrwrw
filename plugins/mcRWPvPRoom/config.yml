@@ -1,0 +1,81 @@
+# ============================================================ #
+#                 By hokokrtet                                 #
+# ============================================================ #
+
+spawn:
+  world: spawn
+  x: -21.92397111255079
+  y: 71.0
+  z: 0.48091044818822004
+  yaw: 90.32611
+  pitch: -0.75016457
+
+game:
+  play_time: 300
+  time_left: 15
+  open_after_pvp: 10 # чере скока секунд после окончание пвп в кабинке откроется они после телепрота победитя на спавн
+
+cancel_teleport: true
+cancel_commands: true
+
+rooms:
+  room_1:
+    room:
+      pos1:
+        world: spawn
+        x: -25
+        y: 71
+        z: 5
+      pos2:
+        world: spawn
+        x: -19
+        y: 77
+        z: 17
+    door:
+      block: LIGHT_GRAY_STAINED_GLASS
+      pos1:
+        world: spawn
+        x: -23
+        y: 71
+        z: 4
+      pos2:
+        world: spawn
+        x: -21
+        y: 75
+        z: 4
+  room_2:
+    room:
+      pos1:
+        world: spawn
+        x: -25
+        y: 71
+        z: -17
+      pos2:
+        world: spawn
+        x: -19
+        y: 77
+        z: -5
+    door:
+      block: LIGHT_GRAY_STAINED_GLASS
+      pos1:
+        world: spawn
+        x: -23
+        y: 71
+        z: -4
+      pos2:
+        world: spawn
+        x: -21
+        y: 75
+        z: -4
+
+messages:
+  join: '&6Кабинки &7» &fВы вошли в PVP кабинку!'
+  exit: '&6Кабинки &7» &fВы покинули PVP кабинку!'
+  busy: '&6Кабинки &7» &fКабинка переполнена!'
+  start: '&6Кабинки &7» &fPVP началось!'
+  info: '&6Кабинки &7» &fPVP закончится через &6{time} &fсек.'
+  win: '&6Кабинки &7» &fВы выиграли своего оппонента.'
+  teleport: '&6Кабинки &7» &fУ вас осталось &6{time} &fсек. чтобы подобрать
+    ресурсы.'
+  no_teleport: '&6Кабинки &7» &fНельзя телепортироваться из кабинки.'
+  third_player: '&fКабинка переполнена!'

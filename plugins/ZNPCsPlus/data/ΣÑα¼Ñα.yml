@@ -1,0 +1,30 @@
+id: фермер
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: 2da3729c-d5e3-49ee-b29a-cec88b159ed5
+world: spawn
+location:
+  x: 68.5
+  y: 62.0
+  z: 78.5
+  yaw: -149.39813
+  pitch: 1.3499862
+type: player
+properties:
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTc3MjkxMTQ2MDUyMiwKICAicHJvZmlsZUlkIiA6ICJiOGY2MmEzMjExOGQ0NzA2YmMxMWU0ZjMyNzdhZDk5ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJGYXJtZXIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjk0MjcyY2NmNmRjOWM4MDgyMWRkYWQzMjYxYTkzMDI2NjAxNTc4ZTAwNGY1MzlhNGI4MDdkOTkxYmM3N2UxZiIKICAgIH0KICB9Cn0=;FjsYN5xlYfa5bLMbSDdplR4yVaJxMopvxUJajW7pmAYEacHPmzrIWRIz19nCc5QESvdkihPHmlSeHvRyLueuxlrE7lCoDlsAR34+2CBcmJRGGDvYuLy4EhhxMe8FjMZvce0/QRx+lrD4NuLtN6UFYZnwYUNBRa1tAeiZsYzTytmAdceHLDGqQwyae0nDmRyiwkzUmJrwtGXUFuBZ0VHta3ONQQ4ElVakkyIynBlzgaFhbbWzSwMhwhW6lpjB9u1Ud8tc9zVl1F1305a8wLYCnGrFrGcl2VGHSJso5RgjRChxCRT1XTiutGdIMM+DbHwN29k/YdZ1BCW29//FSjDfMFM3XD0QMkNBGkwwLt0nzR3xLaSGINZvjCSLagifa/dUUeyLzaSa/wf0hSpM3XqUi8jfRrT1kYasReyoEeX6y6EXjKWJIs/aIVJzcQQS9BsSqAP4Xnf8bP4mx86ALzRRPDmtZ+VViYgeVyVtbXS+VA/W9jPtzDeC7Bt1Du534uucOBwZiip+PaJ1DhbqonfAehnaYQ077594I5SCxnxn4O9EODMI2HKlp4zLqtHYBJjMd+L5gT2Wt8xWOBLqHW+J0axJpxAk52wy3CqKiFTPHQ3eqLD07DlgHOXKvV4h0r5jgG7Xlxg6iT0K33RIlmnCVAoFbbjKZBmk7fnkd3Ely6M=;
+  hand: rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAAA3QAAj09dAABdnQABHR5cGV1cQB+AAYAAAADdAAeb3JnLmJ1a2tpdC5pbnZlbnRvcnkuSXRlbVN0YWNrc3IAEWphdmEubGFuZy5JbnRlZ2VyEuKgpPeBhzgCAAFJAAV2YWx1ZXhyABBqYXZhLmxhbmcuTnVtYmVyhqyVHQuU4IsCAAB4cAAAEF10AApXT09ERU5fSE9F
+  skin_left_sleeve: 'true'
+  skin_hat: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&e&lФермер'
+  - '&f0 &c❤'
+actions:
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;bWNyd2pvYnMgc2VsbA==;1000;RIGHT_CLICK;0
+- lol.pyr.znpcsplus.interaction.playercommand.PlayerCommandAction;bWNyd2pvYnMgZmFybQ==;1000;RIGHT_CLICK;0

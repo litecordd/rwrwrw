@@ -1,0 +1,18 @@
+usage: |-
+  §6ItemKeep §7» §fДоступные команды:
+  §7» §6/ik create §e<название>§f - создать хранилище.
+  §7» §6/ik edit §e<название>§f - редактировать хранилище.
+  §7» §6/ik give §e<название> <игрок>§f - выдать содержимое хранилища.
+  §7» §6/ik delete §e<название>§f - удалить хранилище.
+create_usage: "§6ItemKeep §7» §fИспользование: §6/ik create §e<название>"
+edit_usage: "§6ItemKeep §7» §fИспользование: §6/ik edit §e<название>"
+give_usage: "§6ItemKeep §7» §fИспользование: §6/ik give §e<название> <игрок>"
+delete_usage: "§6ItemKeep §7» §fИспользование: §6/ik delete §e<название>"
+item_exists: "§6ItemKeep §7» §cПредмет с таким названием уже существует."
+item_not_exists: "§6ItemKeep §7» §cПредмет с таким названием не существует."
+only_players: "§6ItemKeep §7» §cТолько игроки могут использовать эту команду."
+player_not_found: "§6ItemKeep §7» §cИгрок не найден."
+item_created: "§6ItemKeep §7» §aПредмет {name} создан."
+item_saved: "§6ItemKeep §7» §a{name} сохранен."
+item_given: "§6ItemKeep §7» §aПредмет {name} выдан игроку {player}."
+item_deleted: "§6ItemKeep §7» §eПредмет {name} удален."

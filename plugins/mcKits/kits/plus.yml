@@ -1,0 +1,101 @@
+Name: plus
+Cooldown: 432000
+Permission: mckits.kits.plus
+Order: 0
+FirstTimeJoinKit: false
+OneTimeUse: false
+Inventory:
+  Main:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: CHORUS_FRUIT
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: RED_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: RED_SHULKER_BOX
+    meta:
+      ==: ItemMeta
+      meta-type: TILE_ENTITY
+      internal: H4sIAAAAAAAA/72VzVPCMBDFtxQUqqIi3/4nHnU4eMZ7J7QpZEiTGrbO8N9b+dgyPchWHe+/l7d9eZsGAAF0n7WN1jODCrdvYtmB1ivKdBMAwKMHzbm2CB60Xmxu0AvAxy+mN0frZDwz0UoYTKXBncBrQ0PF0E+VkZETCT5lzqKMUFnTAF9/aGgC7KFxCcn9MTIOF9auC7edq0eue8G0FGBxaBraJMxNvFVmeZQ0KpJhKVlaHUsTiizT8oj79fAm4bwYRqW7eM9FKJJEmSLlQxIeO4kWGe+TOPNZF/XwywrOyLlNEl4Sf1OIDrmyYggI/88hr8iV3dprkvAGPelVLDNchRt0Kpbu0Cuf3asbMmbP2iUJb9aTm8/NwkmxLta19qC35Moe9I4ktQf9xZt1T66sivYqOGP1HiqSM29Bn3BeDJPyzUqkwJV0YSK0/smlDcialcWwHj6qh48J5+UwKHNwcpMpJ07+YfwNm5AtK4NpBf+uDwCfNfZOPr8HAAA=
+      blockMaterial: RED_SHULKER_BOX
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_CHEST
+    amount: 2
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENDER_PEARL
+    amount: 16
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: ENCHANTED_GOLDEN_APPLE
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: TOTEM_OF_UNDYING
+  - ==: org.bukkit.inventory.ItemStack
+    v: 2586
+    type: EXPERIENCE_BOTTLE
+    amount: 64
+  - null
+  - null
+  - null
+  - null
+  - null
+  Armor:
+  - null
+  - null
+  - null
+  - null
+PreviewPrefix: '&#DA2E2E&lI&#DE3333&lM&#E33737&lP&#E73C3C&lE&#EB4040&lR&#EF4545&lA&#F44949&lT&#F84E4E&lO&#FC5252&lR'
+PreviewDelay: ''

@@ -1,0 +1,11 @@
+prefix: '&6Check &7» &f'
+cooldown: 60
+permission:
+  notify: mcrwspec.notify
+sound:
+  enabled: true
+  type: BLOCK_NOTE_BLOCK_PLING
+messages:
+  success: Вы позвали модератора! Ожидайте, скоро за вами начнут следить.
+  cooldown: '&cПодождите &e%time% &cсек. перед следующим запросом!'
+  notify: Игрок &e%player% &fпросит проследить за его игрой! &a[ТЕЛЕПОРТ]

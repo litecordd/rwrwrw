@@ -1,0 +1,1132 @@
+fire_ball:
+  modelData: 5003
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+  material: PLAYER_HEAD
+  name: '&c&lШар Огня'
+  lore:
+  - '&cПроклятие утраты '
+  - ''
+  - '&7Когда в руке'
+  - '&7Огнеупорность'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +2.5 Урон атаки'
+  - '&9 +0.3 Скорость атаки'
+  - '&9 +4 Макс. здоровье'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&c&lШар Огня &7» &aВы использовали шар огня'
+    title: false
+    titleText: Маладец растения выращены!
+air_ball:
+  modelData: 5001
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+  material: PLAYER_HEAD
+  name: '&f&lШар Воздуха'
+  lore:
+  - '&cПроклятие утраты '
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&7Левитация II (00:08)'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +2.3 Урон атаки'
+  - '&9 +35% Скорость передвижения'
+  - '&9 +1.5 Отбрасывание атаки'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&f&lШар Воздуха &7» &aВы использовали шар воздуха'
+    title: false
+    titleText: Маладец растения выращены!
+water_ball:
+  modelData: 5005
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+  material: PLAYER_HEAD
+  name: '&9&lШар Воды'
+  lore:
+  - '&cПроклятие утраты '
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&7Подводное дыхание (01:00)'
+  - '&7Грация дельфина (00:10)'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +30% Скорость передвижения'
+  - '&9 +12 Макс. здоровье'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&9&lШар Воды &7» &aВы использовали шар воды'
+    title: false
+    titleText: Маладец растения выращены!
+earth_ball:
+  modelData: 5002
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+  material: PLAYER_HEAD
+  name: '&6&lШар Земли'
+  lore:
+  - '&cПроклятие утраты '
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&7Спешка II (00:08)'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +2 Сопротивление отбрасыванию'
+  - '&9 +4 Прочность брони'
+  - '&9 +4.5 Броня'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&6&lШар Земли &7» &aВы использовали шар земли'
+    title: false
+    titleText: Маладец растения выращены!
+harmony_ball:
+  modelData: 5006
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+  name: '&d&lШар Порядка'
+  lore:
+  - '&cПроклятие утраты '
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&7Регенерация II (00:08)'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +15% Скорость передвижения'
+  - '&9 +2 Броня'
+  - '&9 +20 Макс. здоровье'
+  material: PLAYER_HEAD
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&d&lШар Порядка &7» &aВы использовали шар порядка'
+    title: false
+    titleText: Маладец растения выращены!
+god_ball:
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjZkNDI3YTg5YzRjYmZkOTk4ODI2YzY0MjViNjNiZmM3ZmJkMmVkZjgxZWI3ZjUyODE4NmJlNjZjNTQ1ZTc5In19fQ==
+  name: '&f&lШАР БОГА'
+  lore:
+  - '&cПроклятие утраты '
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&7Сопротивление III (00:06)'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +25% Скорость'
+  - '&9 +3 Броня'
+  - '&9 +2.7 Урон'
+  material: PLAYER_HEAD
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageReload: '&f&lШАР БОГА &7» &fПерезарядка &b%time% &fсек'
+pegas_ball:
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmU3OGM0NzYyNjc0ZGRlOGIxYTVhMWU4NzNiMzNmMjhlMTNlN2MxMDJiMTkzZjY4MzU0OWIzOGRjNzBlMCJ9fX0=
+  name: '&b&lГолова Пегаса'
+  lore:
+  - '&cПроклятие утраты '
+  - '&b&lПри нажатии SHIFT:'
+  - '&b&lВы получаете СКОРОСТЬ III (0:10)'
+  - ''
+  - '&7Когда во второстепенной руке:'
+  - '&9+0.3 Скорость атаки'
+  - '&9+15 Максимальное здоровье'
+  - '&9+2.5 Урон'
+  - '&9+5 Броня'
+  material: PLAYER_HEAD
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageReload: '&b&lГолова Пегаса &7» &fПерезарядка &b%time% &fсек'
+chaos_ball:
+  modelData: 10001
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+  material: PLAYER_HEAD
+  name: '&5&lШар Хаоса'
+  lore:
+  - '&cПроклятие утраты '
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&7В радиусе 8 блоков'
+  - '&7Слабость II (00:10)'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +2.5 Броня'
+  - '&9 -10 Макс. здоровье'
+  - '&9 +3 Урон атаки'
+  - '&9 +0.4 Скорость атаки'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&5&lШар Хаоса &7» &aВы использовали шар хаоса'
+    title: false
+    titleText: Маладец растения выращены!
+light_ball:
+  modelData: 5004
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+  material: PLAYER_HEAD
+  name: '&e&lШар Света'
+  lore:
+  - '&cПроклятие утраты '
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&7В радиусе 16 блоков'
+  - '&7Светлячок (01:00)'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +2 Урон атаки'
+  - '&9 +3.5 Удача'
+  - '&9 +3 Броня'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&e&lШар Света &7» &aВы использовали шар света'
+    title: false
+    titleText: Маладец растения выращены!
+draconid_totem:
+  material: TOTEM_OF_UNDYING
+  name: '&6Тотем Драконида'
+  lore:
+  - '&7Срабатывает, когда'
+  - '&7лежит в инвентаре'
+healing_potion:
+  name: Целительное зелье
+  lore:
+  - чет там
+  material: POTION
+witch_totem:
+  material: TOTEM_OF_UNDYING
+  name: '&5Тотем Ведьмы'
+  lore:
+  - '&7Сохраняет эффекты'
+farm_ball:
+  name: '&aШар огородника'
+  lore:
+  - '&cПроклятие утраты'
+  - '&7Удача III (На растения)'
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&9Выращивает растения вокруг вас'
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWFmMzI4Yzg3YjA2ODUwOWFjYTk4MzRlZmFjZTE5NzcwNWZlNWQ0ZjA4NzE3MzFiN2IyMWNkOTliOWZkZGMifX19
+  notification:
+    sound: true
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&aШар Огородника &7» &aВы использовали шар огородника'
+    title: false
+    titleText: Маладец растения выращены!
+random_potion:
+  name: '&b&lРандомное зелье'
+  lore:
+  - '&9&kРандомное зелье'
+  - '&9Дает 3 случайных эффекта'
+  material: POTION
+random_egg:
+  name: '&b&lРандомное яйцо'
+  lore:
+  - ''
+  - '  &9Призывает: &k1234567'
+  - ''
+  material: PIG_SPAWN_EGG
+dracula_head:
+  name: '&c&lГолова Люцифера'
+  lore:
+  - '&cПроклятие утраты'
+  - '&r'
+  - '&7Вампиризм'
+  - '&r'
+  - '&7Когда надето на голову:'
+  - '&9+19% Скорость'
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmU5YWMwY2MwNWY1MjgwNTEwZjkxNjcyMWQ3ODgyOTU1YzY4MzE0Yzg5MTcwZGU4MzVkM2QzMTY0MDYwM2U5YiJ9fX0=
+cobra_ball:
+  name: '&2&lГолова Кобры'
+  lore:
+  - '&cПроклятие утраты'
+  - '&r'
+  - '&7Когда во второй руке:'
+  - '&a+3.0 к Урону'
+  - '&a+20% к Скорости атаки'
+  - '&a+2.5 к Стойкости'
+  - '&aОтравляет врагов ядом'
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRhMjgxM2Q0ZjVhY2Q2OWVkNTkwYzFkOGE0NDJiNTk1NTE5ZGNiYzBlMTcxOThhZGZhYWFhZjE1Zjg5YjAifX19
+bunny_ball:
+  name: '&8&lШар BUNNY'
+  lore:
+  - '&cПроклятие утраты'
+  - '&r'
+  - '&7Когда во второй руке:'
+  - '&9+3.9 к Броне'
+  - '&9+21% к Скорости'
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGNhMDNmN2U2Mzg1MTJjNzBhNDRjNDI5OTQyZTc4YzM2YTNkYWY5ZDBhNTMyOThhOWU4NjYyYzJiNjMyZTEyOSJ9fX0=
+neptun_trident:
+  name: '&b&lТрезубец Нептуна'
+  lore:
+  - '&7Даёт рывок к цели, при успешном попадании трезубцем на расстоянии'
+  material: TRIDENT
+clear_arrow:
+  name: '&f&lКлирик'
+  lore:
+  - '&9Очищает все эффекты c врага'
+  material: TIPPED_ARROW
+heart_of_hydra:
+  material: HEART_OF_THE_SEA
+  name: '&5Сердце Гидры'
+  lore:
+  - При использовании сохраняет ваши вещи
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTg5ZTgwNWJkNmYxNmVjYzI0NTJhZGQxOGU4Zjg2YTIxN2RlNjZmYjRiY2U0MTkwNDZmMWI5NjExYWJkOGYifX19
+kratos_axe:
+  material: NETHERITE_AXE
+  name: '&c&lТопор Кратоса'
+  lore:
+  - '&r'
+  - '&7Когда в руке'
+  - '&cЗамедление II'
+shears:
+  material: SHEARS
+  name: '&6&lСупер Ножницы &7- &63 &7использований'
+  lore:
+  - '&7Использований: 3'
+  - '&7Этими ножницами можно &6ломать &7спавнера'
+  - '&7Время ломания: &625 секунд'
+  - ''
+scroll_of_exp:
+  material: FLOWER_BANNER_PATTERN
+  name: '&eСвиток опыта'
+  lore:
+  - ''
+  - '  &e%bar%  '
+  - '  &70 &fꐇ  '
+  - ''
+  - ''
+  - '&9Когда во второй руке:'
+  - '  &eСобирает в себя весь опыт'
+  - ''
+  - '&9Когда в основной руке:'
+  - '&9При нажатии ПКМ:'
+  - '  &eДает вам 5 опыта'
+  - ''
+anti_fly:
+  victimMessage: '&5Анти Полет &7» &cВы не можете взлететь!'
+  material: FIREWORK_STAR
+  name: '&5Анти Полет'
+  lore:
+  - '&cПроклятье утраты'
+  - ''
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&9Запрещает полеты в радиусе 16 блоков'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&5Анти Полет &7» &fВы использовали &5Анти Полет'
+    title: false
+    titleText: Маладец растения выращены!
+dark_pulse:
+  material: FIREWORK_STAR
+  name: '&5&lТёмный Пульс'
+  lore:
+  - '&7'
+  - '&7Когда во второй руке'
+  - '&7При нажатии SHIFT:'
+  - '&9В радиусе 16 блоков'
+  - '&9будут ослеплены все сущности.'
+  - '&7'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&5&lТёмный Пульс &7» &fВы использовали &5Тёмный Пульс'
+    title: false
+    titleText: ''
+trap:
+  material: HEART_OF_THE_SEA
+  name: '&b&lЛовушка'
+  lore:
+  - '&cПроклятие утраты'
+  - ''
+  - '&7При нажатии ПКМ:'
+  - '&9Ставит ловушку вокруг игрока'
+  - '&9на 10 секунд'
+  notification:
+    sound: false
+    message: false
+    title: false
+  duration: 10
+  schematic: trapka3.schem
+  allowedWorlds:
+  - world_nether
+  - world_the_end
+  - world
+expColorTag: '&7'
+region: '&4Регион тут!'
+spawnWorld: spawn
+witchTotemMessage: '&5Тотем Ведьмы &7» &aВы сохранили свои эффекты'
+draconidTotemMessage: '&6Тотем Драконида &7» &cПотрачен тотем'
+spawnLocation:
+  world: world
+  x: 0
+  y: 100
+  z: 0
+antiFlyTime: 10
+antiflyCooldown: 15
+antiflyCooldownMessage: '&5Анти Полет &7» &fПерезарядка &b%time% &fсек'
+farmRadius: 15
+farmCooldown: 30
+farmBallCooldown: '&aШар огородника &8» &fПерезарядка &b%time% &fсек'
+regenerationTime: 10
+regenerationCooldown: 30
+regenerationTexture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2VkMWBiYTczZjYzOWY0YmM0MjJkNDgxOTZjNzE1MTk3YmUyNzEyYzNiOTYyYzk3ZWJmOWU5ZWQ4ZWZhMDI1In19fQ==
+regenerationBallCooldown: '&d&lШар Порядка &7» &fПерезарядка &b%time% &fсек'
+waterCooldown: 120
+waterBallCooldown: '&9&lШар Воды &7» &fПерезарядка &b%time% &fсек'
+lightCooldown: 60
+lightBallCooldown: '&e&lШар Света &7» &fПерезарядка &b%time% &fсек'
+earthCooldown: 60
+earthBallCooldown: '&6&lШар Земли &7» &fПерезарядка &b%time% &fсек'
+chaosCooldown: 60
+chaosBallCooldown: '&5&lШар Хаоса &7» &fПерезарядка &b%time% &fсек'
+airCooldown: 60
+airBallCooldown: '&f&lШар Воздуха &7» &fПерезарядка &b%time% &fсек'
+darkPulseCooldown: 60
+darkPulseCooldownMessage: '&5&lТёмный Пульс &7» &fПерезарядка &b%time% &fсек'
+redbull:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTBlNDVjNDI1NzU2M2FkYTYzNGM3YTdjZjE2NjQxMDk4MjljNjE1ZGZhNDFhZGM2MzE3ZWNjOWYxM2FkIn19fQ==
+  name: '&b&lШар Ред Булла'
+  lore:
+  - '&cПроклятие утраты'
+  - '&7При экипировке в левой руке:'
+  - '&9+3 Урон атаки'
+  - '&9-8 Макс. здоровье'
+  - '&9+2 Броня'
+fanta:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJlOTUwNWEzOGExNGQxNTEyYzc4OTJmYzQ0ZDNkN2NlNjMzOGIxYmYwZjkxMjM3MjFiMTIxYTE0YjA5NWEzIn19fQ==
+  name: '&6&lШар Фанты'
+  lore:
+  - '&cПроклятие утраты'
+  - '&7При экипировке в левой руке:'
+  - '&9+10 Макс. здоровье'
+  - '&9+4 Броня'
+sprite:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjhhMzRkODZhN2JiMTNkNDVhZmRjNTBkM2RjZTVlZWQ5NWUxODQ0ZmJkZWUwY2NhNzUzYzZkMzM0NmUzMzllIn19fQ==
+  name: '&a&lШар Спрайта'
+  lore:
+  - '&cПроклятие утраты'
+  - '&7При экипировке в левой руке:'
+  - '&9+2 Урон атаки'
+  - '&9+6 Макс. здоровье'
+  - '&9+30% Скорость передвижения'
+tea:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDIxNjhkZmM1MTNjMzFiMWUxYzJkODUzZTgxNjkwMTUzODFjODM3OGVlZTIyNGFlNmRiYjFlMTI0ODVlOWE5OCJ9fX0=
+  name: '&2&lЧашка Зелёного Чая'
+  lore:
+  - '&cПроклятие утраты'
+  - '&7При экипировке в левой руке:'
+  - '&9+20 Макс. здоровье'
+  - '&9+10 Удача'
+  - '&9+20% Скорость передвижения'
+pepsi:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmJiYWU2ZGY5OWRjODJiZWFmNDlkMDY0ZGY3NGExYmJjMTVlOGUzNzY1MzMyNzY5MTJjOGM4ZmU1OWNiNGY0In19fQ==
+  name: '&9&lШар Пепси'
+  lore:
+  - '&cПроклятие утраты'
+  - '&7При экипировке в левой руке:'
+  - '&9+2 Урон атаки'
+  - '&9+0.3 Скорость атаки'
+  - '&9-25% Скорость передвижения'
+cola:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjlmYTMxNjM1YTZiY2JkNjAwNjEzNTYxNTQ5YTMwYzE4ODg4ZWQ2MmZiMDViZjJkYTIzMTM5OGY4ODJlYTNkIn19fQ==
+  name: '&c&lШар Кока-Колы'
+  lore:
+  - '&cПроклятие утраты'
+  - '&7При экипировке в левой руке:'
+  - '&9+1.5 Урон атаки'
+  - '&9+0.3 Скорость атаки'
+  - '&9+30% Скорость передвижения'
+  - '&9-1.5 Броня'
+summer:
+  material: POTION
+  name: '&c&lЛетнее Зелье'
+  lore:
+  - '&7Неизготавливаемое зелье'
+  - '&9Скорость II (02:00)'
+  - '&9Сила II (02:00)'
+  - '&9Огнестойкость II (02:00)'
+  effects:
+  - type: SPEED
+    duration: 2400
+    amplifier: 1
+  - type: INCREASE_DAMAGE
+    duration: 2400
+    amplifier: 1
+  - type: FIRE_RESISTANCE
+    duration: 2400
+    amplifier: 1
+lotos:
+  material: NETHERITE_SWORD
+  model-data: 1001
+  name: '&4&lАлый Лотос'
+  lore:
+  - '&7Заговор огня II'
+  - '&7Добыча III'
+  - '&7Острота VI'
+  - '&7Прочность III'
+oskolok:
+  material: BUBBLE_CORAL
+  model-data: 1001
+  name: '&5Осколок Энда'
+  lore:
+  - '&7Сезонный предмет'
+zeny:
+  material: POTION
+  name: '&6&lЗелье Зени'
+  lore:
+  - '&7Неизготавливаемое зелье'
+  - '&9Сопротивление III (00:45)'
+  - '&9Прибавка здоровья IV (00:30)'
+  - '&9Слепота III (00:30)'
+  effects:
+  - type: DAMAGE_RESISTANCE
+    duration: 900
+    amplifier: 2
+  - type: HEALTH_BOOST
+    duration: 600
+    amplifier: 3
+  - type: BLINDNESS
+    duration: 600
+    amplifier: 2
+andreypl:
+  material: POTION
+  name: '&c&lЗелье АндрейПЛа'
+  lore:
+  - '&7Неизготавливаемое зелье'
+  - '&9Скорость III (01:00)'
+  - '&9Невидимость (01:30)'
+  - '&9Сила (01:00)'
+  - '&9Прибавка здоровья (01:00)'
+  effects:
+  - type: SPEED
+    duration: 1200
+    amplifier: 2
+  - type: INVISIBILITY
+    duration: 1800
+    amplifier: 0
+  - type: INCREASE_DAMAGE
+    duration: 1200
+    amplifier: 0
+  - type: HEALTH_BOOST
+    duration: 1200
+    amplifier: 0
+netherplay:
+  material: SPLASH_POTION
+  name: '&2&lЗелье НезерПлея'
+  lore:
+  - '&7Неизготавливаемое зелье'
+  - '&9Слепота III (00:30)'
+  - '&9Отравление III (00:30)'
+  - '&9Тошнота (00:30)'
+  effects:
+  - type: BLINDNESS
+    duration: 600
+    amplifier: 2
+  - type: POISON
+    duration: 600
+    amplifier: 2
+  - type: CONFUSION
+    duration: 600
+    amplifier: 0
+domer:
+  material: POTION
+  name: '&f&lЗелье Домера'
+  lore:
+  - '&7Неизготавливаемое зелье'
+  - '&9Сила III (01:00)'
+  - '&9Свечение (05:00)'
+  - '&9Скорость III (01:00)'
+  - '&9Иссушение (00:40)'
+  effects:
+  - type: INCREASE_DAMAGE
+    duration: 1200
+    amplifier: 2
+  - type: GLOWING
+    duration: 6000
+    amplifier: 0
+  - type: SPEED
+    duration: 1200
+    amplifier: 2
+  - type: WITHER
+    duration: 800
+    amplifier: 0
+beff:
+  material: SPLASH_POTION
+  name: '&d&lЗелье Беффа'
+  lore:
+  - '&7Неизготавливаемое зелье'
+  - '&9Прибавка здоровья III (00:30)'
+  - '&9Мгновенное исцеление IV'
+  - '&9Регенерация III (00:30)'
+  - '&9Слабость (01:00)'
+  effects:
+  - type: HEALTH_BOOST
+    duration: 600
+    amplifier: 2
+  - type: HEAL
+    duration: 1
+    amplifier: 3
+  - type: REGENERATION
+    duration: 600
+    amplifier: 2
+  - type: WEAKNESS
+    duration: 1200
+    amplifier: 0
+items:
+  shears:
+    inRegion: '&6&lСупер Ножницы &8» &cТы находишься в регионе, действие невозможно'
+    isBreaked: '&6&lСупер Ножницы &8» &fПодождите &6%time% &fсек.'
+    cantBreak: '&6&lСупер Ножницы &8» &cДействие невозможно, недостаточно использований'
+    breakMessage: '&6&lСупер Ножницы &8» &cНожницы сломались!'
+blood_ball:
+  modelData: 5011
+  material: PLAYER_HEAD
+  name: '&#AA0000&lШар Крови'
+  cooldown: 45
+  cooldownMessage: '&c&lШар Крови &7» &cПодождите %time% сек. перед повторным использованием!'
+  lore:
+  - '&cПроклятие утраты'
+  - ''
+  - '&7Пока во второй руке:'
+  - '&a+3.5 &7к броне'
+  - '&a+2 &7к урону'
+  - '&c-10% &7к скорости передвижения'
+  - ''
+  - '&7При нажатии SHIFT:'
+  - '&7В радиусе &615 &7блоков'
+  - '&cМоментальный урон 2'
+  - '&8Игнорирует броню'
+  notification:
+    sound: true
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&#AA0000&lШар Крови &7» &aВы использовали способность шара!'
+    title: false
+    titleName: ''
+    titleText: ''
+dark_ball:
+  modelData: 5010
+  material: PLAYER_HEAD
+  name: '&#AA00AA&lШар Тьмы'
+  cooldown: 45
+  cooldownMessage: '&5&lШар Тьмы &7» &cПодождите %time% сек. перед повторным использованием!'
+  lore:
+  - '&cПроклятие утраты'
+  - ''
+  - '&7Пока во второй руке:'
+  - '&a+2 &7к урону'
+  - '&a+30% &7к скорости передвижения'
+  - '&a+6 &7к максимальному здоровью'
+  - ''
+  - '&7При нажатии SHIFT:'
+  - '&7В радиусе &615 &7блоков'
+  - '&cТьма (00:06)'
+  notification:
+    sound: true
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&#AA00AA&lШар Тьмы &7» &aВы использовали способность шара!'
+    title: false
+    titleName: ''
+    titleText: ''
+lightning_ball:
+  modelData: 5009
+  material: PLAYER_HEAD
+  name: '&#FF55FF&lШар Молнии'
+  cooldown: 30
+  cooldownMessage: '&d&lШар Молнии &7» &cПодождите %time% сек. перед повторным использованием!'
+  lore:
+  - '&cПроклятие утраты'
+  - ''
+  - '&7Пока во второй руке:'
+  - '&a+3 &7к урону'
+  - '&a+25% &7к скорости передвижения'
+  - ''
+  - '&7При нажатии SHIFT:'
+  - '&9Скорость атаки +0.35 (00:08)'
+  notification:
+    sound: true
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&#FF55FF&lШар Молнии &7» &aВы использовали способность шара!'
+    title: false
+    titleName: ''
+    titleText: ''
+ice_ball:
+  modelData: 5008
+  material: PLAYER_HEAD
+  name: '&#55FFFF&lШар Льда'
+  cooldown: 45
+  cooldownMessage: '&b&lШар Льда &7» &cПодождите %time% сек. перед повторным использованием!'
+  lore:
+  - '&cПроклятие утраты'
+  - ''
+  - '&7Пока во второй руке:'
+  - '&a+10 &7к максимальному здоровью'
+  - '&a+2.5 &7к броне'
+  - ''
+  - '&7При нажатии SHIFT:'
+  - '&7В радиусе &68 &7блоков'
+  - '&cЗаморозка (00:04)'
+  notification:
+    sound: true
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: true
+    messageText: '&#55FFFF&lШар Льда &7» &aВы использовали способность шара!'
+    title: false
+    titleName: ''
+    titleText: ''
+dhelper_ball:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDA2NWI0OTU3NzdiYTg0MmQyMmRjYTY2M2U5Zjc5NjE3ZDhiZDliOTgzZDQyNGUzNmRkN2Q5OTMwNGJhMjUwOCJ9fX0=
+  name: '&#FFAA00&lШар Д.Хелпера'
+  lore:
+  - '&cПроклятие утраты'
+  - '&7+7.0 к здоровью'
+  - '&7+0.6 к скорости атаки'
+  - '&7+3 к стойкости'
+  - ''
+  - '&7=========================='
+  - ''
+  - '&7Доступно в наборе: &6&lDHELPER'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+tiger_head:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmMxNjJjMTZlMDE0MzNiM2RhNjY3NGQ2NDJjM2VhYjRiZTllNmQ3MWUyMGEzMzI1NTY0YzRkMDNhODEyNjA2YSJ9fX0=
+  name: '&#FFAA00&lТигринная голова'
+  lore:
+  - '&cПроклятие утраты'
+  - '&cКогда надето на голове:'
+  - '&6+2.5 к урону'
+  - '&6+25% к скорости'
+  - '&6+1 здоровье'
+  - ''
+  - '&7=========================='
+  - ''
+  - '&7Доступно в наборе: &6&lTIGER'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+easter_egg:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGYyYTUxNzM4NzkwNDMyOTAxNmE4ZTI1NmM0YjU1MTkyYTZjOWIxNzIwZTQ5YjVhNDQwMTkyNzZjOWMyZmJiMyJ9fX0=
+  name: '&#FFFF55&lПасхальное яйцо'
+  lore:
+  - '&cПроклятие утраты'
+  - '&cКогда во второй руке:'
+  - '&e+3 к урону'
+  - '&e+5.5 к стойкости'
+  - '&e+6 к здоровью'
+  - ''
+  - '&7=========================='
+  - ''
+  - '&7Доступно в наборе: &f&lRABBIT'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+cheater_ball:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDM3ZGUwY2M4NGZhMGNmMDAwZjdiZGY1ZjJkODYxZjY3Y2VkZmMxMjBhNWNiYTFiZDg4ODU2NGE5NGY0NGM4OSJ9fX0=
+  name: '&#55FF55&lШар Читера'
+  lore:
+  - '&cПроклятие утраты'
+  - '&a&l+1 к Урону'
+  - '&c&l-1 к Броне'
+  - '&a&l+6 к Здоровью'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +1 Урон атаки'
+  - '&9 -1 Броня'
+  - '&9 +6 Макс. здоровье'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+schoolboy_ball:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjUyNDQ2NDgxZDcwNDcxYmE2MTE3N2I1MWNiZjhhMDk4YzcwMzI0ZTM3ODZiOTc0NDdjOTA5ZjA3NzY2OWI3YiJ9fX0=
+  name: '&#FFFF55&lШар Школьника'
+  lore:
+  - '&cПроклятие утраты'
+  - '&a&l+15% к Скорости передвижения'
+  - '&a&l+1.5 к Урону'
+  - '&c&l-3 к Здоровью'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +15% Скорость передвижения'
+  - '&9 +1.5 Урон атаки'
+  - '&9 -3 Макс. здоровье'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+teacher_ball:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjY2YjhlZmFmY2UxMzM2YmRkMWNjNDM2NzFiMWFjYmIwZjMzY2Y1NDE4YmYxM2JhOTIxNGQ2Y2RjZWMwMWUxOSJ9fX0=
+  name: '&#5555FF&lШар Учителя'
+  lore:
+  - '&cПроклятие утраты'
+  - '&a&l+8 к Здоровью'
+  - '&a&l+3 к Броне'
+  - '&c&l-1 к Урону'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +8 Макс. здоровье'
+  - '&9 +3 Броня'
+  - '&9 -1 Урон атаки'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+moder_ball:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzVhNzY2Njg3ZmQyZWI1ZGViNmMxZDdiMmI2ODkyNmFkOGMzYjJhYjQ1OWJiMmQyZWY2MGYyNDY1NjExNzdlOCJ9fX0=
+  name: '&#55FFFF&lШар Модера'
+  lore:
+  - '&cПроклятие утраты'
+  - '&a&l+3.5 к Броне'
+  - '&a&l+10 к Здоровью'
+  - '&c&l-15% к Скорости передвижения'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 -15% Скорость передвижения'
+  - '&9 +3.5 Броня'
+  - '&9 +10 Макс. здоровье'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+warden_ball:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmNmMzY3NGIyZGRjMGVmN2MzOWUzYjljNmI1ODY3N2RlNWNmMzc3ZDJlYjA3M2YyZjNmZTUwOTE5YjFjYTRjOSJ9fX0=
+  name: '&#00AAAA&lШар Вардена'
+  lore:
+  - '&cПроклятие утраты'
+  - '&a&l+14 к Здоровью'
+  - '&a&l+2 к Урону'
+  - '&a&l+2 к Броне'
+  - '&c&l-30% Скорости передвижения'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +14 Макс. здоровье'
+  - '&9 +2 Броня'
+  - '&9 -30% Скорость передвижения'
+  - '&9 +2 Урон атаки'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+admin_ball:
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWY0YzIxZDE3YWQ2MzYzODdlYTNjNzM2YmZmNmFkZTg5NzMxN2UxMzc0Y2Q1ZDliMWMxNWU2ZTg5NTM0MzIifX19
+  name: '&#FFAA00&lШар Админа'
+  lore:
+  - '&cПроклятие утраты'
+  - '&a&l+3 к Броне'
+  - '&a&l+10 к Здоровью'
+  - '&a&l+2 к Урону'
+  - ''
+  - '&7При экипировке в левой руке:'
+  - '&9 +10 Макс. здоровье'
+  - '&9 +2 Урон атаки'
+  - '&9 +3 Броня'
+  notification:
+    sound: false
+    soundType: ENTITY_EXPERIENCE_ORB_PICKUP
+    message: false
+    messageText: ''
+    title: false
+    titleName: ''
+    titleText: ''
+potion_gru:
+  material: POTION
+  name: '&#AA00AA&lЗелье Грю'
+  lore:
+  - '&9Медлительность II (00:30)'
+  - '&9Слабость II (00:30)'
+  - '&9Усталость (00:20)'
+  effects:
+  - type: SLOWNESS
+    duration: 600
+    amplifier: 1
+  - type: WEAKNESS
+    duration: 600
+    amplifier: 1
+  - type: MINING_FATIGUE
+    duration: 400
+    amplifier: 0
+  color: '#4B0082'
+potion_felix:
+  material: POTION
+  name: '&#FFAA00&lФеликс Фелицис'
+  lore:
+  - '&9Удача II (03:00)'
+  - '&9Спешка II (03:00)'
+  - '&9Невидимость (01:30)'
+  - '&9Регенерация II (01:00)'
+  effects:
+  - type: LUCK
+    duration: 3600
+    amplifier: 1
+  - type: HASTE
+    duration: 3600
+    amplifier: 1
+  - type: INVISIBILITY
+    duration: 1800
+    amplifier: 0
+  - type: REGENERATION
+    duration: 1200
+    amplifier: 1
+  color: '#FFD700'
+potion_maleficent:
+  material: POTION
+  name: '&#AA0000&lПроклятие Малефисенты'
+  lore:
+  - '&9Отравление II (00:30)'
+  - '&9Слепота (00:20)'
+  - '&9Иссушение (00:15)'
+  - '&9Тошнота (00:20)'
+  effects:
+  - type: POISON
+    duration: 600
+    amplifier: 1
+  - type: BLINDNESS
+    duration: 400
+    amplifier: 0
+  - type: WITHER
+    duration: 300
+    amplifier: 0
+  - type: NAUSEA
+    duration: 400
+    amplifier: 0
+  color: '#013220'
+potion_mutagen:
+  material: POTION
+  name: '&#00AA00&lМутаген Черепашек-Ниндзя'
+  lore:
+  - '&9Сопротивление II (02:00)'
+  - '&9Прибавка здоровья II (02:00)'
+  - '&9Поглощение (01:00)'
+  - '&9Огнестойкость (02:00)'
+  effects:
+  - type: RESISTANCE
+    duration: 2400
+    amplifier: 1
+  - type: HEALTH_BOOST
+    duration: 2400
+    amplifier: 1
+  - type: ABSORPTION
+    duration: 1200
+    amplifier: 0
+  - type: FIRE_RESISTANCE
+    duration: 2400
+    amplifier: 0
+  color: '#6B8E23'
+potion_formula_x:
+  material: POTION
+  name: '&#FF55FF&lФормула Икс'
+  lore:
+  - '&9Сила III (01:30)'
+  - '&9Скорость II (01:30)'
+  effects:
+  - type: STRENGTH
+    duration: 1800
+    amplifier: 2
+  - type: SPEED
+    duration: 1800
+    amplifier: 1
+  color: '#FF1493'
+potion_avatar:
+  material: POTION
+  name: '&#55FFFF&lАватарское Состояние'
+  lore:
+  - '&9Сила III (01:30)'
+  - '&9Скорость II (01:30)'
+  - '&9Регенерация II (01:00)'
+  - '&9Огнестойкость (01:30)'
+  effects:
+  - type: STRENGTH
+    duration: 1800
+    amplifier: 2
+  - type: SPEED
+    duration: 1800
+    amplifier: 1
+  - type: REGENERATION
+    duration: 1200
+    amplifier: 1
+  - type: FIRE_RESISTANCE
+    duration: 1800
+    amplifier: 0
+  color: '#66CCFF'
+frostmourne:
+  material: NETHERITE_SWORD
+  unbreakable: true
+  name: '&#55FFFF&lФростморн'
+  lore:
+  - '&7Заговор огня II'
+  - '&7Острота VI'
+  - '&7Прочность III'
+  - '&9Неразрушаемый'
+mace_weapon:
+  material: MACE
+  name: '&#FFAA00Булава'
+  lore:
+  - '&7Плотность V'
+  - '&7Шустрое подкрадывание III'
+  - '&7Порыв ветра III'
+gravimol:
+  material: MACE
+  name: '&#5555FF&lГравиМол'
+  lore:
+  - '&7Пролом IV'
+  - '&7Заговор огня II'
+  - '&7Починка'
+  - '&7Прочность III'
+  - '&7Порыв ветра III'
+farm_sword:
+  material: NETHERITE_SWORD
+  name: '&#FFAA00Фарм Меч'
+  lore:
+  - '&7Добыча V'
+  - '&7Прочность V'
+fisher:
+  material: FISHING_ROD
+  name: '&#00AAAA&lРыбачок'
+  lore:
+  - '&7Везение моря V'
+  - '&7Приманка V'
+  - '&7Починка'
+  - '&7Прочность III'
+bow_cannon:
+  material: BOW
+  name: '&#AAAAAA&lПушечка'
+  lore:
+  - '&7Воспламенение'
+  - '&7Бесконечность'
+  - '&7Починка'
+  - '&7Сила V'
+  - '&7Отбрасывание V'
+  - '&7Прочность II'
+sekira:
+  material: NETHERITE_AXE
+  name: '&#FFAA00&lСекира'
+  lore:
+  - '&7Эффективность X'
+  - '&7Удача III'
+  - '&7Прочность III'
+mason_pickaxe:
+  material: NETHERITE_PICKAXE
+  name: '&#FFAA00Кирка Каменщика'
+  lore:
+  - '&7Эффективность X'
+  - '&7Прочность III'
+sand_shovel:
+  material: NETHERITE_SHOVEL
+  name: '&#FFAA00&lЛопата &#555555Песочника '
+  lore:
+  - '&7Эффективность VIII'
+  - '&7Удача III'
+  - '&7Прочность III'
+domer_crossbow:
+  material: CROSSBOW
+  name: '&#FFAA00Арбалет Домера'
+  lore:
+  - '&7Починка'
+  - '&7Тройной выстрел'
+  - '&7Пробивание IV'
+  - '&7Сила V'
+  - '&7Быстрая перезарядка III'
+  - '&7Прочность III'
+lucky_pickaxe:
+  material: NETHERITE_PICKAXE
+  name: '&#AA00AA&lВезунчик'
+  lore:
+  - '&7Удача V'
+  - '&7Починка'
+  - '&7Прочность III'
+gypsy_shield:
+  material: SHIELD
+  unbreakable: true
+  name: '&#FFAA00Цыганский щит'
+  lore:
+  - '&7Шипы X'
+  - '&9Неразрушаемый'
+angel_wings:
+  material: ELYTRA
+  name: '&#00AAAA&lКрылья Ангела'
+  lore:
+  - '&7Починка'
+  - '&7Шипы'
+  - '&7Прочность V'

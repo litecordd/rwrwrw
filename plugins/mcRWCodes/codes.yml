@@ -1,0 +1,31 @@
+codes:
+  sereja2200:
+    enabled: true
+    max-uses: -1
+    per-player: 1
+    expire-at: 0
+    used: 3
+    commands:
+    - p give %player% 500
+    - p give %player% 100
+    users:
+      fd1a6df7-3f2c-3fb1-9bb4-3598974b8ccc: 1
+      358e2d40-2f5a-3394-827e-8171ce9dad4c: 1
+      0ec344d0-21fb-3665-9f37-7bf6887d4c17: 1
+  itz_solv1x:
+    enabled: true
+    max-uses: -1
+    per-player: 1
+    expire-at: 0
+    used: 0
+    commands: []
+  bmdshrdss:
+    enabled: true
+    max-uses: 1
+    per-player: 1
+    expire-at: 0
+    used: 1
+    commands:
+    - p give %player% 500
+    users:
+      358e2d40-2f5a-3394-827e-8171ce9dad4c: 1

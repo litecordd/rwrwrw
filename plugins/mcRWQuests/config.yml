@@ -1,0 +1,2720 @@
+# ╔════════════════════════════════════════════════════════════════╗
+# ║                     НАСТРОЙКИ ПЛАГИНА                         ║
+# ╚════════════════════════════════════════════════════════════════╝
+settings:
+  menu_rows: 6
+  menu_name: "&fꈁꀃ"
+
+# ╔════════════════════════════════════════════════════════════════╗
+# ║                    ОТОБРАЖЕНИЕ НАГРАД                         ║
+# ╚════════════════════════════════════════════════════════════════╝
+rewards:
+  unlock-reward:
+    name: "&b&lНаграда:"
+    lore:
+      - "&aНажмите, чтобы получить награду"
+  already-given:
+    name: "&b&lНаграда:"
+    lore:
+      - "&cВы уже получили награду"
+  locked-reward:
+    name: "&b&lНаграда:"
+    lore:
+      - "&cПройди этап, чтобы забрать награду"
+
+# ╔════════════════════════════════════════════════════════════════╗
+# ║                       СООБЩЕНИЯ                               ║
+# ╚════════════════════════════════════════════════════════════════╝
+messages:
+  ready_to_complete:
+    - "&l&6┎"
+    - "&l&6┃ &lЗАДАНИЕ ВЫПОЛНЕНО "
+    - "&l&6┃ &fСледующее задание разблокировано"
+    - "&l&6┖"
+  quests_no_ready:
+    - "&6Джамшут &7» &cТы ещё не готов к этим квестам."
+  successful_reward:
+    - "&6Джамшут &7» &aВаша награда была выдана. Спасибо за прохождение этапа."
+  reward_not_ready:
+    - "&6Джамшут &7» &cВыполните этап, чтобы получить награду"
+  reward_name:
+    - "&b&lНаграда:"
+  reward_ready:
+    - "&r&aНажмите, чтобы забрать свою награду&r"
+  quest_title:
+    - "&6<quest_title>"
+  quest_completed_description:
+    - "&r&r"
+    - "&r&7Для выполнения данного квеста&r"
+    - "&r&7Вам нужно <quest_type>:&r"
+    - "&r&6<quest_target>&r"
+    - "&r&7&r"
+    - "&r&7Прогресс: &6<quest_requirement>&7/&6<quest_requirement>&r"
+    - "&r&7Статус: &aВыполнено&r"
+    - "&r&r"
+    - "&r&7Вы можете пропустить квест с помощью &6RW+&r"
+    - "&r&6Вы уже прошли квест&r"
+    - ""
+  quest_not_completed_description:
+    - "&r&r"
+    - "&r&7Для выполнения данного квеста&r"
+    - "&r&7Вам нужно <quest_type>:&r"
+    - "&r&6<quest_target>&r"
+    - "&r&7&r"
+    - "&r&7Прогресс: &6<quest_progress>&7/&6<quest_requirement>&r"
+    - "&r&7Статус: &cНе выполнено&r"
+    - "&r&r"
+    - "&r&7Вы можете пропустить квест с помощью &6RW+&r"
+    - "&r&6/skipquest %id% %quest_id% &7(Осталось <quest_skip> раз)&r"
+    - ""
+  quest_not_opened:
+    - ""
+  quest_not_opened_title:
+    - "&c&lНЕДОСТУПНО"
+    - "&cДля начала выполните"
+    - "&cпредыдущие задания"
+  quest_skipped:
+    - "&6┏"
+    - "&6┃ &lЗАДАНИЕ ВЫПОЛНЕНО"
+    - "&6┃ &fСледующее задание разблокировано"
+    - "&6┗"
+    - "&6Квесты &7» &aКвест пропущен."
+  quest_no_skips:
+    - "&6Квесты &7» &cВы уже 3 раза пропустили квест!"
+  no_permission_skip:
+    - "&6Квесты &7» &cНеобходимо приобрести RW+ для пропуска квестов!"
+
+# ╔════════════════════════════════════════════════════════════════╗
+# ║                      МЕНЮ КВЕСТОВ                              ║
+# ╚════════════════════════════════════════════════════════════════╝
+
+menus:
+
+  # ┌──────────────────────────────────────────────────────────────┐
+  # │               EASY — Лёгкие задания (Джамшут Лёгкий)        │
+  # └──────────────────────────────────────────────────────────────┘
+  easy:
+    quests:
+      # ═══════════ ЛИНИЯ 1: Первые шаги ═══════════
+      '1':
+        slot: 0
+        type: TASK
+        action: BREAK
+        material: OAK_LOG
+        amount: 64
+        name: 'Дубовые Брёвна'
+      '2':
+        slot: 1
+        type: TASK
+        action: BREAK
+        material: COBBLESTONE
+        amount: 128
+        name: 'Булыжник'
+      '3':
+        slot: 2
+        type: TASK
+        action: BREAK
+        material: DIRT
+        amount: 64
+        name: 'Земля'
+      '4':
+        slot: 3
+        type: TASK
+        action: CRAFT
+        material: WOODEN_PICKAXE
+        amount: 8
+        name: 'Деревянные Кирки'
+      '5':
+        slot: 4
+        type: TASK
+        action: CRAFT
+        material: STICK
+        amount: 128
+        name: 'Палки'
+      '6':
+        slot: 5
+        type: TASK
+        action: BREAK
+        material: COAL_ORE
+        amount: 32
+        name: 'Угольная Руда'
+      '7':
+        slot: 6
+        type: TASK
+        action: BRING
+        material: APPLE
+        amount: 16
+        name: 'Яблоки'
+      '8':
+        slot: 7
+        type: TASK
+        action: CRAFT
+        material: TORCH
+        amount: 64
+        name: 'Факелы'
+      '9':
+        slot: 8
+        type: REWARD
+        material: PINK_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_1 %player%'
+
+      # ═══════════ ЛИНИЯ 2: Шахтёр-Новичок ═══════════
+      '10':
+        slot: 9
+        type: TASK
+        action: BREAK
+        material: IRON_ORE
+        amount: 32
+        name: 'Железная Руда'
+      '11':
+        slot: 10
+        type: TASK
+        action: CRAFT
+        material: IRON_INGOT
+        amount: 32
+        name: 'Железные Слитки'
+      '12':
+        slot: 11
+        type: TASK
+        action: CRAFT
+        material: IRON_PICKAXE
+        amount: 8
+        name: 'Железные Кирки'
+      '13':
+        slot: 12
+        type: TASK
+        action: BREAK
+        material: STONE
+        amount: 256
+        name: 'Камень'
+      '14':
+        slot: 13
+        type: TASK
+        action: CRAFT
+        material: FURNACE
+        amount: 16
+        name: 'Печки'
+      '15':
+        slot: 14
+        type: TASK
+        action: BRING
+        material: COAL
+        amount: 64
+        name: 'Уголь'
+      '16':
+        slot: 15
+        type: TASK
+        action: CRAFT
+        material: STONE_BRICKS
+        amount: 128
+        name: 'Каменные Кирпичи'
+      '17':
+        slot: 16
+        type: TASK
+        action: BREAK
+        material: GRAVEL
+        amount: 64
+        name: 'Гравий'
+      '18':
+        slot: 17
+        type: REWARD
+        material: LIME_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_2 %player%'
+
+      # ═══════════ ЛИНИЯ 3: Фермер-Стажёр ═══════════
+      '19':
+        slot: 18
+        type: TASK
+        action: BREAK
+        material: WHEAT
+        amount: 128
+        name: 'Пшеница'
+      '20':
+        slot: 19
+        type: TASK
+        action: CRAFT
+        material: BREAD
+        amount: 64
+        name: 'Хлеб'
+      '21':
+        slot: 20
+        type: TASK
+        action: CRAFT
+        material: CRAFTING_TABLE
+        amount: 64
+        name: 'Верстак'
+      '22':
+        slot: 21
+        type: TASK
+        action: CRAFT
+        material: PAPER
+        amount: 64
+        name: 'Бумага'
+      '23':
+        slot: 22
+        type: TASK
+        action: BREAK
+        material: CARROT
+        amount: 64
+        name: 'Морковь'
+      '24':
+        slot: 23
+        type: TASK
+        action: BREAK
+        material: POTATO
+        amount: 64
+        name: 'Картошка'
+      '25':
+        slot: 24
+        type: TASK
+        action: BRING
+        material: BONE_MEAL
+        amount: 32
+        name: 'Костная Мука'
+      '26':
+        slot: 25
+        type: TASK
+        action: CRAFT
+        material: CAKE
+        amount: 4
+        name: 'Торты'
+      '27':
+        slot: 26
+        type: REWARD
+        material: YELLOW_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_3 %player%'
+
+      # ═══════════ ЛИНИЯ 4: Убийца Слабаков ═══════════
+      '28':
+        slot: 27
+        type: TASK
+        action: KILL
+        entity: ZOMBIE
+        material: ZOMBIE_HEAD
+        amount: 32
+        name: 'Убить Зомби'
+      '29':
+        slot: 28
+        type: TASK
+        action: KILL
+        entity: SKELETON
+        material: SKELETON_SKULL
+        amount: 32
+        name: 'Убить Скелетов'
+      '30':
+        slot: 29
+        type: TASK
+        action: KILL
+        entity: SPIDER
+        material: SPIDER_EYE
+        amount: 24
+        name: 'Убить Пауков'
+      '31':
+        slot: 30
+        type: TASK
+        action: KILL
+        entity: CREEPER
+        material: CREEPER_HEAD
+        amount: 16
+        name: 'Убить Криперов'
+      '32':
+        slot: 31
+        type: TASK
+        action: BRING
+        material: ROTTEN_FLESH
+        amount: 64
+        name: 'Гнилая Плоть'
+      '33':
+        slot: 32
+        type: TASK
+        action: BRING
+        material: BONE
+        amount: 64
+        name: 'Кости'
+      '34':
+        slot: 33
+        type: TASK
+        action: BRING
+        material: STRING
+        amount: 64
+        name: 'Нитки'
+      '35':
+        slot: 34
+        type: TASK
+        action: BRING
+        material: GUNPOWDER
+        amount: 32
+        name: 'Порох'
+      '36':
+        slot: 35
+        type: REWARD
+        material: LIGHT_BLUE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_4 %player%'
+
+      # ═══════════ ЛИНИЯ 5: Строитель-Любитель ═══════════
+      '37':
+        slot: 36
+        type: TASK
+        action: CRAFT
+        material: OAK_PLANKS
+        amount: 256
+        name: 'Дубовые Доски'
+      '38':
+        slot: 37
+        type: TASK
+        action: CRAFT
+        material: OAK_STAIRS
+        amount: 64
+        name: 'Дубовые Ступеньки'
+      '39':
+        slot: 38
+        type: TASK
+        action: CRAFT
+        material: OAK_FENCE
+        amount: 64
+        name: 'Дубовый Забор'
+      '40':
+        slot: 39
+        type: TASK
+        action: CRAFT
+        material: OAK_DOOR
+        amount: 16
+        name: 'Дубовые Двери'
+      '41':
+        slot: 40
+        type: TASK
+        action: CRAFT
+        material: LADDER
+        amount: 64
+        name: 'Лестницы'
+      '42':
+        slot: 41
+        type: TASK
+        action: CRAFT
+        material: CHEST
+        amount: 32
+        name: 'Сундуки'
+      '43':
+        slot: 42
+        type: TASK
+        action: CRAFT
+        material: CRAFTING_TABLE
+        amount: 16
+        name: 'Верстаки'
+      '44':
+        slot: 43
+        type: TASK
+        action: BRING
+        material: GLASS
+        amount: 128
+        name: 'Стекло'
+      '45':
+        slot: 44
+        type: REWARD
+        material: MAGENTA_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_5 %player%'
+
+  # ┌──────────────────────────────────────────────────────────────┐
+  # │             MEDIUM — Средние задания (Джамшут Средний)       │
+  # └──────────────────────────────────────────────────────────────┘
+  medium:
+    quests:
+      # ═══════════ ЛИНИЯ 1: Ресурсный Путь ═══════════
+      '1':
+        slot: 0
+        type: TASK
+        action: BREAK
+        material: DIAMOND_ORE
+        amount: 32
+        name: 'Алмазная Руда'
+      '2':
+        slot: 1
+        type: TASK
+        action: CRAFT
+        material: DIAMOND_PICKAXE
+        amount: 4
+        name: 'Алмазные Кирки'
+      '3':
+        slot: 2
+        type: TASK
+        action: BREAK
+        material: GOLD_ORE
+        amount: 64
+        name: 'Золотая Руда'
+      '4':
+        slot: 3
+        type: TASK
+        action: CRAFT
+        material: GOLDEN_APPLE
+        amount: 8
+        name: 'Золотые Яблоки'
+      '5':
+        slot: 4
+        type: TASK
+        action: BREAK
+        material: LAPIS_ORE
+        amount: 48
+        name: 'Лазуритовая Руда'
+      '6':
+        slot: 5
+        type: TASK
+        action: BREAK
+        material: REDSTONE_ORE
+        amount: 64
+        name: 'Руда Редстоуна'
+      '7':
+        slot: 6
+        type: TASK
+        action: BRING
+        material: EMERALD
+        amount: 32
+        name: 'Изумруды'
+      '8':
+        slot: 7
+        type: TASK
+        action: CRAFT
+        material: COMPASS
+        amount: 8
+        name: 'Компасы'
+      '9':
+        slot: 8
+        type: REWARD
+        material: ORANGE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_1 %player%'
+
+      # ═══════════ ЛИНИЯ 2: Ночной Охотник ═══════════
+      '10':
+        slot: 9
+        type: TASK
+        action: KILL
+        entity: ENDERMAN
+        material: ENDER_PEARL
+        amount: 24
+        name: 'Убить Эндерменов'
+      '11':
+        slot: 10
+        type: TASK
+        action: KILL
+        entity: WITCH
+        material: GLASS_BOTTLE
+        amount: 16
+        name: 'Убить Ведьм'
+      '12':
+        slot: 11
+        type: TASK
+        action: KILL
+        entity: PHANTOM
+        material: PHANTOM_MEMBRANE
+        amount: 20
+        name: 'Убить Фантомов'
+      '13':
+        slot: 12
+        type: TASK
+        action: KILL
+        entity: DROWNED
+        material: TRIDENT
+        amount: 40
+        name: 'Убить Утопленников'
+      '14':
+        slot: 13
+        type: TASK
+        action: KILL
+        entity: PILLAGER
+        material: CROSSBOW
+        amount: 24
+        name: 'Убить Разбойников'
+      '15':
+        slot: 14
+        type: TASK
+        action: KILL
+        entity: CAVE_SPIDER
+        material: FERMENTED_SPIDER_EYE
+        amount: 30
+        name: 'Убить Пещерных Пауков'
+      '16':
+        slot: 15
+        type: TASK
+        action: BRING
+        material: ENDER_PEARL
+        amount: 32
+        name: 'Жемчуг Эндера'
+      '17':
+        slot: 16
+        type: TASK
+        action: BRING
+        material: PHANTOM_MEMBRANE
+        amount: 24
+        name: 'Мембрана Фантома'
+      '18':
+        slot: 17
+        type: REWARD
+        material: CYAN_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_2 %player%'
+
+      # ═══════════ ЛИНИЯ 3: Редстоун Инженер ═══════════
+      '19':
+        slot: 18
+        type: TASK
+        action: CRAFT
+        material: PISTON
+        amount: 32
+        name: 'Поршни'
+      '20':
+        slot: 19
+        type: TASK
+        action: CRAFT
+        material: STICKY_PISTON
+        amount: 16
+        name: 'Липкие Поршни'
+      '21':
+        slot: 20
+        type: TASK
+        action: CRAFT
+        material: REPEATER
+        amount: 32
+        name: 'Повторители'
+      '22':
+        slot: 21
+        type: TASK
+        action: CRAFT
+        material: COMPARATOR
+        amount: 16
+        name: 'Компараторы'
+      '23':
+        slot: 22
+        type: TASK
+        action: CRAFT
+        material: HOPPER
+        amount: 32
+        name: 'Воронки'
+      '24':
+        slot: 23
+        type: TASK
+        action: CRAFT
+        material: OBSERVER
+        amount: 16
+        name: 'Наблюдатели'
+      '25':
+        slot: 24
+        type: TASK
+        action: CRAFT
+        material: DISPENSER
+        amount: 16
+        name: 'Раздатчики'
+      '26':
+        slot: 25
+        type: TASK
+        action: CRAFT
+        material: DROPPER
+        amount: 16
+        name: 'Выбрасыватели'
+      '27':
+        slot: 26
+        type: REWARD
+        material: PURPLE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_3 %player%'
+
+      # ═══════════ ЛИНИЯ 4: Нижний Мир ═══════════
+      '28':
+        slot: 27
+        type: TASK
+        action: BREAK
+        material: NETHERRACK
+        amount: 512
+        name: 'Незеррак'
+      '29':
+        slot: 28
+        type: TASK
+        action: BREAK
+        material: NETHER_QUARTZ_ORE
+        amount: 128
+        name: 'Кварцевая Руда'
+      '30':
+        slot: 29
+        type: TASK
+        action: BREAK
+        material: NETHER_GOLD_ORE
+        amount: 64
+        name: 'Золотая Руда Незера'
+      '31':
+        slot: 30
+        type: TASK
+        action: KILL
+        entity: BLAZE
+        material: BLAZE_POWDER
+        amount: 24
+        name: 'Убить Ифритов'
+      '32':
+        slot: 31
+        type: TASK
+        action: KILL
+        entity: WITHER_SKELETON
+        material: WITHER_SKELETON_SKULL
+        amount: 16
+        name: 'Убить Визер-Скелетов'
+      '33':
+        slot: 32
+        type: TASK
+        action: BRING
+        material: BLAZE_ROD
+        amount: 48
+        name: 'Огненные Стержни'
+      '34':
+        slot: 33
+        type: TASK
+        action: BREAK
+        material: NETHER_WART
+        amount: 256
+        name: 'Незер Нарост'
+      '35':
+        slot: 34
+        type: TASK
+        action: BRING
+        material: GHAST_TEAR
+        amount: 8
+        name: 'Слёзы Гаста'
+      '36':
+        slot: 35
+        type: REWARD
+        material: BLUE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_4 %player%'
+
+      # ═══════════ ЛИНИЯ 5: Экипировка ═══════════
+      '37':
+        slot: 36
+        type: TASK
+        action: CRAFT
+        material: DIAMOND_SWORD
+        amount: 4
+        name: 'Алмазные Мечи'
+      '38':
+        slot: 37
+        type: TASK
+        action: CRAFT
+        material: DIAMOND_CHESTPLATE
+        amount: 2
+        name: 'Алмазные Нагрудники'
+      '39':
+        slot: 38
+        type: TASK
+        action: CRAFT
+        material: DIAMOND_LEGGINGS
+        amount: 2
+        name: 'Алмазные Поножи'
+      '40':
+        slot: 39
+        type: TASK
+        action: CRAFT
+        material: DIAMOND_BOOTS
+        amount: 4
+        name: 'Алмазные Ботинки'
+      '41':
+        slot: 40
+        type: TASK
+        action: CRAFT
+        material: DIAMOND_HELMET
+        amount: 4
+        name: 'Алмазные Шлемы'
+      '42':
+        slot: 41
+        type: TASK
+        action: CRAFT
+        material: SHIELD
+        amount: 8
+        name: 'Щиты'
+      '43':
+        slot: 42
+        type: TASK
+        action: CRAFT
+        material: BOW
+        amount: 16
+        name: 'Луки'
+      '44':
+        slot: 43
+        type: TASK
+        action: CRAFT
+        material: ARROW
+        amount: 256
+        name: 'Стрелы'
+      '45':
+        slot: 44
+        type: REWARD
+        material: BROWN_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_5 %player%'
+
+  # ┌──────────────────────────────────────────────────────────────┐
+  # │              HARD — Сложные задания (Джамшут Жёсткий)        │
+  # └──────────────────────────────────────────────────────────────┘
+  hard:
+    quests:
+      # ═══════════ ЛИНИЯ 1: Первый Этап ═══════════
+      '1':
+        slot: 0
+        type: TASK
+        action: BRING
+        material: OAK_DOOR
+        amount: 16
+        name: 'Дубовые Двери'
+      '2':
+        slot: 1
+        type: TASK
+        action: BREAK
+        material: BIRCH_LEAVES
+        amount: 128
+        name: 'Березовые Листья'
+      '3':
+        slot: 2
+        type: TASK
+        action: BREAK
+        material: SUGAR_CANE
+        amount: 248
+        name: 'Сахарный Тростник'
+      '4':
+        slot: 3
+        type: TASK
+        action: BREAK
+        material: DIORITE
+        amount: 555
+        name: 'Диорит'
+      '5':
+        slot: 4
+        type: TASK
+        action: CRAFT
+        material: DIAMOND_HOE
+        amount: 16
+        name: 'Алмазные Мотыги'
+      '6':
+        slot: 5
+        type: TASK
+        action: BREAK
+        material: DIAMOND_ORE
+        amount: 72
+        name: 'Алмазы (Вскопать руду)'
+      '7':
+        slot: 6
+        type: TASK
+        action: BREAK
+        material: PUMPKIN
+        amount: 128
+        name: 'Тыквы'
+      '8':
+        slot: 7
+        type: TASK
+        action: BRING
+        material: GLASS
+        amount: 512
+        name: 'Стекло'
+      '9':
+        slot: 8
+        type: REWARD
+        material: PINK_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_1 %player%'
+
+      # ═══════════ ЛИНИЯ 2: Второй Этап ═══════════
+      '10':
+        slot: 9
+        type: TASK
+        action: BREAK
+        material: COBBLESTONE
+        amount: 1500
+        name: 'Булыжник'
+      '11':
+        slot: 10
+        type: TASK
+        action: CRAFT
+        material: POWERED_RAIL
+        amount: 64
+        name: 'Энергорельсы'
+      '12':
+        slot: 11
+        type: TASK
+        action: CRAFT
+        material: FISHING_ROD
+        amount: 30
+        name: 'Удочки'
+      '13':
+        slot: 12
+        type: TASK
+        action: KILL
+        entity: CREEPER
+        material: CREEPER_HEAD
+        amount: 64
+        name: 'Убить Криперов'
+      '14':
+        slot: 13
+        type: TASK
+        action: BRING
+        material: EMERALD
+        amount: 48
+        name: 'Изумруды'
+      '15':
+        slot: 14
+        type: TASK
+        action: BREAK
+        material: COBWEB
+        amount: 64
+        name: 'Паутина'
+      '16':
+        slot: 15
+        type: TASK
+        action: BRING
+        material: LAVA_BUCKET
+        amount: 30
+        name: 'Ведра Лавы'
+      '17':
+        slot: 16
+        type: TASK
+        action: BRING
+        material: STRING
+        amount: 222
+        name: 'Нитки'
+      '18':
+        slot: 17
+        type: REWARD
+        material: LIME_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_2 %player%'
+
+      # ═══════════ ЛИНИЯ 3: Третий Этап ═══════════
+      '19':
+        slot: 18
+        type: TASK
+        action: CRAFT
+        material: COOKIE
+        amount: 256
+        name: 'Печенье'
+      '20':
+        slot: 19
+        type: TASK
+        action: CRAFT
+        material: SUGAR
+        amount: 512
+        name: 'Сахар'
+      '21':
+        slot: 20
+        type: TASK
+        action: BREAK
+        material: OBSIDIAN
+        amount: 256
+        name: 'Обсидиан'
+      '22':
+        slot: 21
+        type: TASK
+        action: BRING
+        material: MELON_SLICE
+        amount: 128
+        name: 'Ломтики Арбуза'
+      '23':
+        slot: 22
+        type: TASK
+        action: CRAFT
+        material: MUSHROOM_STEW
+        amount: 118
+        name: 'Тушеные Грибы'
+      '24':
+        slot: 23
+        type: TASK
+        action: KILL
+        entity: ZOMBIE
+        weapon: WOODEN_HOE
+        material: ZOMBIE_HEAD
+        amount: 50
+        name: 'Убить Зомби (Дер. Мотыгой)'
+      '25':
+        slot: 24
+        type: TASK
+        action: BRING
+        material: SWEET_BERRIES
+        amount: 512
+        name: 'Сладкие Ягоды'
+      '26':
+        slot: 25
+        type: TASK
+        action: CRAFT
+        material: GOLDEN_APPLE
+        amount: 64
+        name: 'Золотые Яблоки'
+      '27':
+        slot: 26
+        type: REWARD
+        material: YELLOW_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_3 %player%'
+
+      # ═══════════ ЛИНИЯ 4: Четвертый Этап ═══════════
+      '28':
+        slot: 27
+        type: TASK
+        action: KILL
+        entity: BLAZE
+        material: BLAZE_POWDER
+        amount: 35
+        name: 'Убить Ифритов'
+      '29':
+        slot: 28
+        type: TASK
+        action: BREAK
+        material: NETHER_WART
+        amount: 1000
+        name: 'Незер Нарост'
+      '30':
+        slot: 29
+        type: TASK
+        action: CRAFT
+        material: CHAIN
+        amount: 222
+        name: 'Цепи'
+      '31':
+        slot: 30
+        type: TASK
+        action: BRING
+        material: BLAZE_ROD
+        amount: 350
+        name: 'Огненные Стержни'
+      '32':
+        slot: 31
+        type: TASK
+        action: BREAK
+        material: WEEPING_VINES
+        amount: 444
+        name: 'Плакучая Лоза'
+      '33':
+        slot: 32
+        type: TASK
+        action: BRING
+        material: GOLD_INGOT
+        amount: 128
+        name: 'Золотые Слитки'
+      '34':
+        slot: 33
+        type: TASK
+        action: BREAK
+        material: LAPIS_ORE
+        amount: 1000
+        name: 'Лазурит (Вскопать)'
+      '35':
+        slot: 34
+        type: TASK
+        action: BREAK
+        material: CRYING_OBSIDIAN
+        amount: 4
+        name: 'Плачущий Обсидиан'
+      '36':
+        slot: 35
+        type: REWARD
+        material: LIGHT_BLUE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_4 %player%'
+
+      # ═══════════ ЛИНИЯ 5: Пятый Этап ═══════════
+      '37':
+        slot: 36
+        type: TASK
+        action: BREAK
+        material: SEA_PICKLE
+        amount: 700
+        name: 'Морские Огурцы'
+      '38':
+        slot: 37
+        type: TASK
+        action: BREAK
+        material: KELP
+        amount: 1200
+        name: 'Ламинария'
+      '39':
+        slot: 38
+        type: TASK
+        action: CRAFT
+        material: DRIED_KELP_BLOCK
+        amount: 128
+        name: 'Блоки Суш. Ламинарии'
+      '40':
+        slot: 39
+        type: TASK
+        action: CRAFT
+        material: ENCHANTING_TABLE
+        amount: 128
+        name: 'Чародейские Столы'
+      '41':
+        slot: 40
+        type: TASK
+        action: BRING
+        material: PUFFERFISH
+        amount: 4
+        name: 'Иглобрюх'
+      '42':
+        slot: 41
+        type: TASK
+        action: BRING
+        material: POTION
+        amount: 64
+        name: 'Зелья (Любые)'
+      '43':
+        slot: 42
+        type: TASK
+        action: BRING
+        material: CLAY_BALL
+        amount: 512
+        name: 'Комки Глины'
+      '44':
+        slot: 43
+        type: TASK
+        action: BREAK
+        material: TURTLE_EGG
+        amount: 10
+        name: 'Черепашьи Яйца'
+      '45':
+        slot: 44
+        type: REWARD
+        material: MAGENTA_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_5 %player%'
+
+  # ┌──────────────────────────────────────────────────────────────┐
+  # │              FISH — Рыбак (Джамшут Рыболов)                  │
+  # └──────────────────────────────────────────────────────────────┘
+  fish:
+    quests:
+      # ═══════════ ЛИНИЯ 1: Новичок-Рыболов ═══════════
+      '1':
+        slot: 0
+        type: TASK
+        action: CRAFT
+        material: FISHING_ROD
+        amount: 4
+        name: 'Удочки'
+      '2':
+        slot: 1
+        type: TASK
+        action: BRING
+        material: COD
+        amount: 32
+        name: 'Треска'
+      '3':
+        slot: 2
+        type: TASK
+        action: BRING
+        material: SALMON
+        amount: 32
+        name: 'Лосось'
+      '4':
+        slot: 3
+        type: TASK
+        action: BRING
+        material: TROPICAL_FISH
+        amount: 8
+        name: 'Тропическая Рыба'
+      '5':
+        slot: 4
+        type: TASK
+        action: BRING
+        material: PUFFERFISH
+        amount: 8
+        name: 'Иглобрюх'
+      '6':
+        slot: 5
+        type: TASK
+        action: CRAFT
+        material: COOKED_COD
+        amount: 32
+        name: 'Жареная Треска'
+      '7':
+        slot: 6
+        type: TASK
+        action: CRAFT
+        material: COOKED_SALMON
+        amount: 32
+        name: 'Жареный Лосось'
+      '8':
+        slot: 7
+        type: TASK
+        action: BRING
+        material: LILY_PAD
+        amount: 16
+        name: 'Кувшинки'
+      '9':
+        slot: 8
+        type: REWARD
+        material: LIGHT_BLUE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_1 %player%'
+          - 'lp user %player% permission settemp quest.fish true 20d'
+
+      # ═══════════ ЛИНИЯ 2: Опытный Рыбак ═══════════
+      '10':
+        slot: 9
+        type: TASK
+        action: BRING
+        material: COD
+        amount: 128
+        name: 'Треска (Много)'
+      '11':
+        slot: 10
+        type: TASK
+        action: BRING
+        material: SALMON
+        amount: 128
+        name: 'Лосось (Много)'
+      '12':
+        slot: 11
+        type: TASK
+        action: BRING
+        material: INK_SAC
+        amount: 32
+        name: 'Чернильный Мешочек'
+      '13':
+        slot: 12
+        type: TASK
+        action: BRING
+        material: NAUTILUS_SHELL
+        amount: 4
+        name: 'Панцирь Наутилуса'
+      '14':
+        slot: 13
+        type: TASK
+        action: BRING
+        material: PUFFERFISH
+        amount: 24
+        name: 'Иглобрюхи (Пачка)'
+      '15':
+        slot: 14
+        type: TASK
+        action: BRING
+        material: TROPICAL_FISH
+        amount: 24
+        name: 'Тропические Рыбы (Пачка)'
+      '16':
+        slot: 15
+        type: TASK
+        action: CRAFT
+        material: FISHING_ROD
+        amount: 16
+        name: 'Удочки (Пачка)'
+      '17':
+        slot: 16
+        type: TASK
+        action: BRING
+        material: KELP
+        amount: 128
+        name: 'Ламинария'
+      '18':
+        slot: 17
+        type: REWARD
+        material: CYAN_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_2 %player%'
+
+      # ═══════════ ЛИНИЯ 3: Мастер Глубин ═══════════
+      '19':
+        slot: 18
+        type: TASK
+        action: BRING
+        material: COD
+        amount: 256
+        name: 'Треска (Гора)'
+      '20':
+        slot: 19
+        type: TASK
+        action: BRING
+        material: SALMON
+        amount: 256
+        name: 'Лосось (Гора)'
+      '21':
+        slot: 20
+        type: TASK
+        action: BRING
+        material: HEART_OF_THE_SEA
+        amount: 1
+        name: 'Сердце Моря'
+      '22':
+        slot: 21
+        type: TASK
+        action: BRING
+        material: PRISMARINE_SHARD
+        amount: 64
+        name: 'Осколки Призмарина'
+      '23':
+        slot: 22
+        type: TASK
+        action: BRING
+        material: PRISMARINE_CRYSTALS
+        amount: 32
+        name: 'Кристаллы Призмарина'
+      '24':
+        slot: 23
+        type: TASK
+        action: CRAFT
+        material: SEA_LANTERN
+        amount: 16
+        name: 'Морские Фонари'
+      '25':
+        slot: 24
+        type: TASK
+        action: BRING
+        material: SPONGE
+        amount: 8
+        name: 'Губка'
+      '26':
+        slot: 25
+        type: TASK
+        action: BRING
+        material: SCUTE
+        amount: 8
+        name: 'Щитки'
+      '27':
+        slot: 26
+        type: REWARD
+        material: BLUE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_3 %player%'
+
+      # ═══════════ ЛИНИЯ 4: Океанский Охотник ═══════════
+      '28':
+        slot: 27
+        type: TASK
+        action: KILL
+        entity: DROWNED
+        material: ROTTEN_FLESH
+        amount: 64
+        name: 'Убить Утопленников'
+      '29':
+        slot: 28
+        type: TASK
+        action: KILL
+        entity: GUARDIAN
+        material: PRISMARINE_SHARD
+        amount: 32
+        name: 'Убить Стражей'
+      '30':
+        slot: 29
+        type: TASK
+        action: KILL
+        entity: ELDER_GUARDIAN
+        material: SPONGE
+        amount: 3
+        name: 'Убить Древних Стражей'
+      '31':
+        slot: 30
+        type: TASK
+        action: BRING
+        material: COD
+        amount: 512
+        name: 'Треска (Тонна)'
+      '32':
+        slot: 31
+        type: TASK
+        action: BRING
+        material: DRIED_KELP
+        amount: 256
+        name: 'Сушёная Ламинария'
+      '33':
+        slot: 32
+        type: TASK
+        action: CRAFT
+        material: DRIED_KELP_BLOCK
+        amount: 64
+        name: 'Блоки Суш. Ламинарии'
+      '34':
+        slot: 33
+        type: TASK
+        action: BRING
+        material: SEA_PICKLE
+        amount: 128
+        name: 'Морские Огурцы'
+      '35':
+        slot: 34
+        type: TASK
+        action: BRING
+        material: NAUTILUS_SHELL
+        amount: 16
+        name: 'Панцирь Наутилуса (Много)'
+      '36':
+        slot: 35
+        type: REWARD
+        material: PURPLE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_4 %player%'
+
+      # ═══════════ ЛИНИЯ 5: Легенда Морей ═══════════
+      '37':
+        slot: 36
+        type: TASK
+        action: BRING
+        material: COD
+        amount: 1024
+        name: 'Треска (Легенда)'
+      '38':
+        slot: 37
+        type: TASK
+        action: BRING
+        material: SALMON
+        amount: 512
+        name: 'Лосось (Легенда)'
+      '39':
+        slot: 38
+        type: TASK
+        action: BRING
+        material: PUFFERFISH
+        amount: 64
+        name: 'Иглобрюх (Легенда)'
+      '40':
+        slot: 39
+        type: TASK
+        action: BRING
+        material: TROPICAL_FISH
+        amount: 64
+        name: 'Тропические Рыбы (Легенда)'
+      '41':
+        slot: 40
+        type: TASK
+        action: CRAFT
+        material: CONDUIT
+        amount: 2
+        name: 'Кондуиты'
+      '42':
+        slot: 41
+        type: TASK
+        action: CRAFT
+        material: TURTLE_HELMET
+        amount: 2
+        name: 'Черепашьи Шлемы'
+      '43':
+        slot: 42
+        type: TASK
+        action: BRING
+        material: HEART_OF_THE_SEA
+        amount: 4
+        name: 'Сердце Моря (Много)'
+      '44':
+        slot: 43
+        type: TASK
+        action: BRING
+        material: TRIDENT
+        amount: 2
+        name: 'Трезубцы'
+      '45':
+        slot: 44
+        type: REWARD
+        material: MAGENTA_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_5 %player%'
+
+  # ┌──────────────────────────────────────────────────────────────┐
+  # │              MINE — Шахтёр (Джамшут Шахтёр)                  │
+  # └──────────────────────────────────────────────────────────────┘
+  mine:
+    quests:
+      # ═══════════ ЛИНИЯ 1: Каменоломня ═══════════
+      '1':
+        slot: 0
+        type: TASK
+        action: BREAK
+        material: STONE
+        amount: 256
+        name: 'Камень'
+      '2':
+        slot: 1
+        type: TASK
+        action: BREAK
+        material: COBBLESTONE
+        amount: 512
+        name: 'Булыжник'
+      '3':
+        slot: 2
+        type: TASK
+        action: BREAK
+        material: GRANITE
+        amount: 256
+        name: 'Гранит'
+      '4':
+        slot: 3
+        type: TASK
+        action: BREAK
+        material: DIORITE
+        amount: 256
+        name: 'Диорит'
+      '5':
+        slot: 4
+        type: TASK
+        action: BREAK
+        material: ANDESITE
+        amount: 256
+        name: 'Андезит'
+      '6':
+        slot: 5
+        type: TASK
+        action: BREAK
+        material: COAL_ORE
+        amount: 128
+        name: 'Угольная Руда'
+      '7':
+        slot: 6
+        type: TASK
+        action: BREAK
+        material: GRAVEL
+        amount: 128
+        name: 'Гравий'
+      '8':
+        slot: 7
+        type: TASK
+        action: BREAK
+        material: SANDSTONE
+        amount: 128
+        name: 'Песчаник'
+      '9':
+        slot: 8
+        type: REWARD
+        material: GRAY_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_1 %player%'
+          - 'lp user %player% permission settemp quest.mine true 20d'
+
+      # ═══════════ ЛИНИЯ 2: Железный Рудокоп ═══════════
+      '10':
+        slot: 9
+        type: TASK
+        action: BREAK
+        material: IRON_ORE
+        amount: 256
+        name: 'Железная Руда'
+      '11':
+        slot: 10
+        type: TASK
+        action: BREAK
+        material: GOLD_ORE
+        amount: 128
+        name: 'Золотая Руда'
+      '12':
+        slot: 11
+        type: TASK
+        action: BREAK
+        material: COPPER_ORE
+        amount: 256
+        name: 'Медная Руда'
+      '13':
+        slot: 12
+        type: TASK
+        action: BREAK
+        material: LAPIS_ORE
+        amount: 128
+        name: 'Лазуритовая Руда'
+      '14':
+        slot: 13
+        type: TASK
+        action: BREAK
+        material: REDSTONE_ORE
+        amount: 192
+        name: 'Редстоуновая Руда'
+      '15':
+        slot: 14
+        type: TASK
+        action: BREAK
+        material: DEEPSLATE
+        amount: 512
+        name: 'Глубинный Сланец'
+      '16':
+        slot: 15
+        type: TASK
+        action: BREAK
+        material: TUFF
+        amount: 128
+        name: 'Туф'
+      '17':
+        slot: 16
+        type: TASK
+        action: BREAK
+        material: CALCITE
+        amount: 64
+        name: 'Кальцит'
+      '18':
+        slot: 17
+        type: REWARD
+        material: LIGHT_GRAY_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_2 %player%'
+
+      # ═══════════ ЛИНИЯ 3: Алмазный Фарм ═══════════
+      '19':
+        slot: 18
+        type: TASK
+        action: BREAK
+        material: DIAMOND_ORE
+        amount: 64
+        name: 'Алмазная Руда'
+      '20':
+        slot: 19
+        type: TASK
+        action: BREAK
+        material: EMERALD_ORE
+        amount: 32
+        name: 'Изумрудная Руда'
+      '21':
+        slot: 20
+        type: TASK
+        action: BREAK
+        material: OBSIDIAN
+        amount: 128
+        name: 'Обсидиан'
+      '22':
+        slot: 21
+        type: TASK
+        action: BREAK
+        material: CRYING_OBSIDIAN
+        amount: 16
+        name: 'Плачущий Обсидиан'
+      '23':
+        slot: 22
+        type: TASK
+        action: BREAK
+        material: BLACKSTONE
+        amount: 256
+        name: 'Чернит'
+      '24':
+        slot: 23
+        type: TASK
+        action: BREAK
+        material: BASALT
+        amount: 256
+        name: 'Базальт'
+      '25':
+        slot: 24
+        type: TASK
+        action: BREAK
+        material: END_STONE
+        amount: 256
+        name: 'Эндерняк'
+      '26':
+        slot: 25
+        type: TASK
+        action: BREAK
+        material: GLOWSTONE
+        amount: 128
+        name: 'Светокамень'
+      '27':
+        slot: 26
+        type: REWARD
+        material: YELLOW_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_3 %player%'
+
+      # ═══════════ ЛИНИЯ 4: Незер Бурильщик ═══════════
+      '28':
+        slot: 27
+        type: TASK
+        action: BREAK
+        material: NETHERRACK
+        amount: 1024
+        name: 'Незеррак'
+      '29':
+        slot: 28
+        type: TASK
+        action: BREAK
+        material: NETHER_QUARTZ_ORE
+        amount: 256
+        name: 'Кварцевая Руда'
+      '30':
+        slot: 29
+        type: TASK
+        action: BREAK
+        material: NETHER_GOLD_ORE
+        amount: 256
+        name: 'Золотая Руда Незера'
+      '31':
+        slot: 30
+        type: TASK
+        action: BREAK
+        material: SOUL_SAND
+        amount: 256
+        name: 'Песок Душ'
+      '32':
+        slot: 31
+        type: TASK
+        action: BREAK
+        material: SOUL_SOIL
+        amount: 128
+        name: 'Почва Душ'
+      '33':
+        slot: 32
+        type: TASK
+        action: BREAK
+        material: CRIMSON_STEM
+        amount: 256
+        name: 'Багровый Стебель'
+      '34':
+        slot: 33
+        type: TASK
+        action: BREAK
+        material: WARPED_STEM
+        amount: 256
+        name: 'Искажённый Стебель'
+      '35':
+        slot: 34
+        type: TASK
+        action: BREAK
+        material: ANCIENT_DEBRIS
+        amount: 8
+        name: 'Древние Обломки'
+      '36':
+        slot: 35
+        type: REWARD
+        material: RED_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_4 %player%'
+
+      # ═══════════ ЛИНИЯ 5: Мастер Кирки ═══════════
+      '37':
+        slot: 36
+        type: TASK
+        action: BREAK
+        material: DIAMOND_ORE
+        amount: 256
+        name: 'Алмазная Руда (Мастер)'
+      '38':
+        slot: 37
+        type: TASK
+        action: BREAK
+        material: ANCIENT_DEBRIS
+        amount: 32
+        name: 'Древние Обломки (Мастер)'
+      '39':
+        slot: 38
+        type: TASK
+        action: BREAK
+        material: OBSIDIAN
+        amount: 512
+        name: 'Обсидиан (Мастер)'
+      '40':
+        slot: 39
+        type: TASK
+        action: BREAK
+        material: COBBLESTONE
+        amount: 5000
+        name: 'Булыжник (Безумие)'
+      '41':
+        slot: 40
+        type: TASK
+        action: BREAK
+        material: STONE
+        amount: 3000
+        name: 'Камень (Безумие)'
+      '42':
+        slot: 41
+        type: TASK
+        action: BREAK
+        material: DEEPSLATE
+        amount: 2000
+        name: 'Глубинный Сланец (Безумие)'
+      '43':
+        slot: 42
+        type: TASK
+        action: BREAK
+        material: IRON_ORE
+        amount: 1000
+        name: 'Железная Руда (Безумие)'
+      '44':
+        slot: 43
+        type: TASK
+        action: BREAK
+        material: GOLD_ORE
+        amount: 512
+        name: 'Золотая Руда (Безумие)'
+      '45':
+        slot: 44
+        type: REWARD
+        material: BLACK_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_5 %player%'
+
+  # ┌──────────────────────────────────────────────────────────────┐
+  # │              WOOD — Лесоруб (Джамшут Дровосек)               │
+  # └──────────────────────────────────────────────────────────────┘
+  wood:
+    quests:
+      # ═══════════ ЛИНИЯ 1: Лесоповал ═══════════
+      '1':
+        slot: 0
+        type: TASK
+        action: BREAK
+        material: OAK_LOG
+        amount: 128
+        name: 'Дубовые Брёвна'
+      '2':
+        slot: 1
+        type: TASK
+        action: BREAK
+        material: BIRCH_LOG
+        amount: 128
+        name: 'Берёзовые Брёвна'
+      '3':
+        slot: 2
+        type: TASK
+        action: BREAK
+        material: SPRUCE_LOG
+        amount: 128
+        name: 'Еловые Брёвна'
+      '4':
+        slot: 3
+        type: TASK
+        action: BREAK
+        material: JUNGLE_LOG
+        amount: 128
+        name: 'Тропические Брёвна'
+      '5':
+        slot: 4
+        type: TASK
+        action: BREAK
+        material: ACACIA_LOG
+        amount: 128
+        name: 'Акациевые Брёвна'
+      '6':
+        slot: 5
+        type: TASK
+        action: BREAK
+        material: DARK_OAK_LOG
+        amount: 128
+        name: 'Тёмнодубовые Брёвна'
+      '7':
+        slot: 6
+        type: TASK
+        action: BREAK
+        material: OAK_LEAVES
+        amount: 256
+        name: 'Дубовые Листья'
+      '8':
+        slot: 7
+        type: TASK
+        action: BREAK
+        material: BIRCH_LEAVES
+        amount: 256
+        name: 'Берёзовые Листья'
+      '9':
+        slot: 8
+        type: REWARD
+        material: LIME_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_1 %player%'
+          - 'lp user %player% permission settemp quest.wood true 20d'
+
+      # ═══════════ ЛИНИЯ 2: Плотник ═══════════
+      '10':
+        slot: 9
+        type: TASK
+        action: CRAFT
+        material: OAK_PLANKS
+        amount: 512
+        name: 'Дубовые Доски'
+      '11':
+        slot: 10
+        type: TASK
+        action: CRAFT
+        material: BIRCH_PLANKS
+        amount: 512
+        name: 'Берёзовые Доски'
+      '12':
+        slot: 11
+        type: TASK
+        action: CRAFT
+        material: SPRUCE_PLANKS
+        amount: 512
+        name: 'Еловые Доски'
+      '13':
+        slot: 12
+        type: TASK
+        action: CRAFT
+        material: OAK_STAIRS
+        amount: 128
+        name: 'Дубовые Ступеньки'
+      '14':
+        slot: 13
+        type: TASK
+        action: CRAFT
+        material: OAK_SLAB
+        amount: 128
+        name: 'Дубовые Плиты'
+      '15':
+        slot: 14
+        type: TASK
+        action: CRAFT
+        material: OAK_FENCE
+        amount: 128
+        name: 'Дубовые Заборы'
+      '16':
+        slot: 15
+        type: TASK
+        action: CRAFT
+        material: OAK_DOOR
+        amount: 32
+        name: 'Дубовые Двери'
+      '17':
+        slot: 16
+        type: TASK
+        action: CRAFT
+        material: BOOKSHELF
+        amount: 32
+        name: 'Книжные Полки'
+      '18':
+        slot: 17
+        type: REWARD
+        material: GREEN_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_2 %player%'
+
+      # ═══════════ ЛИНИЯ 3: Лесной Магнат ═══════════
+      '19':
+        slot: 18
+        type: TASK
+        action: BREAK
+        material: OAK_LOG
+        amount: 512
+        name: 'Дубовые Брёвна (Куча)'
+      '20':
+        slot: 19
+        type: TASK
+        action: BREAK
+        material: SPRUCE_LOG
+        amount: 512
+        name: 'Еловые Брёвна (Куча)'
+      '21':
+        slot: 20
+        type: TASK
+        action: BREAK
+        material: JUNGLE_LOG
+        amount: 512
+        name: 'Тропические Брёвна (Куча)'
+      '22':
+        slot: 21
+        type: TASK
+        action: BREAK
+        material: DARK_OAK_LOG
+        amount: 512
+        name: 'Тёмнодубовые Брёвна (Куча)'
+      '23':
+        slot: 22
+        type: TASK
+        action: CRAFT
+        material: CHARCOAL
+        amount: 256
+        name: 'Древесный Уголь'
+      '24':
+        slot: 23
+        type: TASK
+        action: CRAFT
+        material: CHEST
+        amount: 64
+        name: 'Сундуки'
+      '25':
+        slot: 24
+        type: TASK
+        action: CRAFT
+        material: BARREL
+        amount: 32
+        name: 'Бочки'
+      '26':
+        slot: 25
+        type: TASK
+        action: CRAFT
+        material: CAMPFIRE
+        amount: 32
+        name: 'Костры'
+      '27':
+        slot: 26
+        type: REWARD
+        material: ORANGE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_3 %player%'
+
+      # ═══════════ ЛИНИЯ 4: Экзотическое Дерево ═══════════
+      '28':
+        slot: 27
+        type: TASK
+        action: BREAK
+        material: CRIMSON_STEM
+        amount: 256
+        name: 'Багровый Стебель'
+      '29':
+        slot: 28
+        type: TASK
+        action: BREAK
+        material: WARPED_STEM
+        amount: 256
+        name: 'Искажённый Стебель'
+      '30':
+        slot: 29
+        type: TASK
+        action: CRAFT
+        material: CRIMSON_PLANKS
+        amount: 256
+        name: 'Багровые Доски'
+      '31':
+        slot: 30
+        type: TASK
+        action: CRAFT
+        material: WARPED_PLANKS
+        amount: 256
+        name: 'Искажённые Доски'
+      '32':
+        slot: 31
+        type: TASK
+        action: BREAK
+        material: MUSHROOM_STEM
+        amount: 128
+        name: 'Грибной Стебель'
+      '33':
+        slot: 32
+        type: TASK
+        action: BREAK
+        material: BROWN_MUSHROOM_BLOCK
+        amount: 128
+        name: 'Коричневый Гриб Блок'
+      '34':
+        slot: 33
+        type: TASK
+        action: BREAK
+        material: RED_MUSHROOM_BLOCK
+        amount: 128
+        name: 'Красный Гриб Блок'
+      '35':
+        slot: 34
+        type: TASK
+        action: CRAFT
+        material: NOTE_BLOCK
+        amount: 64
+        name: 'Нотные Блоки'
+      '36':
+        slot: 35
+        type: REWARD
+        material: RED_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_4 %player%'
+
+      # ═══════════ ЛИНИЯ 5: Древний Лесоруб ═══════════
+      '37':
+        slot: 36
+        type: TASK
+        action: BREAK
+        material: OAK_LOG
+        amount: 2000
+        name: 'Дубовые Брёвна (Безумие)'
+      '38':
+        slot: 37
+        type: TASK
+        action: BREAK
+        material: BIRCH_LOG
+        amount: 2000
+        name: 'Берёзовые Брёвна (Безумие)'
+      '39':
+        slot: 38
+        type: TASK
+        action: BREAK
+        material: SPRUCE_LOG
+        amount: 2000
+        name: 'Еловые Брёвна (Безумие)'
+      '40':
+        slot: 39
+        type: TASK
+        action: BREAK
+        material: DARK_OAK_LOG
+        amount: 1000
+        name: 'Тёмнодубовые (Безумие)'
+      '41':
+        slot: 40
+        type: TASK
+        action: BREAK
+        material: JUNGLE_LOG
+        amount: 1500
+        name: 'Тропические (Безумие)'
+      '42':
+        slot: 41
+        type: TASK
+        action: BREAK
+        material: ACACIA_LOG
+        amount: 1000
+        name: 'Акация (Безумие)'
+      '43':
+        slot: 42
+        type: TASK
+        action: CRAFT
+        material: STICK
+        amount: 2000
+        name: 'Палки (Безумие)'
+      '44':
+        slot: 43
+        type: TASK
+        action: CRAFT
+        material: LADDER
+        amount: 512
+        name: 'Лестницы (Безумие)'
+      '45':
+        slot: 44
+        type: REWARD
+        material: BLACK_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_5 %player%'
+
+  # ┌──────────────────────────────────────────────────────────────┐
+  # │              FARM — Фермер (Джамшут Фермер)                  │
+  # └──────────────────────────────────────────────────────────────┘
+  farm:
+    quests:
+      # ═══════════ ЛИНИЯ 1: Огород ═══════════
+      '1':
+        slot: 0
+        type: TASK
+        action: BREAK
+        material: WHEAT
+        amount: 256
+        name: 'Пшеница'
+      '2':
+        slot: 1
+        type: TASK
+        action: BREAK
+        material: CARROTS
+        amount: 256
+        name: 'Морковь'
+      '3':
+        slot: 2
+        type: TASK
+        action: BREAK
+        material: POTATOES
+        amount: 256
+        name: 'Картофель'
+      '4':
+        slot: 3
+        type: TASK
+        action: BREAK
+        material: BEETROOTS
+        amount: 128
+        name: 'Свёкла'
+      '5':
+        slot: 4
+        type: TASK
+        action: BREAK
+        material: MELON
+        amount: 64
+        name: 'Арбузы'
+      '6':
+        slot: 5
+        type: TASK
+        action: BREAK
+        material: PUMPKIN
+        amount: 64
+        name: 'Тыквы'
+      '7':
+        slot: 6
+        type: TASK
+        action: BREAK
+        material: SUGAR_CANE
+        amount: 256
+        name: 'Сахарный Тростник'
+      '8':
+        slot: 7
+        type: TASK
+        action: BREAK
+        material: CACTUS
+        amount: 128
+        name: 'Кактусы'
+      '9':
+        slot: 8
+        type: REWARD
+        material: LIME_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_1 %player%'
+          - 'lp user %player% permission settemp quest.farm true 20d'
+
+      # ═══════════ ЛИНИЯ 2: Скотовод ═══════════
+      '10':
+        slot: 9
+        type: TASK
+        action: KILL
+        entity: COW
+        material: BEEF
+        amount: 64
+        name: 'Убить Коров'
+      '11':
+        slot: 10
+        type: TASK
+        action: KILL
+        entity: PIG
+        material: PORKCHOP
+        amount: 64
+        name: 'Убить Свиней'
+      '12':
+        slot: 11
+        type: TASK
+        action: KILL
+        entity: SHEEP
+        material: WHITE_WOOL
+        amount: 64
+        name: 'Убить Овец'
+      '13':
+        slot: 12
+        type: TASK
+        action: KILL
+        entity: CHICKEN
+        material: CHICKEN
+        amount: 64
+        name: 'Убить Куриц'
+      '14':
+        slot: 13
+        type: TASK
+        action: KILL
+        entity: RABBIT
+        material: RABBIT
+        amount: 32
+        name: 'Убить Кроликов'
+      '15':
+        slot: 14
+        type: TASK
+        action: BRING
+        material: LEATHER
+        amount: 128
+        name: 'Кожа'
+      '16':
+        slot: 15
+        type: TASK
+        action: BRING
+        material: FEATHER
+        amount: 128
+        name: 'Перья'
+      '17':
+        slot: 16
+        type: TASK
+        action: BRING
+        material: EGG
+        amount: 64
+        name: 'Яйца'
+      '18':
+        slot: 17
+        type: REWARD
+        material: YELLOW_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_2 %player%'
+
+      # ═══════════ ЛИНИЯ 3: Пекарня ═══════════
+      '19':
+        slot: 18
+        type: TASK
+        action: CRAFT
+        material: BREAD
+        amount: 256
+        name: 'Хлеб'
+      '20':
+        slot: 19
+        type: TASK
+        action: CRAFT
+        material: COOKIE
+        amount: 256
+        name: 'Печенье'
+      '21':
+        slot: 20
+        type: TASK
+        action: CRAFT
+        material: CAKE
+        amount: 16
+        name: 'Торты'
+      '22':
+        slot: 21
+        type: TASK
+        action: CRAFT
+        material: PUMPKIN_PIE
+        amount: 64
+        name: 'Тыквенный Пирог'
+      '23':
+        slot: 22
+        type: TASK
+        action: CRAFT
+        material: MUSHROOM_STEW
+        amount: 64
+        name: 'Тушёные Грибы'
+      '24':
+        slot: 23
+        type: TASK
+        action: CRAFT
+        material: RABBIT_STEW
+        amount: 16
+        name: 'Рагу из Кролика'
+      '25':
+        slot: 24
+        type: TASK
+        action: CRAFT
+        material: BEETROOT_SOUP
+        amount: 32
+        name: 'Свекольный Суп'
+      '26':
+        slot: 25
+        type: TASK
+        action: CRAFT
+        material: SUGAR
+        amount: 256
+        name: 'Сахар'
+      '27':
+        slot: 26
+        type: REWARD
+        material: ORANGE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_3 %player%'
+
+      # ═══════════ ЛИНИЯ 4: Ботаник ═══════════
+      '28':
+        slot: 27
+        type: TASK
+        action: BREAK
+        material: SWEET_BERRY_BUSH
+        amount: 512
+        name: 'Кусты Ягод'
+      '29':
+        slot: 28
+        type: TASK
+        action: BRING
+        material: SWEET_BERRIES
+        amount: 512
+        name: 'Сладкие Ягоды'
+      '30':
+        slot: 29
+        type: TASK
+        action: BREAK
+        material: BAMBOO
+        amount: 512
+        name: 'Бамбук'
+      '31':
+        slot: 30
+        type: TASK
+        action: BREAK
+        material: KELP
+        amount: 512
+        name: 'Ламинария'
+      '32':
+        slot: 31
+        type: TASK
+        action: BRING
+        material: COCOA_BEANS
+        amount: 128
+        name: 'Какао-Бобы'
+      '33':
+        slot: 32
+        type: TASK
+        action: BRING
+        material: RED_MUSHROOM
+        amount: 64
+        name: 'Красные Грибы'
+      '34':
+        slot: 33
+        type: TASK
+        action: BRING
+        material: BROWN_MUSHROOM
+        amount: 64
+        name: 'Коричневые Грибы'
+      '35':
+        slot: 34
+        type: TASK
+        action: BRING
+        material: VINE
+        amount: 128
+        name: 'Лианы'
+      '36':
+        slot: 35
+        type: REWARD
+        material: GREEN_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_4 %player%'
+
+      # ═══════════ ЛИНИЯ 5: Фермерский Магнат ═══════════
+      '37':
+        slot: 36
+        type: TASK
+        action: BREAK
+        material: WHEAT
+        amount: 2000
+        name: 'Пшеница (Безумие)'
+      '38':
+        slot: 37
+        type: TASK
+        action: BREAK
+        material: CARROTS
+        amount: 1500
+        name: 'Морковь (Безумие)'
+      '39':
+        slot: 38
+        type: TASK
+        action: BREAK
+        material: POTATOES
+        amount: 1500
+        name: 'Картофель (Безумие)'
+      '40':
+        slot: 39
+        type: TASK
+        action: CRAFT
+        material: GOLDEN_CARROT
+        amount: 128
+        name: 'Золотая Морковь'
+      '41':
+        slot: 40
+        type: TASK
+        action: CRAFT
+        material: GOLDEN_APPLE
+        amount: 32
+        name: 'Золотые Яблоки'
+      '42':
+        slot: 41
+        type: TASK
+        action: BRING
+        material: HONEY_BOTTLE
+        amount: 32
+        name: 'Бутылки Мёда'
+      '43':
+        slot: 42
+        type: TASK
+        action: BRING
+        material: HONEYCOMB
+        amount: 64
+        name: 'Медовые Соты'
+      '44':
+        slot: 43
+        type: TASK
+        action: CRAFT
+        material: HONEY_BLOCK
+        amount: 16
+        name: 'Блоки Мёда'
+      '45':
+        slot: 44
+        type: REWARD
+        material: MAGENTA_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_5 %player%'
+
+  # ┌──────────────────────────────────────────────────────────────┐
+  # │              ALCH — Алхимик (Джамшут Алхимик)                │
+  # └──────────────────────────────────────────────────────────────┘
+  alch:
+    quests:
+      # ═══════════ ЛИНИЯ 1: Ингредиенты ═══════════
+      '1':
+        slot: 0
+        type: TASK
+        action: BRING
+        material: NETHER_WART
+        amount: 128
+        name: 'Незер Нарост'
+      '2':
+        slot: 1
+        type: TASK
+        action: BRING
+        material: BLAZE_POWDER
+        amount: 32
+        name: 'Огненный Порошок'
+      '3':
+        slot: 2
+        type: TASK
+        action: BRING
+        material: SPIDER_EYE
+        amount: 32
+        name: 'Паучий Глаз'
+      '4':
+        slot: 3
+        type: TASK
+        action: CRAFT
+        material: FERMENTED_SPIDER_EYE
+        amount: 16
+        name: 'Брожённый Паучий Глаз'
+      '5':
+        slot: 4
+        type: TASK
+        action: BRING
+        material: GHAST_TEAR
+        amount: 8
+        name: 'Слёзы Гаста'
+      '6':
+        slot: 5
+        type: TASK
+        action: BRING
+        material: MAGMA_CREAM
+        amount: 32
+        name: 'Сгустки Магмы'
+      '7':
+        slot: 6
+        type: TASK
+        action: BRING
+        material: GLISTERING_MELON_SLICE
+        amount: 16
+        name: 'Сверкающий Арбуз'
+      '8':
+        slot: 7
+        type: TASK
+        action: CRAFT
+        material: BREWING_STAND
+        amount: 4
+        name: 'Варочные Стойки'
+      '9':
+        slot: 8
+        type: REWARD
+        material: PURPLE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_1 %player%'
+          - 'lp user %player% permission settemp quest.alch true 20d'
+
+      # ═══════════ ЛИНИЯ 2: Зелья Здоровья ═══════════
+      '10':
+        slot: 9
+        type: TASK
+        action: BRING
+        material: POTION
+        amount: 16
+        name: 'Зелья (Любые) x16'
+      '11':
+        slot: 10
+        type: TASK
+        action: BRING
+        material: GLASS_BOTTLE
+        amount: 64
+        name: 'Стеклянные Колбы'
+      '12':
+        slot: 11
+        type: TASK
+        action: BRING
+        material: REDSTONE
+        amount: 128
+        name: 'Редстоун'
+      '13':
+        slot: 12
+        type: TASK
+        action: BRING
+        material: GLOWSTONE_DUST
+        amount: 64
+        name: 'Светопыль'
+      '14':
+        slot: 13
+        type: TASK
+        action: BRING
+        material: GUNPOWDER
+        amount: 64
+        name: 'Порох'
+      '15':
+        slot: 14
+        type: TASK
+        action: BRING
+        material: DRAGON_BREATH
+        amount: 8
+        name: 'Дыхание Дракона'
+      '16':
+        slot: 15
+        type: TASK
+        action: BRING
+        material: RABBIT_FOOT
+        amount: 8
+        name: 'Кроличья Лапка'
+      '17':
+        slot: 16
+        type: TASK
+        action: BRING
+        material: PHANTOM_MEMBRANE
+        amount: 16
+        name: 'Мембрана Фантома'
+      '18':
+        slot: 17
+        type: REWARD
+        material: MAGENTA_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_2 %player%'
+
+      # ═══════════ ЛИНИЯ 3: Зелья Мастера ═══════════
+      '19':
+        slot: 18
+        type: TASK
+        action: BRING
+        material: POTION
+        amount: 64
+        name: 'Зелья (Любые) x64'
+      '20':
+        slot: 19
+        type: TASK
+        action: BRING
+        material: SPLASH_POTION
+        amount: 32
+        name: 'Взрывные Зелья'
+      '21':
+        slot: 20
+        type: TASK
+        action: BRING
+        material: LINGERING_POTION
+        amount: 16
+        name: 'Туманные Зелья'
+      '22':
+        slot: 21
+        type: TASK
+        action: BRING
+        material: BLAZE_ROD
+        amount: 64
+        name: 'Огненные Стержни'
+      '23':
+        slot: 22
+        type: TASK
+        action: BRING
+        material: NETHER_WART
+        amount: 512
+        name: 'Незер Нарост (Пачка)'
+      '24':
+        slot: 23
+        type: TASK
+        action: BRING
+        material: SUGAR
+        amount: 128
+        name: 'Сахар'
+      '25':
+        slot: 24
+        type: TASK
+        action: BRING
+        material: GOLDEN_CARROT
+        amount: 32
+        name: 'Золотая Морковь'
+      '26':
+        slot: 25
+        type: TASK
+        action: BRING
+        material: PUFFERFISH
+        amount: 16
+        name: 'Иглобрюх'
+      '27':
+        slot: 26
+        type: REWARD
+        material: CYAN_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_3 %player%'
+
+      # ═══════════ ЛИНИЯ 4: Редкие Компоненты ═══════════
+      '28':
+        slot: 27
+        type: TASK
+        action: BRING
+        material: TURTLE_HELMET
+        amount: 2
+        name: 'Черепашьи Шлемы'
+      '29':
+        slot: 28
+        type: TASK
+        action: BRING
+        material: HEART_OF_THE_SEA
+        amount: 2
+        name: 'Сердце Моря'
+      '30':
+        slot: 29
+        type: TASK
+        action: BRING
+        material: DRAGON_BREATH
+        amount: 32
+        name: 'Дыхание Дракона (Много)'
+      '31':
+        slot: 30
+        type: TASK
+        action: BRING
+        material: WITHER_SKELETON_SKULL
+        amount: 3
+        name: 'Черепа Визер-Скелетов'
+      '32':
+        slot: 31
+        type: TASK
+        action: BRING
+        material: GHAST_TEAR
+        amount: 32
+        name: 'Слёзы Гаста (Много)'
+      '33':
+        slot: 32
+        type: TASK
+        action: CRAFT
+        material: END_CRYSTAL
+        amount: 4
+        name: 'Кристаллы Энда'
+      '34':
+        slot: 33
+        type: TASK
+        action: BRING
+        material: SHULKER_SHELL
+        amount: 16
+        name: 'Панцири Шалкера'
+      '35':
+        slot: 34
+        type: TASK
+        action: CRAFT
+        material: BEACON
+        amount: 1
+        name: 'Маяк'
+      '36':
+        slot: 35
+        type: REWARD
+        material: BLUE_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_4 %player%'
+
+      # ═══════════ ЛИНИЯ 5: Гранд Алхимик ═══════════
+      '37':
+        slot: 36
+        type: TASK
+        action: BRING
+        material: POTION
+        amount: 256
+        name: 'Зелья (Легенда)'
+      '38':
+        slot: 37
+        type: TASK
+        action: BRING
+        material: SPLASH_POTION
+        amount: 128
+        name: 'Взрывные Зелья (Легенда)'
+      '39':
+        slot: 38
+        type: TASK
+        action: BRING
+        material: LINGERING_POTION
+        amount: 64
+        name: 'Туманные Зелья (Легенда)'
+      '40':
+        slot: 39
+        type: TASK
+        action: CRAFT
+        material: GOLDEN_APPLE
+        amount: 64
+        name: 'Золотые Яблоки'
+      '41':
+        slot: 40
+        type: TASK
+        action: BRING
+        material: ENCHANTED_GOLDEN_APPLE
+        amount: 2
+        name: 'Зачарованные Яблоки'
+      '42':
+        slot: 41
+        type: TASK
+        action: BRING
+        material: TOTEM_OF_UNDYING
+        amount: 4
+        name: 'Тотемы Бессмертия'
+      '43':
+        slot: 42
+        type: TASK
+        action: BRING
+        material: NETHER_STAR
+        amount: 2
+        name: 'Звёзды Незера'
+      '44':
+        slot: 43
+        type: TASK
+        action: CRAFT
+        material: BEACON
+        amount: 4
+        name: 'Маяки (Легенда)'
+      '45':
+        slot: 44
+        type: REWARD
+        material: RED_SHULKER_BOX
+        commands:
+          - 'ik give джамшут_5 %player%'

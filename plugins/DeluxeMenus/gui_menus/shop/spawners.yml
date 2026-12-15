@@ -1,0 +1,1067 @@
+menu_title: §fꈁꀀꈂꌒꈂꀁ§fꈃꄅ
+open_command:
+- shop_spawners
+- extract_170
+size: 54
+items:
+  arrow:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  clock:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  spawner:
+    material: SPAWNER
+    slot: 2
+    display_name: '&#FFAA00Рассадник'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00139 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 139
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 139'
+    - '[console] cashback %player_name% 139'
+    - '[console] silkspawners:give %player_name% PIG 1'
+    - '[refresh]'
+  spawner_1:
+    material: SPAWNER
+    slot: 3
+    display_name: '&#FFAA00Рассадник'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00379 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 379
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 379'
+    - '[console] cashback %player_name% 379'
+    - '[console] silkspawners:give %player_name% ZOMBIE 1'
+    - '[refresh]'
+  spawner_2:
+    material: SPAWNER
+    slot: 4
+    display_name: '&#FFAA00Рассадник'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00649 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 649
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 649'
+    - '[console] cashback %player_name% 649'
+    - '[console] silkspawners:give %player_name% SKELETON 1'
+    - '[refresh]'
+  spawner_3:
+    material: SPAWNER
+    slot: 5
+    display_name: '&#FFAA00Рассадник'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00899 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 899
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 899'
+    - '[console] cashback %player_name% 899'
+    - '[console] silkspawners:give %player_name% BLAZE 1'
+    - '[refresh]'
+  spawner_4:
+    material: SPAWNER
+    slot: 6
+    display_name: '&#FFAA00Рассадник'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA001099 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1099
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1099'
+    - '[console] cashback %player_name% 1099'
+    - '[console] silkspawners:give %player_name% IRON_GOLEM 1'
+    - '[refresh]'
+  chicken_spawn_egg:
+    material: CHICKEN_SPAWN_EGG
+    slot: 9
+    display_name: '&#FFAA00Яйцо призыва курицы'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA0089 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 89
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 89'
+    - '[console] cashback %player_name% 89'
+    - '[console] minecraft:give %player_name% minecraft:chicken_spawn_egg 1'
+    - '[refresh]'
+  stray_spawn_egg:
+    material: STRAY_SPAWN_EGG
+    slot: 10
+    display_name: '&#FFAA00Яйцо призыва зимогора'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00119 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 119'
+    - '[console] cashback %player_name% 119'
+    - '[console] minecraft:give %player_name% minecraft:stray_spawn_egg 1'
+    - '[refresh]'
+  cow_spawn_egg:
+    material: COW_SPAWN_EGG
+    slot: 11
+    display_name: '&#FFAA00Яйцо призыва коровы'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00149 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] cashback %player_name% 149'
+    - '[console] minecraft:give %player_name% minecraft:cow_spawn_egg 1'
+    - '[refresh]'
+  horse_spawn_egg:
+    material: HORSE_SPAWN_EGG
+    slot: 12
+    display_name: '&#FFAA00Яйцо призыва лошади'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00149 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] cashback %player_name% 149'
+    - '[console] minecraft:give %player_name% minecraft:horse_spawn_egg 1'
+    - '[refresh]'
+  sheep_spawn_egg:
+    material: SHEEP_SPAWN_EGG
+    slot: 13
+    display_name: '&#FFAA00Яйцо призыва овцы'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00149 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] cashback %player_name% 149'
+    - '[console] minecraft:give %player_name% minecraft:sheep_spawn_egg 1'
+    - '[refresh]'
+  spider_spawn_egg:
+    material: SPIDER_SPAWN_EGG
+    slot: 14
+    display_name: '&#FFAA00Яйцо призыва паука'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00149 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] cashback %player_name% 149'
+    - '[console] minecraft:give %player_name% minecraft:spider_spawn_egg 1'
+    - '[refresh]'
+  hoglin_spawn_egg:
+    material: HOGLIN_SPAWN_EGG
+    slot: 15
+    display_name: '&#FFAA00Яйцо призыва хоглина'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00179 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 179'
+    - '[console] cashback %player_name% 179'
+    - '[console] minecraft:give %player_name% minecraft:hoglin_spawn_egg 1'
+    - '[refresh]'
+  phantom_spawn_egg:
+    material: PHANTOM_SPAWN_EGG
+    slot: 16
+    display_name: '&#FFAA00Яйцо призыва фантома'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00179 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 179'
+    - '[console] cashback %player_name% 179'
+    - '[console] minecraft:give %player_name% minecraft:phantom_spawn_egg 1'
+    - '[refresh]'
+  slime_spawn_egg:
+    material: SLIME_SPAWN_EGG
+    slot: 17
+    display_name: '&#FFAA00Яйцо призыва слизня'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00179 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 179'
+    - '[console] cashback %player_name% 179'
+    - '[console] minecraft:give %player_name% minecraft:slime_spawn_egg 1'
+    - '[refresh]'
+  tropical_fish_spawn_egg:
+    material: TROPICAL_FISH_SPAWN_EGG
+    slot: 18
+    display_name: '&#FFAA00Яйцо призыва тропической рыбы'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00179 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 179
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 179'
+    - '[console] cashback %player_name% 179'
+    - '[console] minecraft:give %player_name% minecraft:tropical_fish_spawn_egg 1'
+    - '[refresh]'
+  blaze_spawn_egg:
+    material: BLAZE_SPAWN_EGG
+    slot: 19
+    display_name: '&#FFAA00Яйцо призыва всполоха'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] minecraft:give %player_name% minecraft:blaze_spawn_egg 1'
+    - '[refresh]'
+  cave_spider_spawn_egg:
+    material: CAVE_SPIDER_SPAWN_EGG
+    slot: 20
+    display_name: '&#FFAA00Яйцо призыва пещерного паука'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] minecraft:give %player_name% minecraft:cave_spider_spawn_egg 1'
+    - '[refresh]'
+  husk_spawn_egg:
+    material: HUSK_SPAWN_EGG
+    slot: 21
+    display_name: '&#FFAA00Яйцо призыва кадавра'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] minecraft:give %player_name% minecraft:husk_spawn_egg 1'
+    - '[refresh]'
+  stray_spawn_egg_1:
+    material: STRAY_SPAWN_EGG
+    slot: 22
+    display_name: '&#FFAA00Яйцо призыва зимогора'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] minecraft:give %player_name% minecraft:stray_spawn_egg 1'
+    - '[refresh]'
+  turtle_spawn_egg:
+    material: TURTLE_SPAWN_EGG
+    slot: 23
+    display_name: '&#FFAA00Яйцо призыва черепахи'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00199 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 199
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 199'
+    - '[console] cashback %player_name% 199'
+    - '[console] minecraft:give %player_name% minecraft:turtle_spawn_egg 1'
+    - '[refresh]'
+  creeper_spawn_egg:
+    material: CREEPER_SPAWN_EGG
+    slot: 24
+    display_name: '&#FFAA00Яйцо призыва крипера'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00219 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 219'
+    - '[console] cashback %player_name% 219'
+    - '[console] minecraft:give %player_name% minecraft:creeper_spawn_egg 1'
+    - '[refresh]'
+  pillager_spawn_egg:
+    material: PILLAGER_SPAWN_EGG
+    slot: 25
+    display_name: '&#FFAA00Яйцо призыва разбойника'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00219 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 219
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 219'
+    - '[console] cashback %player_name% 219'
+    - '[console] minecraft:give %player_name% minecraft:pillager_spawn_egg 1'
+    - '[refresh]'
+  zombie_horse_spawn_egg:
+    material: ZOMBIE_HORSE_SPAWN_EGG
+    slot: 26
+    display_name: '&#FFAA00Яйцо призыва лошади-зомби'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00240 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 240
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 240'
+    - '[console] cashback %player_name% 240'
+    - '[console] minecraft:give %player_name% minecraft:zombie_horse_spawn_egg 1'
+    - '[refresh]'
+  zombified_piglin_spawn_egg:
+    material: ZOMBIFIED_PIGLIN_SPAWN_EGG
+    slot: 27
+    display_name: '&#FFAA00Яйцо призыва зомбифицированного пиглина'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00240 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 240
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 240'
+    - '[console] cashback %player_name% 240'
+    - '[console] minecraft:give %player_name% minecraft:zombified_piglin_spawn_egg
+      1'
+    - '[refresh]'
+  armadillo_spawn_egg:
+    material: ARMADILLO_SPAWN_EGG
+    slot: 28
+    display_name: '&#FFAA00Яйцо призывания броненосца'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00249 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 249'
+    - '[console] cashback %player_name% 249'
+    - '[console] minecraft:give %player_name% minecraft:armadillo_spawn_egg 1'
+    - '[refresh]'
+  magma_cube_spawn_egg:
+    material: MAGMA_CUBE_SPAWN_EGG
+    slot: 29
+    display_name: '&#FFAA00Яйцо призыва магмового куба'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00249 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 249'
+    - '[console] cashback %player_name% 249'
+    - '[console] minecraft:give %player_name% minecraft:magma_cube_spawn_egg 1'
+    - '[refresh]'
+  phantom_spawn_egg_1:
+    material: PHANTOM_SPAWN_EGG
+    slot: 30
+    display_name: '&#FFAA00Яйцо призыва фантома'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00249 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 249'
+    - '[console] cashback %player_name% 249'
+    - '[console] minecraft:give %player_name% minecraft:phantom_spawn_egg 1'
+    - '[refresh]'
+  pillager_spawn_egg_1:
+    material: PILLAGER_SPAWN_EGG
+    slot: 31
+    display_name: '&#FFAA00Яйцо призыва разбойника'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00249 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 249'
+    - '[console] cashback %player_name% 249'
+    - '[console] minecraft:give %player_name% minecraft:pillager_spawn_egg 1'
+    - '[refresh]'
+  rabbit_spawn_egg:
+    material: RABBIT_SPAWN_EGG
+    slot: 32
+    display_name: '&#FFAA00Яйцо призыва кролика'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00249 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 249
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 249'
+    - '[console] cashback %player_name% 249'
+    - '[console] minecraft:give %player_name% minecraft:rabbit_spawn_egg 1'
+    - '[refresh]'
+  zombie_villager_spawn_egg:
+    material: ZOMBIE_VILLAGER_SPAWN_EGG
+    slot: 33
+    display_name: '&#FFAA00Яйцо призыва зомби-крестьянина'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00299 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 299
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 299'
+    - '[console] cashback %player_name% 299'
+    - '[console] minecraft:give %player_name% minecraft:zombie_villager_spawn_egg
+      1'
+    - '[refresh]'
+  sniffer_spawn_egg:
+    material: SNIFFER_SPAWN_EGG
+    slot: 34
+    display_name: '&#FFAA00Яйцо призывания нюхача'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00349 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 349
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 349'
+    - '[console] cashback %player_name% 349'
+    - '[console] minecraft:give %player_name% minecraft:sniffer_spawn_egg 1'
+    - '[refresh]'
+  enderman_spawn_egg:
+    material: ENDERMAN_SPAWN_EGG
+    slot: 35
+    display_name: '&#FFAA00Яйцо призыва эндермена'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00379 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 379
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 379'
+    - '[console] cashback %player_name% 379'
+    - '[console] minecraft:give %player_name% minecraft:enderman_spawn_egg 1'
+    - '[refresh]'
+  breeze_spawn_egg:
+    material: BREEZE_SPAWN_EGG
+    slot: 37
+    display_name: '&#FFAA00Яйцо призывания вихря'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00399 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 399'
+    - '[console] cashback %player_name% 399'
+    - '[console] minecraft:give %player_name% minecraft:breeze_spawn_egg 1'
+    - '[refresh]'
+  piglin_brute_spawn_egg:
+    material: PIGLIN_BRUTE_SPAWN_EGG
+    slot: 38
+    display_name: '&#FFAA00Яйцо призыва брутального пиглина'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00399 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 399
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 399'
+    - '[console] cashback %player_name% 399'
+    - '[console] minecraft:give %player_name% minecraft:piglin_brute_spawn_egg 1'
+    - '[refresh]'
+  witch_spawn_egg:
+    material: WITCH_SPAWN_EGG
+    slot: 39
+    display_name: '&#FFAA00Яйцо призыва ведьмы'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00429 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 429
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 429'
+    - '[console] cashback %player_name% 429'
+    - '[console] minecraft:give %player_name% minecraft:witch_spawn_egg 1'
+    - '[refresh]'
+  iron_golem_spawn_egg:
+    material: IRON_GOLEM_SPAWN_EGG
+    slot: 40
+    display_name: '&#FFAA00Яйцо призыва железного голема'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00499 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 499
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 499'
+    - '[console] cashback %player_name% 499'
+    - '[console] minecraft:give %player_name% minecraft:iron_golem_spawn_egg 1'
+    - '[refresh]'
+  shulker_spawn_egg:
+    material: SHULKER_SPAWN_EGG
+    slot: 41
+    display_name: '&#FFAA00Яйцо призыва шалкера'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00699 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 699'
+    - '[console] cashback %player_name% 699'
+    - '[console] minecraft:give %player_name% minecraft:shulker_spawn_egg 1'
+    - '[refresh]'
+  wither_skeleton_spawn_egg:
+    material: WITHER_SKELETON_SPAWN_EGG
+    slot: 42
+    display_name: '&#FFAA00Яйцо призыва визер-скелета'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00699 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 699
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 699'
+    - '[console] cashback %player_name% 699'
+    - '[console] minecraft:give %player_name% minecraft:wither_skeleton_spawn_egg
+      1'
+    - '[refresh]'
+  vindicator_spawn_egg:
+    material: VINDICATOR_SPAWN_EGG
+    slot: 43
+    display_name: '&#FFAA00Яйцо призыва поборника'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA001499 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 1499
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 1499'
+    - '[console] cashback %player_name% 1499'
+    - '[console] minecraft:give %player_name% minecraft:vindicator_spawn_egg 1'
+    - '[refresh]'
+  pig_spawn_egg:
+    material: PIG_SPAWN_EGG
+    slot: 49
+    display_name: '&#55FFFF&lРандомное яйцо'
+    lore:
+    - ''
+    - '&#FFFFFFЦена: &#FFAA00119 &#FFFFFFꐃ'
+    - ''
+    item_flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 119
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 119'
+    - '[console] cashback %player_name% 119'
+    - '[console] mcrwitems RANDOM_EGG %player_name%'
+    - '[refresh]'

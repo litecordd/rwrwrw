@@ -1,0 +1,36 @@
+messages:
+  success: "&aВы были успешно телепортированы, приятной игры!"
+  coordinates: "&fВаши координаты: &6%x% %y% %z%"
+  no-permission: "&cУ вас нет разрешения на выполнение этой команды!"
+  player-not-found: "&cИгрок не найден!"
+  invalid-world: "&cУказанного мира не существует!"
+  no-safe-location: "&cНе удаётся найти безопасное место для телепортации!"
+  admin-teleported: "&aИгрок %player% телепортирован!"
+  high-load:
+    - "&cИдет высокая нагрузка на сервер."
+    - "&cКоманда временно отключена."
+world: "world"
+teleport:
+  max-attempts: 50
+  max-concurrent: 5
+  blacklisted-biomes:
+    - "OCEAN"
+    - "DEEP_OCEAN"
+    - "WARM_OCEAN"
+    - "LUKEWARM_OCEAN"
+    - "COLD_OCEAN"
+    - "FROZEN_OCEAN"
+    - "RIVER"
+    - "FROZEN_RIVER"
+    - "DEEP_COLD_OCEAN"
+    - "SWAMP"
+    - "MANGROVE_SWAMP"
+  default:
+    max-distance: 3000
+    min-distance: 100
+  near:
+    max-distance: 50
+    min-distance: 30
+  far:
+    max-distance: 7000
+    min-distance: 3000

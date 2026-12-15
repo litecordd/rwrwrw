@@ -1,0 +1,2 @@
+# Read the Minecraft EULA before accepting in REALLYWORLD.env
+eula=true

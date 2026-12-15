@@ -1,0 +1,123 @@
+# Настройки меню ReallyWorld — mcdev.su
+# Это меню было выкачено с помощью мода kitplus.
+menu_title: '§fꈁꀀꈂꍀꈂꀁ§0ꈃꄑ&r'
+open_command: kitplus
+size: 54
+items:
+  '9':
+
+    slot: 9
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '10':
+
+    slot: 10
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '11':
+
+    slot: 11
+    material: enchanted_golden_apple
+    item_flags: [HIDE_ATTRIBUTES]
+  '12':
+
+    slot: 12
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '13':
+
+    slot: 13
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '14':
+
+    slot: 14
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '15':
+
+    slot: 15
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '16':
+
+    slot: 16
+    material: totem_of_undying
+    item_flags: [HIDE_ATTRIBUTES]
+  '17':
+
+    slot: 17
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '18':
+
+    slot: 18
+    material: experience_bottle
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '19':
+
+    slot: 19
+    material: chorus_fruit
+    amount: 64
+    item_flags: [HIDE_ATTRIBUTES]
+  '20':
+
+    slot: 20
+    material: red_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '21':
+
+    slot: 21
+    material: red_shulker_box
+    item_flags: [HIDE_ATTRIBUTES]
+  '22':
+
+    slot: 22
+    material: ender_chest
+    amount: 2
+    item_flags: [HIDE_ATTRIBUTES]
+  '23':
+
+    slot: 23
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  '24':
+
+    slot: 24
+    material: ender_pearl
+    amount: 16
+    item_flags: [HIDE_ATTRIBUTES]
+  'arrow':
+    material: arrow
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kits'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kits'
+  '53':
+    display_name: '&r&l&#55ff55Получить набор&r'
+    slot: 53
+    material: slime_block
+    lore:
+    - '&r'
+    - '&r&#ffffffНажмите, чтобы &r&#ffaa00получить&r'
+    - '&r&#ffffffданный набор&r'
+    - '&r'
+    - '&r&#ffffffЗадержка: &r&#ffaa0025 дней&r'
+    - '&r&#ffffffДоступен &r&l&#dd2f2f&lI&r&l&#e13434&lM&r&l&#e63838&lP&r&l&#ea3d3d&lE&r&l&#ee4141&lR&r&l&#f24646&lA&r&l&#f74a4a&lT&r&l&#fb4f4f&lO&r&l&#ff5353&lR&r'
+    left_click_commands:
+    - '[close]' 
+    - '[player] kit plus'
+    right_click_commands:
+    - '[close]' 
+    - '[player] kit plus'
+    item_flags: [HIDE_ATTRIBUTES]

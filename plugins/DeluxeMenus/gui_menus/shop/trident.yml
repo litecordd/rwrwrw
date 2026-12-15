@@ -1,0 +1,125 @@
+menu_title: §fꈁꀀꈂꌕꈂꀁ§0ꈃꄅ
+size: 54
+items:
+  назад:
+    material: ARROW
+    model_data: 10002
+    slot: 45
+    display_name: '&6Назад'
+    click_commands:
+    - '[openguimenu] shop'
+  информация:
+    material: CLOCK
+    model_data: 10001
+    slot: 53
+    display_name: '&6ИНФОРМАЦИЯ'
+    lore:
+    - ''
+    - '&f Ваш баланс: &6%playerpoints_points_formatted% %mcrwrp_menu_really%'
+    - ''
+    - '&7Пополнить баланс можно'
+    - '&7на сайте: &6&lmcdev.su'
+  трезубец:
+    material: TRIDENT
+    item_flags:
+    - HIDE_ATTRIBUTES
+    slot: 22
+    display_name: '&6Трезубец'
+    lore:
+    - '&7Когда в ведущей руке:'
+    - '  &29 к урону'
+    - '  &21.1 Скорость атаки '
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 799 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 799
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 799'
+    - '[console] cashback %player_name% 799'
+    - '[console] ik give трезубец %player_name%'
+    - '[refresh]'
+  тягун_3:
+    material: ENCHANTED_BOOK
+    slot: 30
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Тягун III'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 499 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 499
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 499'
+    - '[console] cashback %player_name% 499'
+    - '[console] ik give тягун_3 %player_name%'
+    - '[refresh]'
+  верность_3:
+    material: ENCHANTED_BOOK
+    slot: 31
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Верность III'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 599 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 599
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 599'
+    - '[console] cashback %player_name% 599'
+    - '[console] ik give верность_3 %player_name%'
+    - '[refresh]'
+  громовержец:
+    material: ENCHANTED_BOOK
+    slot: 32
+    display_name: '&6Чародейская книга'
+    lore:
+    - '&7Громовержец'
+    - ''
+    - '&7==================='
+    - ''
+    - '&fЦена:&6 149 %mcrwrp_menu_really1%'
+    click_requirement:
+      requirements:
+        has_rubles:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: 149
+      deny_commands:
+      - '[message] &6Риллики &7» &cНедостаточно рилликов для покупки'
+      - '[message] &6Риллики &7» &fПополнить баланс можно на сайте - &6&lmcdev.su'
+    click_commands:
+    - '[message] &6Риллики &7» &fУспешная покупка!'
+    - '[console] points take %player_name% 149'
+    - '[console] cashback %player_name% 149'
+    - '[console] ik give громовержец %player_name%'
+    - '[refresh]'

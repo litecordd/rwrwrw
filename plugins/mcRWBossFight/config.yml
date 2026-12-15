@@ -1,0 +1,94 @@
+messages:
+  prefix: "&6Битва с боссом &8» "
+  notFound: "&cИвент не запущен! Ожидайте начала!"
+  noPerm: "&cУ вас нет прав для выполнения этой команды!"
+  lootSaved: "&aЛут успешно сохранен!"
+  admUsage: "&6Битва с боссом &8» &6/bossfight &6reload&7/&6start&7/&6stop&7/&6edit"
+  usage: "&6Битва с боссом &8» &6/boss &fjoin&7/&fleave"
+  edit: "&cРедактирование лута (закройте инвентарь для сохранения)"
+  start: "&6Битва с боссом &8» &aИвент успешно запущен!"
+  stop: "&6Битва с боссом &8» &cИвент принудительно остановлен!"
+  reload: "&aКонфигурация успешно перезагружена!"
+  needArmor: "&6Битва с боссом &8» &cДля входа на арену у вас должен быть надет &bалмазный/незеритовый сет&c!"
+  notEvent: "&6Битва с боссом &8» &cОжидайте начала ивента!"
+  alreadyJoined: "&6Битва с боссом &8» &eВы уже на арене!"
+  leftArena: "&6Битва с боссом &8» &aВы покинули арену!"
+  notInArena: "&6Битва с боссом &8» &cВы не находитесь на арене!"
+  arenaFull: "&6Битва с боссом &8» &cАрена заполнена! Максимум игроков: &e%max%"
+
+# Расписание запуска по дням недели (Europe/Moscow)
+# Доступные дни: MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY
+schedule:
+  enabled: true
+  timezone: "Europe/Moscow"
+  days:
+    - TUESDAY
+    - THURSDAY
+    - SATURDAY
+  hour: 17
+  minute: 30
+
+bossfight:
+  glowItems: true
+  throwPower: 3.0
+  throwChance: 0.4
+  playersForStart: 70
+  timeForJoin: 180
+  endTime: 100
+  damageToPoints: 350
+  defaultMoney: 100000
+  defaultPoints: 80
+  requireArmor: false
+  pointsReward:
+    - "&6Битва с боссом &8» &eИвент успешно завершен!"
+    - "&6Битва с боссом &8» &fВаша награда:"
+    - "&6Битва с боссом &8» &6100.000 &7игровой валюты"
+    - "&6Битва с боссом &8» &680 &7рилликов"
+  moneyReward:
+    - "&6Битва с боссом &8» &eИвент успешно завершен!"
+    - "&6Битва с боссом &8» &fВаша награда:"
+    - "&6Битва с боссом &8» &6100.000 &7игровой валюты"
+
+spawnLoc:
+  world: "world"
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+playerTpBoss:
+  world: "world_boss"
+  x: 0.5
+  y: 65.0
+  z: 1040.5
+  yaw: 0.0
+  pitch: 0.0
+
+bosses:
+  ravager:
+    name: "&c&lКРУШИТЕЛЬ &8[&e%hp%&7/&e%max_hp%❤&8]"
+    health: 1000
+    speed: 0.32
+    damage: 15.0
+    location:
+      world: "world_boss"
+      x: 0.5
+      y: 65.0
+      z: 1040.5
+      yaw: 0.0
+      pitch: 0.0
+
+bossbar:
+  waiting:
+    name: "&6&lБитва с боссом &8| &bНабор игроков &8(&6%players%&7/&670&8) &7/boss join &c(Осталось &4%time% &cсек)"
+    style: SOLID
+    color: YELLOW
+  fighting:
+    name: "&c&lКРУШИТЕЛЬ &8| &eЗдоровье: &c%boss_hp%&7/&c%boss_max_hp% ❤ &8| &bУрон: &a%player_damage%"
+    style: SOLID
+    color: RED
+  ended:
+    name: "&6&lБитва с боссом &8| &eЛУТ УПАЛ! &aУспей забрать! &7(%time% сек)"
+    style: SEGMENTED_6
+    color: WHITE

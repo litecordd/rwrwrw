@@ -1,0 +1,3 @@
+aliases:
+  heal:
+  - "essentials:heal $1-"

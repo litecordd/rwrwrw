@@ -1,0 +1,218 @@
+banners:
+  jackpot:
+    ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: WHITE_BANNER
+    meta:
+      ==: ItemMeta
+      meta-type: BANNER
+      patterns:
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:half_vertical
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:half_vertical_right
+      - ==: Pattern
+        color: YELLOW
+        pattern: minecraft:circle
+  default:
+  - ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: WHITE_BANNER
+    meta:
+      ==: ItemMeta
+      meta-type: BANNER
+      patterns:
+      - ==: Pattern
+        color: PURPLE
+        pattern: minecraft:half_vertical
+      - ==: Pattern
+        color: PURPLE
+        pattern: minecraft:half_vertical_right
+      - ==: Pattern
+        color: LIME
+        pattern: minecraft:circle
+      - ==: Pattern
+        color: BROWN
+        pattern: minecraft:triangle_top
+      - ==: Pattern
+        color: PURPLE
+        pattern: minecraft:stripe_top
+      - ==: Pattern
+        color: PURPLE
+        pattern: minecraft:mojang
+  - ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: WHITE_BANNER
+    meta:
+      ==: ItemMeta
+      meta-type: BANNER
+      patterns:
+      - ==: Pattern
+        color: WHITE
+        pattern: minecraft:half_vertical
+      - ==: Pattern
+        color: WHITE
+        pattern: minecraft:half_vertical_right
+      - ==: Pattern
+        color: LIME
+        pattern: minecraft:flower
+      - ==: Pattern
+        color: WHITE
+        pattern: minecraft:half_horizontal_bottom
+      - ==: Pattern
+        color: WHITE
+        pattern: minecraft:creeper
+      - ==: Pattern
+        color: RED
+        pattern: minecraft:circle
+      - ==: Pattern
+        color: RED
+        pattern: minecraft:circle
+  - ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: WHITE_BANNER
+    meta:
+      ==: ItemMeta
+      meta-type: BANNER
+      lore:
+      - '"(+NBT)"'
+      patterns:
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:half_vertical
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:half_vertical_right
+      - ==: Pattern
+        color: YELLOW
+        pattern: minecraft:circle
+  - ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: WHITE_BANNER
+    meta:
+      ==: ItemMeta
+      meta-type: BANNER
+      lore:
+      - '"(+NBT)"'
+      patterns:
+      - ==: Pattern
+        color: RED
+        pattern: minecraft:half_vertical
+      - ==: Pattern
+        color: RED
+        pattern: minecraft:half_vertical_right
+      - ==: Pattern
+        color: GREEN
+        pattern: minecraft:mojang
+      - ==: Pattern
+        color: RED
+        pattern: minecraft:half_horizontal_bottom
+      - ==: Pattern
+        color: YELLOW
+        pattern: minecraft:circle
+  - ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: WHITE_BANNER
+    meta:
+      ==: ItemMeta
+      meta-type: BANNER
+      lore:
+      - '"(+NBT)"'
+      patterns:
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:half_vertical
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:half_vertical_right
+      - ==: Pattern
+        color: GREEN
+        pattern: minecraft:curly_border
+      - ==: Pattern
+        color: GREEN
+        pattern: minecraft:stripe_bottom
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:rhombus
+      - ==: Pattern
+        color: GREEN
+        pattern: minecraft:stripe_top
+  - ==: org.bukkit.inventory.ItemStack
+    v: 4189
+    type: WHITE_BANNER
+    meta:
+      ==: ItemMeta
+      meta-type: BANNER
+      patterns:
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:half_vertical
+      - ==: Pattern
+        color: LIGHT_BLUE
+        pattern: minecraft:half_vertical_right
+      - ==: Pattern
+        color: YELLOW
+        pattern: minecraft:circle
+roulettes:
+  spawn,119,65,-15:
+    flags:
+    - spawn,118,66,-15
+    - spawn,119,66,-15
+    - spawn,120,66,-15
+    jackpot: 1000000
+  spawn,123,65,-15:
+    flags:
+    - spawn,122,66,-15
+    - spawn,123,66,-15
+    - spawn,124,66,-15
+    jackpot: 1000000
+  spawn,127,65,-15:
+    flags:
+    - spawn,126,66,-15
+    - spawn,127,66,-15
+    - spawn,128,66,-15
+    jackpot: 1000000
+  spawn,132,65,-10:
+    flags:
+    - spawn,132,66,-11
+    - spawn,132,66,-10
+    - spawn,132,66,-9
+    jackpot: 1000000
+  spawn,132,65,-6:
+    flags:
+    - spawn,132,66,-7
+    - spawn,132,66,-6
+    - spawn,132,66,-5
+    jackpot: 1000000
+  spawn,132,65,6:
+    flags:
+    - spawn,132,66,5
+    - spawn,132,66,6
+    - spawn,132,66,7
+    jackpot: 1001000
+  spawn,132,65,10:
+    flags:
+    - spawn,132,66,9
+    - spawn,132,66,10
+    - spawn,132,66,11
+    jackpot: 1000000
+  spawn,127,65,15:
+    flags:
+    - spawn,126,66,15
+    - spawn,127,66,15
+    - spawn,128,66,15
+    jackpot: 1000000
+  spawn,123,65,15:
+    flags:
+    - spawn,122,66,15
+    - spawn,123,66,15
+    - spawn,124,66,15
+    jackpot: 1000000
+  spawn,119,65,15:
+    flags:
+    - spawn,118,66,15
+    - spawn,119,66,15
+    - spawn,120,66,15
+    jackpot: 1000000

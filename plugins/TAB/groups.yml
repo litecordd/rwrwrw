@@ -1,0 +1,11 @@
+_DEFAULT_:
+  tabprefix: ' %vcmute_status% &f%luckperms-prefix%&7'
+  tagprefix: ' %vcmute_status% &f%luckperms-prefix%&7'
+  customtabname: '&7%condition:nick%%mcrwsub_plus%'
+  tabsuffix: ' %nClans_clan_name%'
+  tagsuffix: ' %nClans_clan_name%'
+per-world:
+  world1:
+    Owner:
+      tabprefix: '&0&l[&a&lOwner&0&l] &a'
+      tagprefix: '&2&lOwner &a'

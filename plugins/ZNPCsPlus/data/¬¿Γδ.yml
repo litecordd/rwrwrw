@@ -1,0 +1,28 @@
+id: киты
+is-processed: true
+allow-commands: true
+enabled: true
+uuid: b1464bbb-3530-478b-97bd-2e4e5688a2ed
+world: spawn
+location:
+  x: 57.5
+  y: 63.0
+  z: 56.5
+  yaw: -134.3981
+  pitch: 8.016825E-6
+type: player
+properties:
+  skin_right_leg: 'true'
+  skin_left_leg: 'true'
+  skin_cape: 'true'
+  skin_jacket: 'true'
+  skin: prefetched;textures;ewogICJ0aW1lc3RhbXAiIDogMTYzMDUwMDM2MTM3MCwKICAicHJvZmlsZUlkIiA6ICI3MzgyZGRmYmU0ODU0NTVjODI1ZjkwMGY4OGZkMzJmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJJb3lhbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9kMmI4ZDFkNjgwYTI0MGNiNTEyZTIwNTM5ODUyNjdjZGEyYTJhNDhjMTljOTQzYzUyZDBlODM0ZjA4ODhiNzZiIgogICAgfQogIH0KfQ==;CaJWTXsyRek1zYNiCkIdYDIs58kx47vwI+kvCR2BzAPwvUrrX9ZRl2oQOTiguqsyweVyM7HcDNRmW3fN6SD6cqvLCMqVv9kT5ICcAfcJznLytYnfMGthAM9zkr5OhupcJlxQss8a/O+gHMIwbJZR8f0GDltkEoLm5vgYJctjcZdk8yVDHXWB2eWTZq+25y0uXXSiCZv+bceMTf1fcXs87ZXCtuAQXCy1YqP+AEHSkx5BigivHHB4xtqDQGz+gfb6z/5vg20FfUeSuGROCtVouU8t5C8f2Ppi7CKeniHWbEXZRJS4iXOQ20CmLTgoi4BstabYTxX+tjnxuvku/K5GZSGDsGDVXnVxomB/8a2LYZh4/KGaYjGM05+nuo4dFubN5hbZXGZJwjWJ3jR1+YOc2nM/vZL+aRy8lIQo2oCN60AoEskLbrFWOv/t9WG+0kjt7QldUv5UHI4bwpnEIEZPHBO88X+02hpPT6bPA5jB2vyJRtt1H2MD5iFtjG8ucodRpVFOjVahy0ZAfdxJk/W1BUXQedcH/fyVhsRVBwJiLZbvoIwTlkJmQTSIFgxIl36idk/Q8QVYy2FY3Sg/lQMr+WCnUXo6t9jnzAsldM37Rr0VJXikf4QhJrtR4SRCibYMzbw7keNLg6MQP+5GU7fXrqOqJglCF4Vj4rLeCLrQW58=;
+  skin_left_sleeve: 'true'
+  skin_hat: 'true'
+  skin_right_sleeve: 'true'
+hologram:
+  lines:
+  - '&6&lКИТЫ'
+  - '&f0 &c❤'
+actions:
+- lol.pyr.znpcsplus.interaction.consolecommand.ConsoleCommandAction;ZG0gb3BlbiBzaG9wX2tpdHMge3BsYXllcn0=;1000;RIGHT_CLICK;0
